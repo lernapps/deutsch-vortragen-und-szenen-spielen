@@ -5,59 +5,69 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Vortragen und Szenen spielen“ (Deutsch, Muttersprache), Bauauftrag lernapps/apps#1484 (E09 im Überblick
+lernapps/apps#488). Format 2, Einheiten-App `subject: deutsch`. Nur Deutsch. **Keine Klassenstufe in Titeln und
+Texten.** Kein Ton, kein Mikrofon: Stimme steht als Zeichen und Beschreibung da, gesprochen wird für sich oder mit
+Partner.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Richtstufe 5-6. Orientierung: Lernlandkarte Deutsch (`https://lernapps.net/apps/map/deutsch.json`), der Bauauftrag
+#1484 und die gemeinsamen Regeln des Epics (lernapps/apps#488, Nachträge 1 bis 5). Amtliches Regelwerk 2024 für
+Schreibung und Zeichen.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Strang `sprechen-zuhoeren`, außer `texte-medien` (markiert).
+
+1. `stimme-koerper`: `koerpersprache-und-stimme` – Seiten `stimme`, `koerper`.
+2. `vorlesen`: `vorlesen-und-vortragen` – `partitur`, `gedicht`.
+3. `kurzvortrag`: `kurzvortrag` – `planen`, `zettel-und-plakat`.
+4. `feedback`: `feedback-geben` – `vortrag-pruefen`, `rueckmeldung`.
+5. `buch`: `buch-vorstellen` – `aufbau-und-leseprobe`, `empfehlung`.
+6. `szenen`: `wiederholung` (recap `deutsch/figuren-untersuchen`), `szene-untersuchen` (`spielszene-untersuchen`,
+   texte-medien), `szene-spielen` (`szenisch-spielen`), `szene-schreiben` (`szene-schreiben`, texte-medien).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Abschnitte je Seite: `einstieg` (Ziel, erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler),
+`uebung` (mindestens vier Übungen, leicht → schwer, darunter eine Frage), Kapitelende `jetzt-du` (offene Aufgabe mit
+Checkliste und Musterlösung) und `bogen` (`ChecklisteAnzeige` bis zur Frage des Kapitels). Jede Sprechaufgabe nennt,
+wer zuhört und wie groß der Raum ist. Jede Seite hat `scope`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“. Lautstärke, Tempo, Betonung, Pause, Blickkontakt, Mimik (Gesicht), Gestik (Hände und Arme), Haltung,
+Feedback-Bogen, Stichwortzettel, Plakat, Sprechpartitur (`|` kurze Pause, `||` lange Pause, Betonung fett),
+Rückmeldung, Figurenkarte, Regieanweisung, Replik (Figurenrede). Fachwörter beim ersten Auftreten erklären und als
+`definition` ins Glossar.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Situation → Sprechweise (`single-choice`, drei bis vier Angebote, gleich viele je Aufgabe).
+- `Sprechpartitur` (`betonung`): generierte Sätze aus `src/data/betonung.yaml`; Stufe `frage` (W-Frage), Stufe
+  `widerspruch` (verbessern). Antwort: das betonte Wort.
+- Feste Fragen: Ablenker aus demselben Satz oder derselben Lage; die richtige Stelle wechselt
+  (`src/components/Loesungsstellen.test.ts` prüft die Verteilung).
+- `open-task` für jeden Sprech- und Schreibauftrag am Ende.
+
+Daten liegen in `src/data/`, Komponenten in `src/components/`; kopierte Komponenten nennen die Herkunft im Kopf.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Haltungen als eigene Strichfiguren (`src/images/haltung-*.svg`, CC0-1.0, eigene Zeichnung), `alt` beschreibt die
+Haltung, nie ihre Wirkung.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Deutsch; Amtliches Regelwerk 2024 (rechtschreibrat.com). Gedicht: Christian Morgenstern, „Die drei
+Spatzen“ (gemeinfrei), Wortlaut an einer Ausgabe geprüft. Alle anderen Texte für diese App geschrieben (CC BY 4.0).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner mit `chapter.yaml` und Seiten anlegen, in `src/app.yaml` eintragen, Seiten nach „Content structure“ bauen, Daten
+nach `src/data/`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.

@@ -1,10 +1,22 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Vortragen und Szenen spielen
+intro: |
+  Deine Stimme und dein Körper erzählen mit, wenn du vorliest, vorträgst, ein Buch vorstellst oder eine Rolle spielst.
+  Hier übst du, beides bewusst einzusetzen. Ein Feedback-Bogen wächst von Kapitel zu Kapitel mit: Damit prüfst du
+  deinen Vortrag und gibst anderen eine faire Rückmeldung.
 languages: [de]
-chapters: [thema]
+chapters: [stimme-koerper]
+scope:
+  text: |
+    Stimme und Körper beim Vorlesen, Vortragen und Spielen, Kurzvortrag mit Stichwortzettel und Plakat, Rückmeldung
+    geben, Buchvorstellung, Spielszenen untersuchen, spielen und schreiben. Die App nimmt nichts auf und hört nicht zu.
+  out:
+    - Gespräche führen und in der Diskussion überzeugen
+    - Referat mit Recherche
+    - Aufbau des Dramas und Theater als Medium
+    - Gedichte untersuchen (Reim, Strophe, Sprachbilder)
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
