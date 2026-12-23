@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -94,9 +94,10 @@ Seiten (Kapitel / Seite: Baustein; fehlende Voraussetzung):
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, alle drei Punkte passen. Ohne Audio; Markierungen für Pause, Betonung, Tempo. Argumentbaukasten von work mit Commit im Dateikopf. Notizen-Form „Stell dir vor, du hast dir folgende Notizen gemacht“. Sprechpartitur melden. Weiter mit dem Plan.
 
 ### Answers
 
@@ -123,28 +124,67 @@ Seiten (Kapitel / Seite: Baustein; fehlende Voraussetzung):
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+Aufbau je Seite: Einstieg (erste Aufgabe), Erklärung mit Beispiel, Gegenbeispiel und typischem Fehler, Übungen von leicht zu schwer (mindestens vier, eine davon Frage oder `generated`). Letzte Seite jedes Kapitels endet mit offener Aufgabe (Sprech- oder Schreibauftrag, Checkliste, Musterlösung) und dem Feedback-Bogen bis zur Frage des Kapitels. Jede Sprechübung nennt Zuhörer und Raum.
+
+Seiten und Muster (in der Reihenfolge leicht → schwer):
+- 1 stimme: Situation → Stimme wählen (single-choice); `Sprechpartitur` betonung (generiert: Frage → betontes Wort); Frage zum Satz wählen (Umkehrung); Sprechauftrag (offen).
+- 1 koerper: Haltungen (eigene SVG-Figuren) → Wirkung (matching); Situation → Haltung (single-choice); Fehler im beschriebenen Auftritt (multiple-choice); Sprechauftrag froh/wütend/müde vor dem Spiegel (offen); Bogen Frage 1.
+- 2 partitur: `Sprechpartitur` pausen (generiert aus Satzzeichen), stellen (lauter/leiser/schneller/langsamer mit Grund); Begründen (single-choice); Vorlesen nach Partitur (offen).
+- 2 gedicht: `Gedichtluecken` (generiert: erst Reimwörter, dann zufällige Wörter); Reihenfolge der Verse (ordering); Vortrag auswendig (offen); Bogen Frage 2. Text: Morgenstern, „Die drei Spatzen“ (gemeinfrei, an der Quelle zu prüfen).
+- 3 planen: `SchreibfahrplanAnzeige` und `Schreibfahrplan` zuordnen (Kurzvortrag); Teile ordnen (ordering); Einleitung wählen (single-choice); Gliederung zu eigenem Thema (offen).
+- 3 zettel-und-plakat: Stichwort oder Satz (`generated` aus Daten); Stichwort zum Satz wählen (single-choice); `Plakat` (generiert aus Merkmalen: was stört beim Lesen aus drei Metern); Kurzvortrag halten (offen); Bogen Frage 3.
+- 4 vortrag-pruefen: Rückmeldung konkret/vage (matching); `Checkliste` pruefen (generiert: Notizen „Stell dir vor, du hast dir folgende Notizen gemacht“, Fragen 1–3); Beobachtung zu Kriterium (single-choice); eigene Notizen zu einem echten Vortrag (offen).
+- 4 rueckmeldung: Form bestimmen (`generated`: Ich-Botschaft, vage, Du-Vorwurf); Reihenfolge Lob → Tipp (ordering); was fehlt (single-choice); Rückmeldung formulieren (offen); Bogen Frage 4.
+- 5 aufbau-und-leseprobe: Satz → Teil oder „verrät das Ende“ (`generated` aus erfundenen Buchkarten); Teile ordnen; Leseprobe wählen (fest, single-choice); Leseprobe mit Partitur vorlesen (offen).
+- 5 empfehlung: These/Begründung erkennen (single-choice); `Argumentbaukasten` stecken und waage (Buchkarten); schwache Begründung verbessern (single-choice); Buch vorstellen (offen); Bogen Frage 5.
+- 6 wiederholung: recap figuren-untersuchen (Text, kurzer Selbsttest).
+- 6 szene-untersuchen (texte-medien): Rede oder Regieanweisung (matching); `Figurenkarte` felder (Repliken), Modus absicht (neu); Wunsch belegen (single-choice); Deutung in zwei Sätzen (offen).
+- 6 szene-spielen: Wunsch → Stimme/Mimik/Gestik (single-choice); Standbild (matching); Rolle mit `Sprechpartitur` stellen; spielen (offen); Bogen Frage 6.
+- 6 szene-schreiben: `Szenenzeile` (generiert: Erzählsatz in Rollenname, Regieanweisung, Replik); Regel zu Zeichen (single-choice); `Schreibfahrplan` zuordnen (Spielszene); eigene Szene aus Erzählung schreiben (offen).
+
+Daten: `src/data/*.yaml` (Sätze für Betonung, Partiturtexte, Gedicht, Stichwortzeilen, Plakatmerkmale, Notizenkatalog, Rückmeldungen, Buchkarten, Streitfragen, Figuren, Schreibformen, Szenensätze, Meldungen).
+
+Komponenten: Kopie `Checkliste`(+Anzeige; neuer Generator „Notizen“, Feld `textFremd`), `Schreibfahrplan`(+Anzeige; Zusatzzeile je Station), `Figurenkarte` (Modus `absicht`), `Argumentbaukasten`; neu `Sprechpartitur`, `Gedichtluecken`, `Plakat`, `Szenenzeile`. Grenzen: Die App hört und prüft kein Sprechen; offene Aufgaben prüft das Kind selbst. Abweichung vom Issue: keine Hörbeispiele (Unterschiede als Zeichen und Text, Orchestrator 2026-12-23).
+
+Weiterbauen: neues Kapitel = Ordner mit `chapter.yaml`, Seiten nach dem Aufbau oben, Daten nach `src/data`.
+
+Regeln aus Nachtrag 5: Lösungsstelle wechselt (Test über die Verteilung, in der Vorschau geprüft), je Aufgabe gleich viele Angebote, Ablenker aus demselben Material, Generatoren nehmen jede richtige Lösung an, nichts vormarkiert.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede Übung nennt Zuhörer und Raum):
+- stimme: Satz betonen · wählen, markieren, sprechen · ein Satz klingt nach Absicht.
+- koerper: Haltung lesen · schauen, zuordnen, vorspielen · Bogen Frage 1.
+- partitur: Pause setzen · markieren, lesen · eigene Partitur.
+- gedicht: erste Lücke · füllen, ordnen, aufsagen · ein Gedicht auswendig, Bogen 1–2.
+- planen: Schritt zur Station · legen, ordnen, schreiben · eigene Gliederung.
+- zettel-und-plakat: Plakat vergleichen · schauen, kürzen, halten · eigener Zettel, Bogen 1–3.
+- vortrag-pruefen: Notizen lesen · urteilen, zeigen · Vortrag geprüft.
+- rueckmeldung: Sätze vergleichen · sortieren, formulieren · eigene Rückmeldung, Bogen 1–4.
+- aufbau-und-leseprobe: Satz verrät das Ende · sortieren, lesen · Gerüst der Vorstellung.
+- empfehlung: These stecken · stecken, wiegen, sprechen · eigene Vorstellung, Bogen 1–5.
+- wiederholung: Figur ansehen · lesen · Vorwissen geklärt.
+- szene-untersuchen: Rede oder Anweisung · sortieren, deuten · Wunsch der Figur.
+- szene-spielen: Wunsch wird Stimme · wählen, spielen · Rolle gespielt, Bogen 1–6.
+- szene-schreiben: Satz zerlegen · umbauen, schreiben · eigene Spielszene.
 
 ## Code
 
@@ -164,12 +204,19 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite 1 stimme: Sprechpartitur (Modus betonung), Situationen, Umkehraufgabe, Sprechauftrag; Grundgerüst der App und Inhaltsleitfaden. Zeigt Seitenaufbau und Komponentenstil.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
+- [ ] Kapitel 2: partitur (Sprechpartitur pausen und stellen) und gedicht (Gedichtluecken).
+- [ ] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
+- [ ] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
+- [ ] Kapitel 5: aufbau-und-leseprobe und empfehlung (Argumentbaukasten kopiert).
+- [ ] Kapitel 6: recap, szene-untersuchen (Figurenkarte), szene-spielen, szene-schreiben (Szenenzeile).
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
