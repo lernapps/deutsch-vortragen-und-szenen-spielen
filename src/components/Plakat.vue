@@ -132,7 +132,6 @@ function umschalten(m: Mangel | "nichts"): void {
 .plakat-wirr > :nth-child(1) {
   align-self: flex-end;
   transform: rotate(7deg);
-  order: 3;
 }
 
 .plakat-wirr > :nth-child(2) {
@@ -143,7 +142,6 @@ function umschalten(m: Mangel | "nichts"): void {
 .plakat-wirr > :nth-child(3) {
   align-self: flex-end;
   transform: rotate(12deg);
-  order: -1;
 }
 
 .plakat-optionen {

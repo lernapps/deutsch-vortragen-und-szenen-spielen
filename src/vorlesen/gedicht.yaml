@@ -18,7 +18,7 @@ blocks:
           Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
 
           „Hats niemand nicht“ heißt: Niemand hat es so warm wie Hans. So redet man in manchen Gegenden, mit zweimal
-          „nein“.
+          „nein“. „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen.
       - type: quote
         text: |
           In einem leeren Haselstrauch\
@@ -81,7 +81,7 @@ blocks:
           durchgang: 1
           verse: { data: gedicht }
           texte: &lueckentexte
-            aufgabe1: "Strophe {strophe}: Welche Reimwörter fehlen? Wähle für jede Lücke eines."
+            aufgabe1: "Strophe {strophe}: Was fehlt am Versende? Wähle für jede Lücke eines."
             aufgabe2: "Strophe {strophe}: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf."
             aufgabe3: "Strophe {strophe}: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle."
             luecke: Lücke
@@ -91,9 +91,9 @@ blocks:
             unbeantwortet: Fülle jede Lücke.
         examples:
           accepted:
-            - { seed: 1, answer: ["dicht", "nicht"] }
+            - { seed: 1, answer: ["dicht an dicht", "niemand nicht"] }
           rejected:
-            - { seed: 1, answer: ["Gewicht", "spricht"] }
+            - { seed: 1, answer: ["nah an nah", "keiner nicht"] }
       - type: vue-component
         id: ge-luecken2
         component: Gedichtluecken
@@ -117,7 +117,7 @@ blocks:
           accepted:
             - { seed: 1, answer: ["Sie rücken zusammen dicht an dicht."] }
           rejected:
-            - { seed: 1, answer: ["Sie drängen zusammen dicht an dicht."] }
+            - { seed: 1, answer: ["Sie kuscheln zusammen dicht an dicht."] }
       - type: ordering
         id: ge-reihe
         text: Bring die Verse in die Reihenfolge des Gedichts.
@@ -128,6 +128,20 @@ blocks:
           - Sie rücken zusammen dicht an dicht.
           - Sie hör’n alle drei ihrer Herzlein Gepoch.
         explanation: "Die Bilder helfen: erst der Strauch, dann wer wo sitzt, dann Augen zu, dann zusammenrücken, dann Herzklopfen."
+      - type: single-choice
+        id: ge-sprechen
+        text: "„Der Erich rechts und links der Franz / und mitten drin der freche Hans.“ Wie sprichst du das Ende der ersten Zeile?"
+        options:
+          - text: "Die Stimme bleibt oben, dann weiter ohne lange Pause."
+            correct: true
+            info: "Der Satz geht in der nächsten Zeile weiter. Das soll man hören."
+          - text: "Die Stimme geht nach unten, dann kommt eine lange Pause."
+            correct: false
+            info: "So klingt ein Satzende. Hier steht kein Punkt."
+          - text: "Die Stimme geht wie bei einer Frage ganz hoch hinauf."
+            correct: false
+            info: "Es wird nichts gefragt. Du zählst auf, wer wo sitzt."
+        explanation: "Nicht die Zeile, sondern der Satz entscheidet, wo die Stimme sinkt."
   - type: section
     id: jetzt-du
     title: Jetzt trägst du vor
@@ -143,7 +157,7 @@ blocks:
           - text: Bei „zu, ganz zu“ war ich leiser oder langsamer.
             source: /vorlesen/gedicht/#regel
           - text: Meine Stimme ging nicht am Ende jeder Zeile nach unten.
-            source: /vorlesen/partitur/#regel
+            source: /vorlesen/gedicht/#regel
           - text: Beim letzten Vers habe ich vorher eine kurze Pause gemacht oder ein Schmunzeln gezeigt.
             source: /stimme-koerper/koerper/#regel
           - text: Ich habe meine Wahl mit einer Stelle aus dem Gedicht begründet.

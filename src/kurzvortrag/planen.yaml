@@ -78,6 +78,16 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: ordering
+        id: pl-ordnen
+        text: Bring die Teile eines Vortrags über den Vulkan in die richtige Reihenfolge.
+        items:
+          - "Habt ihr schon einmal gesehen, wie ein Berg Feuer spuckt? Heute geht es um Vulkane."
+          - "Tief in der Erde sammelt sich heißes, flüssiges Gestein, das Magma."
+          - "Wird der Druck zu groß, bricht das Magma nach oben durch."
+          - "Draußen heißt es Lava und fließt den Hang hinunter."
+          - "Kurz gesagt: Magma, Druck, Lava. Danke fürs Zuhören!"
+        explanation: "Einleitung, dann der Weg des Gesteins Schritt für Schritt, dann der Schluss."
       - type: vue-component
         id: pl-zuordnen
         component: Schreibfahrplan
@@ -105,16 +115,6 @@ blocks:
           rejected:
             - seed: 1
               answer: { kv-k1: 2, kv-k4: 2, kv-k3: 2, kv-k6: 3, kv-k9: 4 }
-      - type: ordering
-        id: pl-ordnen
-        text: Bring die Teile eines Vortrags über den Vulkan in die richtige Reihenfolge.
-        items:
-          - "Habt ihr schon einmal gesehen, wie ein Berg Feuer spuckt? Heute geht es um Vulkane."
-          - "Tief in der Erde sammelt sich heißes, flüssiges Gestein, das Magma."
-          - "Wird der Druck zu groß, bricht das Magma nach oben durch."
-          - "Draußen heißt es Lava und fließt den Hang hinunter."
-          - "Kurz gesagt: Magma, Druck, Lava. Danke fürs Zuhören!"
-        explanation: "Einleitung, dann der Weg des Gesteins Schritt für Schritt, dann der Schluss."
       - type: single-choice
         id: pl-einleitung
         text: "Du hältst einen Vortrag über das Fahrrad. Welche Einleitung macht neugierig und nennt das Thema?"

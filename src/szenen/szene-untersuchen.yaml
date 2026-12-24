@@ -54,6 +54,9 @@ blocks:
             text: |
               „GANS: (lacht) Eine Kuh mit Flügeln?“ Aus dem Lachen und der Frage schließt du: Die Gans will Berta
               **verspotten**. Ohne die Regieanweisung wäre das schwerer zu erkennen.
+
+              **So nicht:** „Flügel“ kommt vor, also will die Gans vom Fliegen erzählen. Ein einzelnes Wort reicht nicht:
+              Lies die ganze Zeile mit Klammer.
   - type: section
     id: uebung
     title: Übungen

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 8 }
+failedChecks: { checks-pass: 10 }
 ---
 
 # Plan: deutsch-vortragen-und-szenen-spielen, first version
@@ -68,6 +68,12 @@ Abschluss am Ende der App. Beim Ansehen der Screenshots: sichtbare Rückstriche 
 Offen, nicht in dieser App zu beheben (Laufzeit): schmale Textspalte beim Ordnen auf 360 px trennt Wörter mitten
 durch; die Wiederholungsseite zeigt „deutsch/figuren-untersuchen“ als Linktext.
 Nicht geprüft: Sachaussagen zur Körpersprache an einer Quelle; Rechtschreibung nicht systematisch am Regelwerk.
+
+Fable-Prüfung (2026-12-24): 2 Muss, beide behoben (Szene steht jetzt auf der Spielseite, die Zeilen mit Rolle und
+Klammer; Komma im Muster der Sprechpartitur). Die Sollte-Funde behoben (Signalwörter für „langsamer“, Keine-Gründe-Notiz,
+Gegenbeispiele, sinnvolle Ablenker im Gedicht, neue Aufgabe zum Sprechen am Versende, Reihenfolge leicht zu schwer).
+Bewusst gelassen: die Notizen im Feedback-Bogen bleiben „über deinen eigenen Vortrag“ (Vorgabe des Orchestrators).
+Offen (Kann): kein Verb als betontes Wort, Mimik und Gestik nicht eigens abgefragt, kleine Aufgabenvorräte.
 
 ## Explore
 

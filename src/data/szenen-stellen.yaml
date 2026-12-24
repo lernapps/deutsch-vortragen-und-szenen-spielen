@@ -3,22 +3,60 @@
   titel: Berta will fliegen
   abschnitte:
     - {
-        text: "Gans, zeigst du mir, wie man vorwärts fliegt?",
+        text: "BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?",
         richtig: [leiser],
         grund: "In der Klammer steht „leise“. Berta bittet vorsichtig.",
       }
     - {
-        text: "Eine Kuh mit Flügeln? Dass ich nicht lache!",
+        text: "GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!",
         richtig: [lauter],
         grund: "Die Gans lacht und spottet. Spott kommt kräftig.",
       }
     - {
-        text: "Ich fliege trotzdem zum Fest, so wie ich eben bin!",
+        text: "BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!",
         richtig: [lauter],
         grund: "Sie stampft und lässt sich nicht abhalten. Das klingt kräftig.",
       }
     - {
-        text: "So hoch war ich noch nie.",
+        text: "BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.",
         richtig: [langsamer, leiser],
         grund: "Sie zittert und schaut nach unten. Die Angst bremst die Stimme.",
       }
+- id: hut
+  titel: Der Hut
+  abschnitte:
+    - { text: "BAUER: (ruft) Gib mir den Hut!", richtig: [lauter], grund: "In der Klammer steht „ruft“." }
+    - {
+        text: "GANS: (schaut sich um) Welchen Hut meinst du?",
+        richtig: [normal],
+        grund: "Sie sieht sich nur um. Nichts verlangt eine besondere Stimme.",
+      }
+    - {
+        text: "BAUER: (seufzt, sehr müde) Den auf deinem Kopf.",
+        richtig: [langsamer, leiser],
+        grund: "Wer seufzt und müde ist, spricht gebremst.",
+      }
+    - {
+        text: "GANS: (flüstert) Oh. Den habe ich ganz vergessen.",
+        richtig: [leiser],
+        grund: "In der Klammer steht „flüstert“.",
+      }
+- id: bus
+  titel: An der Haltestelle
+  abschnitte:
+    - {
+        text: "MIA: (liest den Fahrplan) Der Bus kommt um acht.",
+        richtig: [normal],
+        grund: "Sie liest nur vor, was dort steht.",
+      }
+    - {
+        text: "TOM: (springt auf, erschrocken) Es ist schon acht!",
+        richtig: [lauter, schneller],
+        grund: "Er springt erschrocken auf: Das treibt an.",
+      }
+    - {
+        text: "MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.",
+        richtig: [langsamer],
+        grund: "Gähnen und langsames Strecken bremsen das Tempo.",
+      }
+    - { text: "TOM: (ruft, rennt los) Da hinten fährt er!", richtig: [lauter, schneller], grund: "Er ruft und rennt." }

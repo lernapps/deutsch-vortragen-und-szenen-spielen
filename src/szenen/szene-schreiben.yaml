@@ -21,6 +21,10 @@ blocks:
     id: regel
     title: So wird aus Erzählen Spielen
     blocks:
+      - type: text
+        text: |
+          Für deine Szene gehst du wieder den [Schreibfahrplan](/kurzvortrag/planen/#einstieg) ab: Ziel, Plan,
+          Schreiben, Überarbeiten.
       - type: table
         caption: Was aus den Teilen wird
         header: [In der Geschichte, Im Spieltext]
@@ -51,6 +55,20 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: ss-zeichen
+        text: "Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?"
+        options:
+          - text: "BAUER: „Gib mir den Hut!“, ruft er."
+            correct: false
+            info: "Im Spieltext stehen weder Anführungszeichen noch „ruft er“."
+          - text: "BAUER: (ruft) Gib mir den Hut!"
+            correct: true
+            info: "Name, die Art in Klammern, dann die Rede ohne Anführungszeichen."
+          - text: "BAUER: ruft, gib mir den Hut!"
+            correct: false
+            info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
+        explanation: Name, Regie, Rede.
       - type: vue-component
         id: ss-zeile
         component: Szenenzeile
@@ -74,20 +92,6 @@ blocks:
             - { seed: 1, answer: ["rede", "weg", "name", "regie"] }
           rejected:
             - { seed: 1, answer: ["name", "weg", "name", "regie"] }
-      - type: single-choice
-        id: ss-zeichen
-        text: "Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?"
-        options:
-          - text: "BAUER: „Gib mir den Hut!“, ruft er."
-            correct: false
-            info: "Im Spieltext stehen weder Anführungszeichen noch „ruft er“."
-          - text: "BAUER: (ruft) Gib mir den Hut!"
-            correct: true
-            info: "Name, die Art in Klammern, dann die Rede ohne Anführungszeichen."
-          - text: "BAUER: ruft, gib mir den Hut!"
-            correct: false
-            info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
-        explanation: Name, Regie, Rede.
       - type: vue-component
         id: ss-fahrplan
         component: Schreibfahrplan

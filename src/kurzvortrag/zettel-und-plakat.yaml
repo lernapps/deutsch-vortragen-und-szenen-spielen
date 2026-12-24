@@ -116,7 +116,7 @@ blocks:
         text: "Mia hält ihren Vortrag mit Karten und Plakat. Was macht sie richtig?"
         material:
           - type: quote
-            text: "Mia steht neben dem Plakat und schaut in die Klasse. Sie zeigt auf das Bild, wenn sie davon spricht. Sie dreht sich zum Plakat und liest es vor. Auf ihre Karte blickt sie kurz und schaut dann wieder auf."
+            text: "Mia steht neben dem Plakat und schaut in die Klasse. Sie zeigt auf das Bild, wenn sie davon spricht. Sie dreht sich zum Plakat und liest es vor. Auf ihre Karte blickt sie kurz und schaut dann wieder auf. Bei den Zahlen hält sie die Karte vor ihr Gesicht."
             origin: { author: Beschreibung für diese App }
             source: eigener Text
             licence: CC-BY-4.0
@@ -130,6 +130,9 @@ blocks:
           - text: Sie dreht sich um und liest das Plakat vor.
             correct: false
             info: Dann spricht sie zur Wand, und die Zuhörer können selbst lesen.
+          - text: Sie hält die Karte bei den Zahlen vor ihr Gesicht.
+            correct: false
+            info: Genau ist gut, aber so sieht und hört man sie schlechter.
           - text: Sie blickt kurz auf die Karte und dann wieder hoch.
             correct: true
             info: Genau dafür ist der Zettel da.

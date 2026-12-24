@@ -15,7 +15,18 @@ blocks:
         text: |
           Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
 
-          Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei?
+          Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
+          Szene „Berta will fliegen“: Gleich spielst du sie.
+      - type: quote
+        text: |
+          BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
+          GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
+          BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!\
+          GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin.\
+          BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.
+        origin: { author: Szene für diese App }
+        source: eigener Text
+        licence: CC-BY-4.0
   - type: section
     id: regel
     title: So spielst du eine Rolle
@@ -31,6 +42,14 @@ blocks:
       - type: definition
         term: Standbild
         explanation: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** Berta will Hilfe. Sie dreht sich zur Gans, öffnet die Hände und bittet leise.
+
+              **So nicht:** Sie sagt die Bitte auf wie ein Gedicht, die Arme hängen, der Blick geht zum Boden.
       - type: note
         title: Typischer Fehler
         blocks:
@@ -97,7 +116,7 @@ blocks:
           modus: stellen
           stellentexte: { data: szenen-stellen }
           stellenTexte:
-            aufgabeStellen: "Du sprichst die Zeilen aus „Berta will fliegen“. Wähle für jede eine Sprechweise."
+            aufgabeStellen: "Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise."
             abschnitt: Zeile
             normal: wie sonst
             lauter: lauter
@@ -109,9 +128,9 @@ blocks:
             unbeantwortetStellen: Wähle für jede Zeile eine Sprechweise.
         examples:
           accepted:
-            - { seed: 1, answer: ["leiser", "lauter", "lauter", "langsamer"] }
+            - { seed: 1, answer: ["lauter", "normal", "langsamer", "leiser"] }
           rejected:
-            - { seed: 1, answer: ["lauter", "normal", "normal", "normal"] }
+            - { seed: 1, answer: ["normal", "lauter", "normal", "normal"] }
   - type: section
     id: jetzt-du
     title: Jetzt spielst du

@@ -6,11 +6,11 @@
   }
 - {
     id: keks,
-    text: "Im Schrank / raschelte etwas. Lina hielt den Atem an, öffnete die Tür / und sah eine Maus. Die Maus / hielt einen Keks fest.",
+    text: "Im Schrank / raschelte etwas. Lina hielt den Atem an, öffnete die Tür / und sah eine Maus. Die Maus hielt einen Keks fest.",
   }
 - {
     id: see,
-    text: "Der See war glatt / wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich / sprang ein Fisch aus dem Wasser!",
+    text: "Der See war glatt / wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich sprang ein Fisch aus dem Wasser!",
   }
 - {
     id: brief,
@@ -18,5 +18,5 @@
   }
 - {
     id: dachs,
-    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal / trägt er dabei Pantoffeln.",
+    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei Pantoffeln.",
   }

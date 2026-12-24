@@ -39,6 +39,13 @@ blocks:
 
               **So nicht:** „Lies es, sonst rede ich nicht mehr mit dir.“ Das ist Druck, kein Grund.
       - type: note
+        title: Keine Gründe
+        blocks:
+          - type: text
+            text: |
+              Drohen, schmeicheln, etwas versprechen oder „alle lesen das“ überredet nur. Wägst du ab, sammelst du, was
+              für das Buch spricht (Pro) und was dagegen (Contra).
+      - type: note
         title: Typischer Fehler
         blocks:
           - type: text
@@ -126,7 +133,7 @@ blocks:
             source: /buch/empfehlung/#regel
           - text: Ich habe ein Beispiel aus dem Buch genannt, das genau diesen Grund zeigt.
             source: /buch/empfehlung/#regel
-          - text: Ich habe ohne Werbespruch oder Druck gesprochen.
+          - text: Ich habe ohne Druck, Schmeichelei oder Versprechen gesprochen.
             source: /buch/empfehlung/#regel
           - text: Meine Empfehlung hat ganze Sätze.
             kind: form

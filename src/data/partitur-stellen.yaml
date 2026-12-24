@@ -46,6 +46,7 @@
         richtig: [schneller, langsamer],
         grund: "Die Wiederholung zeigt, dass es lange dauert: schnell vor Eile oder langsam vor Erschöpfung.",
       }
+    - { text: "Sein Freund Ali sah ihm vom Rand aus zu.", richtig: [normal], grund: "Hier wird nur berichtet." }
     - {
         text: "Dann blieb er stehen / und holte tief Luft.",
         richtig: [langsamer],

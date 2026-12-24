@@ -75,9 +75,10 @@ export function generate(seed: number, props: Props): Task {
   if (durchgang === 3) {
     const k = Math.floor(next() * verse.length);
     const v = verse[k] as Vers;
+    const k2 = Math.floor(next() * 3);
     const falsche = [
-      ersetze(v.text, v.reim, v.reimFalsch[Math.floor(next() * 3)] as string, true),
-      ersetze(v.text, v.innen, v.innenFalsch[Math.floor(next() * 3)] as string, false),
+      ersetze(v.text, v.innen, v.innenFalsch[k2] as string, false),
+      ersetze(v.text, v.innen, v.innenFalsch[(k2 + 1) % 3] as string, false),
       v.dreh,
     ];
     zeilen = verse.map((x, i) => (i === k ? marke(1) : x.text));

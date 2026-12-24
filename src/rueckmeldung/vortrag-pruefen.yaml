@@ -77,18 +77,18 @@ blocks:
         explanation: Eine Beobachtung nennt, was man gesehen oder gehört hat, und wann.
       - type: single-choice
         id: vp-kriterium
-        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht, und dabei zur Wand geschaut.“ Zu welcher Frage gehört das am ehesten?"
+        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht.“ Zu welcher Frage des Feedback-Bogens gehört das?"
         options:
-          - text: Betont er so, dass man den Sinn hört?
+          - text: "Spricht er laut, langsam und deutlich genug?"
             correct: false
-            info: Davon steht nichts in der Notiz. Es geht darum, wohin er spricht und woher er abliest.
-          - text: Spricht er frei, und hilft das Plakat?
+            info: "Wie laut oder schnell er war, steht nicht in der Notiz."
+          - text: "Betont er so, dass man den Sinn hört?"
+            correct: false
+            info: "Von Betonung und Pausen steht nichts in der Notiz."
+          - text: "Spricht er frei, und hilft das Plakat?"
             correct: true
-            info: Er liest vom Plakat ab, statt frei zu sprechen. Das Plakat hilft dann nicht.
-          - text: Passt seine Lautstärke zum Raum?
-            correct: false
-            info: Wer zur Wand spricht, ist vielleicht schlechter zu hören. Vom Ablesen sagt diese Frage aber nichts.
-        explanation: Ordne jede Beobachtung der Frage zu, die sie beantwortet.
+            info: "Er liest ab, statt frei zu sprechen. Das Plakat hilft dann nicht."
+        explanation: "Ordne jede Beobachtung der Frage zu, die sie beantwortet."
       - type: vue-component
         id: vp-notizen
         component: Checkliste

@@ -43,14 +43,16 @@ blocks:
           - ["„flüsterte“, „ganz leise“, „schlich“", "leiser, oft auch langsamer"]
           - ["„brüllte“, „rief“, „schrie“", "lauter"]
           - ["„rannte“, „so schnell sie konnten“", "schneller"]
+          - ["„langsam“, „blieb stehen“, „müde“", "langsamer"]
+          - ["„lief, lief, lief“ (Wiederholung)", "schneller oder langsamer"]
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
           - type: text
             text: |
-              **So klappt es:** „Als Mio die Tür öffnete \| erschrak er. \|\| Im Flur stand **ein Pony**!“
+              **So klappt es:** „Als Mio die Tür öffnete, \| erschrak er. \|\| Im Flur stand **ein Pony**!“
 
-              **So nicht:** „Als Mio \| die \| Tür öffnete erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
+              **So nicht:** „Als Mio \| die \| Tür öffnete, erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
               Wörter, die zusammengehören, und am Satzende fehlt die Pause.
       - type: note
         title: Typischer Fehler
@@ -132,9 +134,9 @@ blocks:
             unbeantwortetStellen: Wähle für jeden Abschnitt eine Sprechweise.
         examples:
           accepted:
-            - { seed: 1, answer: ["normal", "lauter", "schneller", "langsamer", "leiser"] }
+            - { seed: 1, answer: ["normal", "lauter", "schneller", "normal", "langsamer", "leiser"] }
           rejected:
-            - { seed: 1, answer: ["lauter", "normal", "normal", "normal", "normal"] }
+            - { seed: 1, answer: ["lauter", "normal", "normal", "lauter", "normal", "normal"] }
   - type: section
     id: jetzt-du
     title: Jetzt liest du vor

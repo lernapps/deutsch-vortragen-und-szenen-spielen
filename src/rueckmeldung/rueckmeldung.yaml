@@ -19,7 +19,7 @@ blocks:
           Mal langsamer.“ Welches würdest du lieber hören?
   - type: section
     id: regel
-    title: Die zwei Schritte
+    title: Erst gelungen, dann ein Tipp
     blocks:
       - type: definition
         term: Ich-Botschaft
@@ -29,6 +29,7 @@ blocks:
         header: [Schritt, So fängst du an]
         rows:
           - ["1. Gelungen", "„Mir hat gefallen, dass du …“"]
+          - ["Dazwischen, wenn nötig", "„Bei … habe ich …“ (was dir auffiel)"]
           - ["2. Tipp", "„Beim nächsten Mal wünsche ich mir, dass du …“"]
       - type: example
         title: Beispiel und Gegenbeispiel
@@ -49,20 +50,29 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: ordering
+        id: rm-reihe
+        text: Bring die Rückmeldung in eine gute Reihenfolge.
+        items:
+          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
+          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
+          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
+          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
+        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
       - type: single-choice
         id: rm-botschaft
         text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
         options:
-          - text: "„Dein Anfang war toll, aber du klebst am Schluss am Blatt.“"
+          - text: "„Deine Frage am Anfang war gut, aber du klebst immer am Blatt.“"
             correct: false
-            info: "Das Lob ist gut, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
-          - text: "„Dein Anfang war toll, und insgesamt kannst du das gut.“"
+            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
+          - text: "„Deine Frage am Anfang war gut, und du kannst das wirklich.“"
             correct: false
             info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Dein Anfang war toll. Ich wünsche mir am Schluss Blickkontakt.“"
+          - text: "„Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“"
             correct: true
-            info: "Erst das Gelungene, dann ein Wunsch in der Ich-Form mit einer Stelle."
-        explanation: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
+            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
+        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
       - type: multiple-choice
         id: rm-tipps
         text: "Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?"
@@ -70,40 +80,30 @@ blocks:
           - text: "„Mach nach jedem Unterpunkt eine kurze Pause.“"
             correct: true
             info: Man weiß, wann und was.
-          - text: "„Streng dich beim nächsten Mal einfach mehr an.“"
+          - text: "„Sprich beim nächsten Mal bitte viel besser.“"
             correct: false
             info: Was anders sein soll, bleibt offen.
           - text: "„Schreib die Stichwörter größer auf die Karten.“"
             correct: true
             info: Eine klare Handlung, die man sofort tun kann.
-          - text: "„Der ganze Vortrag sollte irgendwie anders sein.“"
+          - text: "„Sei beim nächsten Mal nicht so nervös.“"
             correct: false
-            info: Ohne Stelle und ohne Handlung hilft das nicht.
+            info: Wie das gehen soll und wo, bleibt offen.
         explanation: Ein Tipp nennt eine Handlung und oft eine Stelle.
-      - type: matching
+      - type: single-choice
         id: rm-umformen
-        text: Welche Ich-Botschaft passt zu welchem Du-Vorwurf?
-        pairs:
-          - {
-              left: "Du redest viel zu schnell!",
-              right: "Ich kam beim Teil über das Nest nicht mit. Sprich dort langsamer.",
-            }
-          - { left: "Du nuschelst!", right: "Ich habe die Namen nicht verstanden. Sprich sie bitte deutlich aus." }
-          - {
-              left: "Dein Plakat ist chaotisch!",
-              right: "Ich wusste nicht, wo ich anfangen soll. Ordne die Teile untereinander.",
-            }
-          - { left: "Du hast nie hochgeschaut!", right: "Ich hätte gern öfter Blickkontakt gehabt, vor allem am Ende." }
-        explanation: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
-      - type: ordering
-        id: rm-reihe
-        text: "Eine ausführliche Rückmeldung: erst gelungen, dann was dir auffiel, dann der Tipp. Bring sie in die Reihenfolge."
-        items:
-          - "„Mir hat gefallen, wie du die Frage am Anfang gestellt hast, da war ich sofort dabei.“"
-          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
-          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
-          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
-        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
+        text: "„Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?"
+        options:
+          - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
+            correct: false
+            info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
+          - text: "„Ich habe die Namen nicht verstanden. Sprich sie deutlich.“"
+            correct: true
+            info: "Was du wahrgenommen hast, wo, und was anders sein kann."
+          - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
+            correct: false
+            info: "Freundlich, aber Tom weiß weder die Stelle noch, was er tun soll."
+        explanation: "Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle."
   - type: section
     id: jetzt-du
     title: Jetzt gibst du Rückmeldung

@@ -1,10 +1,11 @@
 # Erzählsätze für die Szenenzeile. Für diese App geschrieben (CC BY 4.0). Je Teil das Ziel im Spieltext; das erste Ziel
-# ist das der Lösung. „sagte“ und „fragte“ dürfen auch als Regieanweisung stehen, wenn sie die Art zu sprechen nennen.
+# ist das der Lösung.
+# „sagte“ und „fragte“ fallen weg; „flüsterte“ und „rief“ nennen die Art zu sprechen und gehören in die Klammer.
 - id: mond
   satz: "Die Kuh flüsterte ängstlich: „Ist der Mond heute aus Käse?“"
   teile:
     - { text: Die Kuh, ziel: [name] }
-    - { text: flüsterte, ziel: [regie, weg] }
+    - { text: flüsterte, ziel: [regie] }
     - { text: ängstlich, ziel: [regie] }
     - { text: "Ist der Mond heute aus Käse?", ziel: [rede] }
   fertig: "KUH: (flüstert ängstlich) Ist der Mond heute aus Käse?"
@@ -20,7 +21,7 @@
   satz: "Der Bauer rief wütend: „Halt, das ist mein Heuhaufen!“"
   teile:
     - { text: Der Bauer, ziel: [name] }
-    - { text: rief, ziel: [regie, weg] }
+    - { text: rief, ziel: [regie] }
     - { text: wütend, ziel: [regie] }
     - { text: "Halt, das ist mein Heuhaufen!", ziel: [rede] }
   fertig: "BAUER: (ruft wütend) Halt, das ist mein Heuhaufen!"
