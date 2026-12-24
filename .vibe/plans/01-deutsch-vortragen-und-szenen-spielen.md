@@ -208,7 +208,7 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 - [x] Musterseite 1 stimme: Sprechpartitur (Modus betonung), Situationen, Umkehraufgabe, Sprechauftrag; Grundgerüst der App und Inhaltsleitfaden. Zeigt Seitenaufbau und Komponentenstil.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
