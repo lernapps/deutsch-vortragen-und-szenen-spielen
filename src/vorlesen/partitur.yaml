@@ -72,11 +72,25 @@ blocks:
             info: Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
           - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, \\| der golden glänzte. \\|\\|"
             correct: true
-            info: Die kurzen Pausen trennen Sinnschritte, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
+            info: Die kurzen Pausen trennen Wörter, die zusammengehören, von den nächsten, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
           - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, der \\| golden glänzte. \\|\\|"
             correct: false
             info: „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
         explanation: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
+      - type: single-choice
+        id: pa-grund
+        text: "Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?"
+        options:
+          - text: Weil jeder Satz mit Ausrufezeichen schnell gelesen wird.
+            correct: false
+            info: Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
+          - text: Weil man eine spannende Stelle immer schneller liest als den Rest.
+            correct: false
+            info: Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
+          - text: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
+            correct: true
+            info: Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
+        explanation: Begründe jedes Zeichen mit etwas, das im Text steht.
       - type: vue-component
         id: pa-pausen
         component: Sprechpartitur
@@ -106,7 +120,7 @@ blocks:
           modus: stellen
           stellentexte: { data: partitur-stellen }
           stellenTexte:
-            aufgabeStellen: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf die Signalwörter.
+            aufgabeStellen: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll.
             abschnitt: Abschnitt
             normal: wie sonst
             lauter: lauter
@@ -121,20 +135,6 @@ blocks:
             - { seed: 1, answer: ["normal", "lauter", "schneller", "langsamer", "leiser"] }
           rejected:
             - { seed: 1, answer: ["lauter", "normal", "normal", "normal", "normal"] }
-      - type: single-choice
-        id: pa-grund
-        text: "Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?"
-        options:
-          - text: Weil jeder Satz mit Ausrufezeichen schnell gelesen wird.
-            correct: false
-            info: Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-          - text: Weil man eine spannende Stelle immer schneller liest als den Rest.
-            correct: false
-            info: Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
-          - text: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
-            correct: true
-            info: Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
-        explanation: Begründe jedes Zeichen mit etwas, das im Text steht.
   - type: section
     id: jetzt-du
     title: Jetzt liest du vor

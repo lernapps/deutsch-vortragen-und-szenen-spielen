@@ -16,13 +16,14 @@ blocks:
           Nach dieser Seite kannst du einen **Kurzvortrag** planen, sodass man dir gern zuhört.
 
           Ein Kurzvortrag ist ein paar Minuten lang und hat ein Thema. Bevor du irgendetwas aufschreibst, gehst du vier
-          Stationen ab.
+          Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft auch beim Schreiben. Dein **Adressat** sind die
+          Menschen, für die du etwas machst.
       - type: vue-component
         id: pl-anzeige
         component: SchreibfahrplanAnzeige
         props:
           auftrag:
-            anlass: In der Haustierwoche stellst du ein Tier vor.
+            anlass: In der Tierwoche stellst du ein Tier vor.
             adressat: deine Klasse
             schreibform: Kurzvortrag, drei Minuten
           texte:
@@ -33,8 +34,8 @@ blocks:
             stationen: &stationen
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan zu Papier?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
           station: 2
           zusatz:
             - "Beim Vortrag: Wer hört zu, und was soll hängen bleiben?"
@@ -42,7 +43,7 @@ blocks:
             - "Beim Vortrag: Stichwortzettel und Plakat machen."
             - "Beim Vortrag: laut zur Probe halten und kürzen."
         nojs: |
-          Auftrag: In der Haustierwoche stellst du ein Tier vor. Adressat: deine Klasse. Kurzvortrag, drei Minuten.
+          Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse. Kurzvortrag, drei Minuten.
 
           1. Ziel und Adressat. 2. Plan (du bist hier). 3. Schreiben. 4. Überarbeiten.
   - type: section
@@ -54,7 +55,7 @@ blocks:
         header: [Teil, Das passiert]
         rows:
           - [Einleitung, "Du machst neugierig und nennst dein Thema."]
-          - [Hauptteil, "Du erzählst drei Unterpunkte, einen nach dem anderen."]
+          - [Hauptteil, "Du erzählst drei Unterpunkte, also drei Teile deines Themas, einen nach dem anderen."]
           - [Schluss, "Du fasst kurz zusammen und dankst fürs Zuhören."]
       - type: example
         title: Beispiel und Gegenbeispiel
@@ -118,15 +119,15 @@ blocks:
         id: pl-einleitung
         text: "Du hältst einen Vortrag über das Fahrrad. Welche Einleitung macht neugierig und nennt das Thema?"
         options:
-          - text: "Heute rede ich über etwas, das ihr alle kennt."
+          - text: "Heute rede ich über etwas, das ihr alle jeden Tag seht."
             correct: false
-            info: Neugierig macht das vielleicht, aber das Thema fehlt. Man rätselt, statt zuzuhören.
-          - text: "Fahrräder haben zwei Räder, Pedale und eine Kette."
+            info: "Neugierig macht das vielleicht, aber das Thema fehlt. Man rätselt, statt zuzuhören."
+          - text: "Mein Thema ist das Fahrrad. Ein Fahrrad hat zwei Räder."
             correct: false
-            info: Das gehört schon in den Hauptteil, und jeder weiß es. Es macht nicht neugierig.
-          - text: "Wer von euch ist heute mit dem Rad gekommen?"
+            info: "Das Thema ist genannt, aber neugierig macht es nicht: Das weiß jeder."
+          - text: "Wer ist heute geradelt? Ich zeige euch, wie das sicher geht."
             correct: true
-            info: Die Frage holt alle ab. Im nächsten Satz nennst du dein Thema, etwa sicheres Radfahren.
+            info: "Die Frage holt alle ab, und der zweite Satz sagt, worum es geht."
         explanation: "Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema."
       - type: single-choice
         id: pl-unterpunkt

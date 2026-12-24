@@ -2,7 +2,7 @@
 # nicht nötig ist. Pflichtpausen kommen aus den Satzzeichen. Für diese App geschrieben (CC BY 4.0).
 - {
     id: hut,
-    text: "Am Morgen / lag Schnee auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das wirklich Schnee?",
+    text: "Am Morgen / lag Schnee / auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das wirklich Schnee?",
   }
 - {
     id: keks,
@@ -10,7 +10,7 @@
   }
 - {
     id: see,
-    text: "Der See war glatt wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich / sprang ein Fisch aus dem Wasser!",
+    text: "Der See war glatt / wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich / sprang ein Fisch aus dem Wasser!",
   }
 - {
     id: brief,
@@ -18,5 +18,5 @@
   }
 - {
     id: dachs,
-    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag, sobald es dunkel ist, geht er spazieren. Manchmal / trägt er dabei Pantoffeln.",
+    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal / trägt er dabei Pantoffeln.",
   }

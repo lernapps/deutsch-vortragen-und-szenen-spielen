@@ -37,9 +37,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du willst sagen: „Der Igel hat ungefähr fünftausend Stacheln, die ihn vor Feinden schützen.“
+              Du willst sagen: „Der Igel hat etwa sechstausend Stacheln, die ihn vor Feinden schützen.“
 
-              **So klappt es:** Auf der Karte steht „5000 Stacheln, Schutz“.
+              **So klappt es:** Auf der Karte steht „6000 Stacheln, Schutz“.
 
               **So nicht:** Auf der Karte steht der ganze Satz. Dann liest du ihn ab.
       - type: note
@@ -57,10 +57,10 @@ blocks:
         id: zp-stichwort
         text: Welches Stichwort erinnert dich an welchen Satz?
         pairs:
-          - { left: "Im Winter schläft der Igel mehrere Monate.", right: "Winterschlaf, Monate" }
-          - { left: "Nachts sucht er Käfer und Würmer.", right: "nachts: Käfer, Würmer" }
-          - { left: "Seine Stacheln schützen ihn vor Feinden.", right: "Stacheln: Schutz" }
-          - { left: "Bei Gefahr rollt er sich zu einer Kugel.", right: "Gefahr: Kugel" }
+          - { left: "Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen.", right: "Winterschlaf" }
+          - { left: "Sobald es dunkel ist, geht er los und sucht etwas zu fressen.", right: "nachts: Futtersuche" }
+          - { left: "Kein Fuchs beißt gern in so ein Fell hinein.", right: "Stacheln: Schutz" }
+          - { left: "Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball.", right: "Gefahr: einrollen" }
         explanation: Ein Stichwort trägt den Kern. Den Satz bildest du beim Sprechen selbst.
       - type: single-choice
         id: zp-karte
@@ -142,7 +142,7 @@ blocks:
         id: zp-halten
         task: |
           Schreib zu deinem Plan drei nummerierte Karten mit Stichwörtern. Mach ein Plakat auf einem Blatt. Halte dann
-          den Vortrag vor jemandem, etwa zwei Minuten lang, im Stehen. Schreib danach auf, was gut ging und was nicht.
+          den Vortrag vor jemandem, etwa drei Minuten lang, im Stehen. Schreib danach auf, was gut ging und was nicht.
         points:
           - text: Auf meinen Karten stehen nur Stichwörter und Zahlen, nummeriert.
             source: /kurzvortrag/zettel-und-plakat/#regel
@@ -153,7 +153,7 @@ blocks:
           - text: Ich habe aufgeschrieben, was gut ging und was nicht.
             kind: form
         solution: |
-          Karte 1: „Einstieg: Stacheln? 5000!“ Karte 2: „Speck, Nest, Winterschlaf“. Karte 3: „Kurz: Speck, Nest, Schlaf.
+          Karte 1: „Wer schläft bis April? Igel!“ Karte 2: „Speck, Nest, Winterschlaf“. Karte 3: „Kurz: Speck, Nest, Schlaf.
           Danke!“ Plakat: Überschrift „Der Igel im Winter“, großes Bild eines Igels, darunter „Speck, Nest, Schlaf“.
           Gut ging: Ich habe aufgeschaut. Nicht so gut: Am Anfang war ich zu schnell.
       - type: vue-component

@@ -15,7 +15,8 @@ blocks:
         text: |
           Nach dieser Seite kannst du eine **Spielszene** lesen und verstehen, was die Figuren wollen.
 
-          Lies die Szene. Überleg dabei: Was will Berta? Was will die Gans?
+          Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“. Sie
+          will zum Fest im Dorf und bittet eine Gans um Hilfe. Lies die Szene. Überleg dabei: Was will Berta? Was will die Gans?
       - type: quote
         text: |
           BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
@@ -30,6 +31,9 @@ blocks:
     id: regel
     title: So ist eine Spielszene geschrieben
     blocks:
+      - type: definition
+        term: Regieanweisung
+        explanation: Der Teil in Klammern. Er sagt, wie jemand spricht oder was er tut, und wird nicht vorgelesen.
       - type: table
         caption: Die drei Bausteine
         header: [Baustein, Woran du ihn erkennst, Sprichst du ihn?]
@@ -63,6 +67,20 @@ blocks:
           - { left: "(leise)", right: "Regieanweisung: wie gesprochen wird" }
           - { left: "Schau her, so macht das eine Meisterin.", right: "Rede" }
         explanation: Regieanweisungen stehen in Klammern und beschreiben Handlung oder Sprechweise.
+      - type: single-choice
+        id: su-regie
+        text: "Die Regieanweisung ändert die Bedeutung. Welche Regieanweisung macht aus „Gans, hilfst du mir?“ eine Bitte, die man ernst nimmt?"
+        options:
+          - text: "(schaut die Gans an, spricht leise und langsam)"
+            correct: true
+            info: Blick und leise Stimme zeigen, dass Berta wirklich Hilfe will.
+          - text: "(grinst breit ins Publikum, spricht laut und fröhlich)"
+            correct: false
+            info: Breites Grinsen ins Publikum klingt, als mache sie sich lustig, nicht als brauche sie Hilfe.
+          - text: "(schaut auf den Boden, spricht schnell und gleichgültig)"
+            correct: false
+            info: Ohne Blick und gleichgültig klingt es, als sei ihr die Antwort egal.
+        explanation: Dieselbe Rede kann je nach Regie etwas anderes bedeuten.
       - type: vue-component
         id: su-absicht
         component: Figurenkarte
@@ -70,7 +88,7 @@ blocks:
           modus: absicht
           figuren: { data: figuren }
           texte: &figurtexte
-            aufgabe: "Was will {name} mit dieser Zeile?"
+            aufgabe: "Was verrät diese Zeile über {name}?"
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
@@ -85,26 +103,26 @@ blocks:
             zurueck: "„{karte}“ liegt wieder bei den Textstellen"
             falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. {grund}"
             falschEigenschaft: "„{wort}“ passt nicht zu dieser Zeile. {grund} Schau auf die Klammer und auf die Wörter."
-            unbeantwortet: Wähle eine Absicht. Dann kannst du prüfen.
+            unbeantwortet: Wähle einen Satz. Dann kannst du prüfen.
         examples:
           accepted:
-            - { seed: 1, answer: "Die Gans will Berta verspotten." }
+            - { seed: 1, answer: "Die Gans macht sich über Berta lustig." }
           rejected:
-            - { seed: 1, answer: "Die Gans will Berta um Rat fragen." }
+            - { seed: 1, answer: "Die Gans macht sich Sorgen um Berta." }
       - type: single-choice
-        id: su-regie
-        text: "Die Regie ändert die Bedeutung. Welche Regieanweisung macht aus „Gans, hilfst du mir?“ eine Bitte, die man ernst nimmt?"
+        id: su-fehlt
+        text: "„GANS: Na gut, komm mit.“ Aus dieser Zeile allein weiß man nicht, wie die Gans das meint. Was fehlt am meisten?"
         options:
-          - text: "(schaut die Gans an, spricht leise und langsam)"
+          - text: Ein längerer Satz, damit die Gans mehr sagen kann
+            correct: false
+            info: Mehr Wörter helfen nicht, solange man nicht weiß, wie sie klingen.
+          - text: Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“
             correct: true
-            info: Blick und leise Stimme zeigen, dass Berta wirklich Hilfe will.
-          - text: "(grinst zu den anderen, spricht laut und fröhlich)"
+            info: Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
+          - text: Ein zweiter Rollenname vor derselben Rede
             correct: false
-            info: Grinsen zu den anderen klingt, als mache sie sich lustig, nicht als brauche sie Hilfe.
-          - text: "(schaut auf den Boden, spricht schnell und gleichgültig)"
-            correct: false
-            info: Ohne Blick und gleichgültig klingt es, als sei ihr die Antwort egal.
-        explanation: Dieselbe Rede kann je nach Regie etwas anderes bedeuten.
+            info: Wer spricht, steht schon da. Offen ist, wie die Gans es meint.
+        explanation: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
   - type: section
     id: jetzt-du
     title: Jetzt du

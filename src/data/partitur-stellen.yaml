@@ -41,7 +41,11 @@
         richtig: [lauter, schneller],
         grund: "„rief“ und das dreimal wiederholte „Los“ treiben an.",
       }
-    - { text: "Ben lief, lief, lief und lief.", richtig: [schneller], grund: "Die Wiederholung zeigt Eile." }
+    - {
+        text: "Ben lief, lief, lief und lief.",
+        richtig: [schneller, langsamer],
+        grund: "Die Wiederholung zeigt, dass es lange dauert: schnell vor Eile oder langsam vor Erschöpfung.",
+      }
     - {
         text: "Dann blieb er stehen / und holte tief Luft.",
         richtig: [langsamer],
@@ -72,7 +76,7 @@
       }
     - {
         text: "Langsam, ganz langsam / hob Oma die Tischdecke an.",
-        richtig: [langsamer],
+        richtig: [langsamer, leiser],
         grund: "„Langsam, ganz langsam“ sagt dir das Tempo.",
       }
     - {

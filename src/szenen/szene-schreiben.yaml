@@ -28,6 +28,7 @@ blocks:
           - ["die Gans lachte", "GANS: (lacht)"]
           - ["„Eine Kuh mit Flügeln?“", "Eine Kuh mit Flügeln?"]
           - ["sagte, fragte, antwortete", "fällt weg"]
+          - ["rief, flüsterte", "(ruft), (flüstert)"]
           - ["traurig, mit gesenktem Kopf", "(traurig, senkt den Kopf)"]
       - type: example
         title: Beispiel und Gegenbeispiel
@@ -77,15 +78,15 @@ blocks:
         id: ss-zeichen
         text: "Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?"
         options:
-          - text: "BAUER: „Gib mir den Hut!“"
+          - text: "BAUER: „Gib mir den Hut!“, ruft er."
             correct: false
-            info: Im Spieltext stehen keine Anführungszeichen. Der Name zeigt, wer spricht.
+            info: "Im Spieltext stehen weder Anführungszeichen noch „ruft er“."
           - text: "BAUER: (ruft) Gib mir den Hut!"
             correct: true
-            info: Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
-          - text: "Der Bauer rief: Gib mir den Hut!"
+            info: "Name, die Art in Klammern, dann die Rede ohne Anführungszeichen."
+          - text: "BAUER: ruft, gib mir den Hut!"
             correct: false
-            info: Das ist immer noch erzählt, mit Begleitsatz.
+            info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
         explanation: Name, Regie, Rede.
       - type: vue-component
         id: ss-fahrplan
@@ -118,6 +119,23 @@ blocks:
           rejected:
             - seed: 1
               answer: { sz-k2: 1, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+      - type: multiple-choice
+        id: ss-fehler
+        text: "Ida hat eine Szene geschrieben. Welche Zeilen haben einen Fehler?"
+        options:
+          - text: "HUND: (bellt) Da ist jemand an der Tür!"
+            correct: false
+            info: Name, Regie in Klammern, Rede. Hier stimmt alles.
+          - text: "KATZE: Ich schaue nach, sagt sie leise."
+            correct: true
+            info: "„sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit."
+          - text: "HUND: (versteckt sich) Geh du zuerst."
+            correct: false
+            info: Auch eine Handlung darf in der Regieanweisung stehen.
+          - text: "Die Katze öffnet die Tür."
+            correct: true
+            info: Ohne Rollenname und Klammern weiß man nicht, dass es eine Regieanweisung ist.
+        explanation: Jede Zeile braucht den Namen, alles nicht Gesprochene steht in Klammern.
   - type: section
     id: jetzt-du
     title: Schreib deine Szene
@@ -143,3 +161,15 @@ blocks:
           KATZE: (öffnet ein Auge) Wie viele?\
           HUND: Mindestens drei.\
           KATZE: (steht langsam auf) Na gut. Aber du trägst mich.
+      - type: text
+        text: |
+          Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und Szenen spielen und schreiben.
+          Nimm deinen Feedback-Bogen mit zu deinem nächsten Auftritt.
+      - type: vue-component
+        id: ss-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 6
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonung und Pausen. 3. Stichwortzettel und Plakat. 4. Erst Gelungenes, dann Tipp. 5. Beispiel aus dem Buch. 6. Stimme, Mimik und Gestik zur Rolle."

@@ -15,7 +15,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du einen Vortrag **prüfen** und dein Urteil belegen.
 
-          Ali hat seinen Vortrag gehalten. Lea sagt: „War gut.“ Und Ben sagt: „Du hast bei der Zahl mit den Stacheln
+          Ali hat einen Vortrag über den Igel gehalten. Lea sagt: „War gut.“ Und Ben sagt: „Du hast bei der Zahl mit den Stacheln
           eine Pause gemacht, da habe ich aufgepasst.“ Welcher Satz hilft Ali beim nächsten Mal?
   - type: section
     id: regel
@@ -28,7 +28,7 @@ blocks:
         caption: Urteil oder Beobachtung
         header: [Nur ein Urteil, Eine Beobachtung]
         rows:
-          - ["Du warst leise.", "Hinten habe ich den Namen des Vogels nicht verstanden."]
+          - ["Du warst leise.", "Hinten habe ich das Wort „Winterschlaf“ nicht verstanden."]
           - ["Das Plakat ist toll.", "Auf dem Plakat konnte ich die Zahlen von meinem Platz aus lesen."]
           - ["Langweilig.", "Nach der Einleitung hast du lange nur abgelesen."]
       - type: example
@@ -61,6 +61,34 @@ blocks:
           - { left: "Die Pausen haben geholfen.", right: "Nach jeder Zahl hast du kurz gewartet, bevor es weiterging." }
           - { left: "Dein Plakat hat geholfen.", right: "Du hast auf das Bild gezeigt, als du vom Nest erzählt hast." }
         explanation: Jedes Urteil braucht etwas, das man gesehen oder gehört hat.
+      - type: single-choice
+        id: vp-konkret
+        text: "Welche Notiz kannst du Jana später weitergeben, weil sie eine Beobachtung ist?"
+        options:
+          - text: "„Jana war gut zu verstehen und wirkte sicher.“"
+            correct: false
+            info: Das sind Urteile. Woran man sie erkennt und an welcher Stelle, fehlt.
+          - text: "„Jana hätte sich mehr Mühe geben können.“"
+            correct: false
+            info: Das ist eine Vermutung über Jana, keine Beobachtung.
+          - text: "„Jana hat nach der Einleitung lange geschwiegen.“"
+            correct: true
+            info: Man kann das sehen und hören, und man weiß die Stelle.
+        explanation: Eine Beobachtung nennt, was man gesehen oder gehört hat, und wann.
+      - type: single-choice
+        id: vp-kriterium
+        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht, und dabei zur Wand geschaut.“ Zu welcher Frage gehört das am ehesten?"
+        options:
+          - text: Betont er so, dass man den Sinn hört?
+            correct: false
+            info: Davon steht nichts in der Notiz. Es geht darum, wohin er spricht und woher er abliest.
+          - text: Spricht er frei, und hilft das Plakat?
+            correct: true
+            info: Er liest vom Plakat ab, statt frei zu sprechen. Das Plakat hilft dann nicht.
+          - text: Passt seine Lautstärke zum Raum?
+            correct: false
+            info: Wer zur Wand spricht, ist vielleicht schlechter zu hören. Vom Ablesen sagt diese Frage aber nichts.
+        explanation: Ordne jede Beobachtung der Frage zu, die sie beantwortet.
       - type: vue-component
         id: vp-notizen
         component: Checkliste
@@ -93,34 +121,6 @@ blocks:
                 stimme: { urteil: erfuellt }
                 sinn: { urteil: erfuellt }
                 zettel: { urteil: nicht-erfuellt, stelle: 2 }
-      - type: single-choice
-        id: vp-kriterium
-        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht, und dabei zur Wand geschaut.“ Zu welcher Frage gehört das am ehesten?"
-        options:
-          - text: Betont er so, dass man den Sinn hört?
-            correct: false
-            info: Davon steht nichts in der Notiz. Es geht darum, wohin er spricht und woher er abliest.
-          - text: Spricht er frei, und hilft das Plakat?
-            correct: true
-            info: Er liest vom Plakat ab, statt frei zu sprechen. Das Plakat hilft dann nicht.
-          - text: Sagt er zuerst, was gelungen ist?
-            correct: false
-            info: Diese Frage gilt für Rückmeldungen, nicht für den Vortrag selbst.
-        explanation: Ordne jede Beobachtung der Frage zu, die sie beantwortet.
-      - type: single-choice
-        id: vp-konkret
-        text: "Welche Notiz kannst du Jana später weitergeben, weil sie eine Beobachtung ist?"
-        options:
-          - text: "„Jana war insgesamt ziemlich gut und nett.“"
-            correct: false
-            info: Das ist nur ein Urteil. Es sagt nicht, was gut war.
-          - text: "„Jana hätte sich mehr Mühe geben können.“"
-            correct: false
-            info: Das ist eine Vermutung über Jana, keine Beobachtung.
-          - text: "„Jana hat nach der Überschrift lange geschwiegen.“"
-            correct: true
-            info: Man kann das sehen und hören, und man weiß die Stelle.
-        explanation: Eine Beobachtung nennt, was man gesehen oder gehört hat, und wann.
   - type: section
     id: jetzt-du
     title: Jetzt prüfst du echt

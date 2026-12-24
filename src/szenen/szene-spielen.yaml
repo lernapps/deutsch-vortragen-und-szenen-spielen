@@ -27,7 +27,7 @@ blocks:
           - ["Hilfe haben", "leiser, zum anderen gedreht, offene Hände"]
           - ["Jemanden verspotten", "lauter, Kinn hoch, Lachen"]
           - ["Sich durchsetzen", "kräftig, fester Stand, stampfen oder zeigen"]
-          - ["Angst verbergen", "langsam, leise, Schultern hoch"]
+          - ["Angst verbergen", "leise, Schultern hoch, ein festes Lächeln"]
       - type: definition
         term: Standbild
         explanation: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
@@ -43,17 +43,17 @@ blocks:
     blocks:
       - type: single-choice
         id: sp-stimme
-        text: "Berta sagt „So hoch war ich noch nie“ und will ihre Angst verbergen. Wie spielst du das am besten?"
+        text: "In einer neuen Szene sagt Berta: „Mir ist gar nicht kalt.“ Sie friert, will es aber vor der Gans verbergen. Wie spielst du das?"
         options:
           - text: Laut und kräftig, mit festem Stand und hohem Kinn
             correct: false
-            info: So spielt man jemanden, der sich durchsetzen will. Von der Angst bleibt nichts zu sehen.
+            info: So spielt man jemanden, der sich durchsetzen will. Vom Frieren bleibt nichts zu sehen.
           - text: Leise, mit festem Lächeln und hochgezogenen Schultern
             correct: true
-            info: Das Lächeln verbirgt, die Schultern und die leise Stimme verraten die Angst.
-          - text: Leise, mit gesenktem Kopf und zitternden Händen
+            info: Das Lächeln soll verbergen, die Schultern und die leise Stimme verraten das Frieren.
+          - text: Leise, mit den Armen um den Bauch und klappernden Zähnen
             correct: false
-            info: Damit zeigt sie ihre Angst offen. Sie will sie aber verbergen.
+            info: Damit zeigt sie offen, dass sie friert. Sie will es aber verbergen.
         explanation: Stimme, Gesicht und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
       - type: matching
         id: sp-standbild
@@ -76,6 +76,20 @@ blocks:
               right: "Sie haben sich vermisst.",
             }
         explanation: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
+      - type: single-choice
+        id: sp-publikum
+        text: "Jonas spielt die Gans. Er lacht laut, hält die Arme wie Flügel und dreht sich dabei ganz zu Berta, mit dem Rücken zum Publikum. Was sollte er ändern?"
+        options:
+          - text: Sich so drehen, dass man sein Gesicht sieht
+            correct: true
+            info: Lachen und Flügel wirken nur, wenn die Zuschauer sie sehen.
+          - text: Leiser lachen, damit Berta zu Wort kommt
+            correct: false
+            info: Das laute Lachen passt zum Spott. Das Problem ist, dass man ihn von hinten sieht.
+          - text: Die Arme hängen lassen, damit nichts ablenkt
+            correct: false
+            info: Die Flügel passen zur Gans. Sie helfen beim Verstehen.
+        explanation: Spiel zum Publikum, auch wenn du mit einer Figur sprichst.
       - type: vue-component
         id: sp-stellen
         component: Sprechpartitur

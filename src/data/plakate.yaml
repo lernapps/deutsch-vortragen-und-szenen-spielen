@@ -2,8 +2,8 @@
 # derselbe Inhalt als langer Text, ein passendes und ein unpassendes Bild (Zeichen mit Unterschrift).
 - id: igel
   titel: Der Igel
-  stichwoerter: ["5000 Stacheln", "Winterschlaf", "Käfer und Würmer"]
-  saetze: Der Igel hat ungefähr fünftausend Stacheln, die ihn vor Feinden schützen. Im Winter hält er einen langen Winterschlaf, und im Sommer sucht er nachts Käfer und Würmer.
+  stichwoerter: ["6000 Stacheln", "Winterschlaf", "Käfer und Würmer"]
+  saetze: Der Igel hat etwa sechstausend Stacheln, die ihn vor Feinden schützen. Im Winter hält er einen langen Winterschlaf, und im Sommer sucht er nachts Käfer und Würmer.
   bild: "🦔"
   bildBeschreibung: ein Igel
   fremdbild: "🚗"

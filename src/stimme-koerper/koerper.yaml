@@ -39,7 +39,7 @@ blocks:
         rows:
           - ["Blick in die Runde, immer wieder zu anderen", "Die spricht mit mir."]
           - ["Nur auf das Blatt oder den Boden schauen", "Der liest ab und ist unsicher."]
-          - ["Arme vor der Brust verschränkt", "Die macht zu und will nichts hören."]
+          - ["Arme vor der Brust verschränkt", "Die wirkt, als wolle sie nichts hören."]
           - ["Offene Hände, lockere Haltung", "Der erklärt gern etwas."]
           - ["Mimik passt zum Inhalt", "Das meint die ernst."]
       - type: example
@@ -57,7 +57,7 @@ blocks:
           - type: text
             text: |
               „Ich bin jetzt wütend“ sagen und dabei lächeln: Dann glaubt dir niemand. Zeig das Gefühl mit Stimme,
-              Gesicht und Körper. Die Zuhörer glauben eher dem, was sie sehen.
+              Gesicht und Körper. Oft glauben die Zuhörer eher dem, was sie sehen.
   - type: section
     id: uebung
     title: Übungen
@@ -97,12 +97,12 @@ blocks:
         text: Jonas hält einen Vortrag über Eulen. Was stört die Zuhörer?
         material:
           - type: quote
-            text: "Jonas steht seitlich zur Tafel. Er hält seine Stichwortkarten in der Hand und schaut nur darauf. Bei „Eulen sind ganz leise“ flüstert er und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
+            text: "Jonas steht zur Tafel gedreht, mit dem Rücken halb zur Klasse. Er hält seine Karten mit Stichwörtern (Wörtern zum Erinnern) in der Hand und schaut nur darauf. Bei „Eulen sind ganz leise“ flüstert er und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
             origin: { author: Beschreibung für diese App }
             source: eigener Text
             licence: CC-BY-4.0
         options:
-          - text: Dass er seitlich zur Tafel steht
+          - text: Dass er der Klasse halb den Rücken zudreht
             correct: true
             info: Dann spricht er zur Wand, und hinten versteht man ihn schlecht.
           - text: Dass er nur auf seine Karten schaut
@@ -111,7 +111,7 @@ blocks:
           - text: Dass er bei „leise“ flüstert und den Finger auf den Mund legt
             correct: false
             info: Das passt zum Inhalt. Stimme und Gestik zeigen, was er meint.
-          - text: Dass er Stichwortkarten in der Hand hält
+          - text: Dass er Karten in der Hand hält
             correct: false
             info: Karten sind erlaubt. Es stört erst, wenn er nur noch auf sie schaut.
           - text: Dass er beim Zuhören ungeduldig mit dem Fuß klopft
@@ -123,10 +123,10 @@ blocks:
         text: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
         items:
           - Stell dich auf beide Füße, mit dem Gesicht zur Klasse.
-          - Schau in die Runde, bis es ruhig ist.
-          - Hol einmal ruhig Luft.
+          - Schau in die Runde, bis es ruhig ist, und hol dabei Luft.
           - Sag den ersten Satz langsam und schau dabei jemanden an.
-        explanation: "Erst stehen, dann schauen, dann atmen, dann sprechen: So bist du bei den Zuhörern, bevor du beginnst."
+          - Mach danach eine kurze Pause und schau wieder in die Runde.
+        explanation: "Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern."
   - type: section
     id: jetzt-du
     title: Jetzt du vor dem Spiegel

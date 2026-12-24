@@ -8,7 +8,7 @@
     - Passt der Schluss zum Thema, und dankt er den Zuhörern?
   auftraege:
     - id: kv-haustier
-      anlass: In der Haustierwoche stellst du ein Tier vor.
+      anlass: In der Tierwoche stellst du ein Tier vor.
       adressat: deine Klasse
       schreibform: Kurzvortrag, drei Minuten
     - id: kv-hobby
@@ -23,7 +23,7 @@
     - { id: kv-k5, text: "Ich schreibe Stichwörter auf meine Karteikarten.", stationen: [3] }
     - { id: kv-k6, text: "Ich gestalte mein Plakat mit Überschrift und Bild.", stationen: [3] }
     - { id: kv-k7, text: "Ich halte den Vortrag zur Probe vor einer Person.", stationen: [4] }
-    - { id: kv-k8, text: "Ich streiche, was für mein Thema nicht nötig ist.", stationen: [4] }
+    - { id: kv-k8, text: "Ich streiche, was für mein Thema nicht nötig ist.", stationen: [2, 4] }
     - { id: kv-k9, text: "Ich lese den ersten Satz laut und ändere ihn, wenn er holpert.", stationen: [4] }
 - id: spielszene
   name: Spielszene

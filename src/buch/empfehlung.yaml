@@ -16,6 +16,9 @@ blocks:
 
           „Lies das, das ist toll!“ sagt nicht, was toll daran ist. Mit Grund und Beispiel weiß dein Gegenüber, ob das
           Buch etwas für sie oder ihn ist.
+      - type: definition
+        term: These
+        explanation: Deine Meinung in einem Satz, die du begründen kannst.
   - type: section
     id: regel
     title: Meinung, Grund, Beispiel
@@ -46,6 +49,37 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: multiple-choice
+        id: em-gruende
+        text: "Welche Sätze sind Gründe, ein Buch zu lesen?"
+        options:
+          - text: "„Man erfährt viel darüber, wie Igel wirklich leben.“"
+            correct: true
+            info: Das beantwortet die Frage „Warum?“ und sagt etwas über das Buch.
+          - text: "„Alle in meiner Klasse haben es schon gelesen.“"
+            correct: false
+            info: Dass andere es kennen, sagt noch nicht, was am Buch gut ist.
+          - text: "„Die Kapitel sind kurz, so kommt man gut voran.“"
+            correct: true
+            info: Das sagt etwas über das Buch, das beim Entscheiden hilft.
+          - text: "„Es ist einfach ein richtig gutes, tolles Buch.“"
+            correct: false
+            info: Das wiederholt nur die Meinung. Warum es gut ist, bleibt offen.
+        explanation: Ein Grund sagt etwas über das Buch, das deine Meinung erklärt.
+      - type: single-choice
+        id: em-probe
+        text: "Ben sagt: „Du solltest das Buch lesen, weil die Hauptfigur mutig ist.“ Welches Beispiel passt dazu?"
+        options:
+          - text: "„Zum Beispiel steigt sie allein in den dunklen Keller.“"
+            correct: true
+            info: Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
+          - text: "„Zum Beispiel ist der Keller im Buch sehr dunkel.“"
+            correct: false
+            info: Das beschreibt den Ort, nicht was die Figur tut.
+          - text: "„Zum Beispiel hat sie zwei beste Freunde im Dorf.“"
+            correct: false
+            info: Freunde haben zeigt nichts darüber, ob sie mutig ist.
+        explanation: Das Beispiel zeigt genau die Begründung.
       - type: vue-component
         id: em-waage
         component: Argumentbaukasten
@@ -76,20 +110,6 @@ blocks:
           rejected:
             - seed: 1
               answer: { "these": "these-pro", "begruendung": "keller-pro1-e", "beispiel": "keller-pro1-b" }
-      - type: single-choice
-        id: em-probe
-        text: "Ben sagt: „Du solltest das Buch lesen, weil die Hauptfigur mutig ist.“ Welches Beispiel passt dazu?"
-        options:
-          - text: "„Zum Beispiel steigt sie allein in den dunklen Keller.“"
-            correct: true
-            info: Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
-          - text: "„Zum Beispiel ist der Keller im Buch sehr dunkel.“"
-            correct: false
-            info: Das beschreibt den Ort, nicht was die Figur tut.
-          - text: "„Zum Beispiel hat sie zwei beste Freunde im Dorf.“"
-            correct: false
-            info: Freunde haben zeigt nichts darüber, ob sie mutig ist.
-        explanation: Das Beispiel zeigt genau die Begründung.
   - type: section
     id: jetzt-du
     title: Deine Empfehlung

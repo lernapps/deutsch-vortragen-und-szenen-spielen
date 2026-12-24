@@ -13,12 +13,12 @@
         grund: "Die Gans lacht und spottet. Spott kommt kräftig.",
       }
     - {
-        text: "Ich fliege trotzdem zum Fest!",
+        text: "Ich fliege trotzdem zum Fest, so wie ich eben bin!",
         richtig: [lauter],
         grund: "Sie stampft und lässt sich nicht abhalten. Das klingt kräftig.",
       }
     - {
-        text: "So hoch … war ich noch nie.",
+        text: "So hoch war ich noch nie.",
         richtig: [langsamer, leiser],
         grund: "Sie zittert und schaut nach unten. Die Angst bremst die Stimme.",
       }
