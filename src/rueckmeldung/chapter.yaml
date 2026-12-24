@@ -2,3 +2,11 @@
 title: Rückmeldung geben
 summary: Einen Vortrag mit dem Feedback-Bogen prüfen und eine faire Rückmeldung geben.
 pages: [vortrag-pruefen, rueckmeldung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /rueckmeldung/vortrag-pruefen/#vp-kriterium
+        - /rueckmeldung/vortrag-pruefen/#vp-notizen
+    - exercises:
+        - /rueckmeldung/rueckmeldung/#rm-botschaft
+        - /rueckmeldung/rueckmeldung/#rm-umformen

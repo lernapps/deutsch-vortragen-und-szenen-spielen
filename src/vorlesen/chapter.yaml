@@ -2,3 +2,8 @@
 title: Vorlesen und vortragen
 summary: Pausen, Betonung, laut und leise planen und ein Gedicht auswendig vortragen.
 pages: [partitur, gedicht]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vorlesen/partitur/#pa-pausen
+        - /vorlesen/partitur/#pa-stellen

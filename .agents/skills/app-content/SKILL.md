@@ -75,7 +75,8 @@ Spatzen“ (gemeinfrei), Wortlaut an einer Ausgabe geprüft. Alle anderen Texte 
 ## Adding a chapter or round
 
 Ordner mit `chapter.yaml` und Seiten anlegen, in `src/app.yaml` eintragen, Seiten nach „Content structure“ bauen, Daten
-nach `src/data/`, `npx --no -- lernapps check`, committen.
+nach `src/data/`, `npx --no -- lernapps check`, committen. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie
+Skill `lernapps-explainer-self-assessment` sagt (das Gedicht bleibt draußen: Auswendiglernen prüft man beim Vortragen).
 
 ## Rules learned from mistakes
 

@@ -2,3 +2,11 @@
 title: Ein Buch vorstellen
 summary: Aufbau, Leseprobe und eine begründete Empfehlung.
 pages: [aufbau-und-leseprobe, empfehlung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /buch/aufbau-und-leseprobe/#bu-probe
+        - /buch/aufbau-und-leseprobe/#bu-ende
+    - exercises:
+        - /buch/empfehlung/#em-probe
+        - /buch/empfehlung/#em-stecken
