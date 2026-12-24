@@ -1,10 +1,10 @@
 # Texte des Argumentationsbaukastens (K-10). Ein Datensatz; Wortlaut aus lernapps/deutsch-miteinander-sprechen-und-ueberzeugen.
-- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
-  aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
-  aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
-  aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
+- aufgabeStecken: "Frage: {frage} Steck ein Argument. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenPro: "Frage: {frage} Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenContra: "Frage: {frage} Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeWaage: "Frage: {frage} Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
   aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
-  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz? Jede Art kommt zweimal vor."
+  aufgabeSortieren: "Frage: {frage} Was ist jeder Satz? Jede Art kommt zweimal vor."
   vorrat: Bausteine
   argument: Dein Argument
   leer: "(leer)"
@@ -15,8 +15,8 @@
   frageBegruendung: Warum?
   slotBeispiel: Beispiel
   frageBeispiel: "Woran sieht man, dass das stimmt?"
-  seiteFuer: "Das Argument soll dafür sein: „{frage}“"
-  seiteGegen: "Das Argument soll dagegen sein: „{frage}“"
+  seiteFuer: "Das Argument soll dafür sein. Frage: {frage}"
+  seiteGegen: "Das Argument soll dagegen sein. Frage: {frage}"
   waagePro: Pro
   waageContra: Contra
   waageGleich: "{pro}, {contra}: Die Waage steht gerade."

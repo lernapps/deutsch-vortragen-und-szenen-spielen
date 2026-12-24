@@ -108,7 +108,7 @@ blocks:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
             leer: hier ablegen
@@ -138,8 +138,8 @@ blocks:
             info: Auch eine Handlung darf in der Regieanweisung stehen.
           - text: "Die Katze öffnet die Tür."
             correct: true
-            info: Ohne Rollenname und Klammern weiß man nicht, dass es eine Regieanweisung ist.
-        explanation: Jede Zeile braucht den Namen, alles nicht Gesprochene steht in Klammern.
+            info: Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+        explanation: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
   - type: section
     id: jetzt-du
     title: Schreib deine Szene

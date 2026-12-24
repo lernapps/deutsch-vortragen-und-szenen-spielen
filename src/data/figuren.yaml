@@ -16,7 +16,7 @@
       grund: "Sie fragt, ob die Gans ihr etwas zeigt, und spricht leise."
     - id: be-trotz
       text: "BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!"
-      passend: ["Berta lässt sich nicht aufhalten."]
+      passend: ["Berta lässt sich von niemandem vom Fest abhalten."]
       falsch:
         [
           "Berta ist beleidigt und gibt das Fliegen auf.",
@@ -26,7 +26,7 @@
       grund: "„Trotzdem“ und das Stampfen zeigen: Sie macht weiter."
     - id: be-mut
       text: "BERTA: (schaut nach unten, zittert) So hoch war ich noch nie."
-      passend: ["Berta bekommt in der Höhe Angst."]
+      passend: ["Berta bekommt so hoch oben auf einmal Angst."]
       falsch:
         [
           "Berta ist stolz, dass sie so hoch gekommen ist.",
@@ -50,7 +50,7 @@
       grund: "Das Lachen und die Frage zeigen Spott."
     - id: ga-stolz
       text: "GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin."
-      passend: ["Die Gans will bewundert werden."]
+      passend: ["Die Gans will, dass Berta sie dafür bewundert."]
       falsch:
         [
           "Die Gans will Berta Mut machen.",

@@ -15,7 +15,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
 
-          „Du hast total genuschelt!“ oder „Ich habe hinten das Wort „Winterschlaf“ nicht verstanden. Sprich es nächstes
+          „Du hast total genuschelt!“ oder „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sprich es nächstes
           Mal langsamer.“ Welches würdest du lieber hören?
   - type: section
     id: regel
@@ -31,6 +31,7 @@ blocks:
           - ["1. Gelungen", "„Mir hat gefallen, dass du …“"]
           - ["Dazwischen, wenn nötig", "„Bei … habe ich …“ (was dir auffiel)"]
           - ["2. Tipp", "„Beim nächsten Mal wünsche ich mir, dass du …“"]
+          - ["Am Ende, wenn du magst", "etwas Freundliches"]
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
@@ -63,13 +64,13 @@ blocks:
         id: rm-botschaft
         text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
         options:
-          - text: "„Deine Frage am Anfang war gut, aber du klebst immer am Blatt.“"
+          - text: "„Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“"
             correct: false
             info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
-          - text: "„Deine Frage am Anfang war gut, und du kannst das wirklich.“"
+          - text: "„Mir hat deine Frage gefallen, und du kannst das wirklich.“"
             correct: false
             info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“"
+          - text: "„Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“"
             correct: true
             info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
         explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
@@ -97,12 +98,12 @@ blocks:
           - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
             correct: false
             info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
-          - text: "„Ich habe die Namen nicht verstanden. Sprich sie deutlich.“"
+          - text: "„Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“"
             correct: true
             info: "Was du wahrgenommen hast, wo, und was anders sein kann."
           - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
             correct: false
-            info: "Freundlich, aber Tom weiß weder die Stelle noch, was er tun soll."
+            info: "Freundlich, aber man erfährt weder die Stelle noch, was man tun soll."
         explanation: "Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle."
   - type: section
     id: jetzt-du

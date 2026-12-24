@@ -125,7 +125,7 @@ blocks:
           - text: "Mein Thema ist das Fahrrad. Ein Fahrrad hat zwei Räder."
             correct: false
             info: "Das Thema ist genannt, aber neugierig macht es nicht: Das weiß jeder."
-          - text: "Wer ist heute geradelt? Ich zeige euch, wie das sicher geht."
+          - text: "Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt."
             correct: true
             info: "Die Frage holt alle ab, und der zweite Satz sagt, worum es geht."
         explanation: "Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema."

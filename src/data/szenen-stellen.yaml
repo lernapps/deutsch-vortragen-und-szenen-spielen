@@ -56,7 +56,7 @@
       }
     - {
         text: "MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.",
-        richtig: [langsamer],
+        richtig: [langsamer, leiser],
         grund: "Gähnen und langsames Strecken bremsen das Tempo.",
       }
     - { text: "TOM: (ruft, rennt los) Da hinten fährt er!", richtig: [lauter, schneller], grund: "Er ruft und rennt." }

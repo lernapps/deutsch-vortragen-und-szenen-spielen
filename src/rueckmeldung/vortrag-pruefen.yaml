@@ -129,7 +129,8 @@ blocks:
         id: vp-echt
         task: |
           Hör jemandem zwei Minuten beim Erzählen oder Vorlesen zu (jemand zu Hause oder ein Video). Schreib zu den
-          Fragen 1 bis 3 des Feedback-Bogens je eine Beobachtung auf, mit der Stelle.
+          Fragen 1 bis 3 des Feedback-Bogens (Stimme und Blick, Betonung und Pausen, Stichwortzettel
+          und Plakat) je eine Beobachtung auf, mit der Stelle.
         points:
           - text: Zu jeder Frage habe ich etwas notiert, das ich gesehen oder gehört habe.
             source: /rueckmeldung/vortrag-pruefen/#regel

@@ -33,7 +33,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              **So klappt es:** „In „Das Licht im Keller“ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
+              **So klappt es:** „In ‚Das Licht im Keller‘ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
 
               **So nicht:** „Nora findet das Licht, geht runter, und am Ende hatte nur ihr Opa die Lampe vergessen.“
       - type: note
@@ -80,7 +80,7 @@ blocks:
         id: bu-reihe
         text: Bring Miras Buchvorstellung in eine gute Reihenfolge.
         items:
-          - "„Mein Buch heißt „Das Licht im Keller“ und ist eine Gruselgeschichte von Jon Reh.“"
+          - "„Mein Buch heißt ‚Das Licht im Keller‘ und ist eine Gruselgeschichte von Jon Reh.“"
           - "„Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“"
           - "„Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“"
           - "„Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“"
@@ -107,7 +107,7 @@ blocks:
         id: bu-eigenes
         task: |
           Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche
-          Stelle du vorliest (Seite und erster Satz) und warum gerade diese.
+          Stelle du vorliest (Seite und erster Satz) und warum gerade diese. Streich in der Stelle an, wo du Pausen machst.
         points:
           - text: Ich habe Figur und Problem genannt, aber nicht das Ende.
             source: /buch/aufbau-und-leseprobe/#regel

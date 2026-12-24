@@ -15,7 +15,7 @@
       }
     - {
         id: kuh-pro1-e,
-        text: "Als die Kuh im Tierladen Salz mit Zucker verwechselt, musste ich laut lachen.",
+        text: "Als die Kuh im Tierladen Salz mit Zucker verwechselte, musste ich laut lachen.",
         typ: beispiel,
         seite: pro,
         argumentId: kuh-pro1,
@@ -104,7 +104,7 @@
       }
     - {
         id: keller-pro1-e,
-        text: "Als im dunklen Keller plötzlich eine Lampe angeht, konnte ich nicht aufhören.",
+        text: "Als im dunklen Keller plötzlich eine Lampe anging, konnte ich nicht aufhören.",
         typ: beispiel,
         seite: pro,
         argumentId: keller-pro1,

@@ -55,7 +55,7 @@ blocks:
     blocks:
       - type: matching
         id: zp-stichwort
-        text: Welches Stichwort erinnert dich an welchen Satz?
+        text: Dein Vortrag ist über den Igel. Welches Stichwort erinnert dich an welchen Satz?
         pairs:
           - { left: "Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen.", right: "Winterschlaf" }
           - { left: "Sobald es dunkel ist, geht er los und sucht etwas zu fressen.", right: "nachts: Futtersuche" }
@@ -132,7 +132,7 @@ blocks:
             info: Dann spricht sie zur Wand, und die Zuhörer können selbst lesen.
           - text: Sie hält die Karte bei den Zahlen vor ihr Gesicht.
             correct: false
-            info: Genau ist gut, aber so sieht und hört man sie schlechter.
+            info: Zahlen darfst du ablesen, aber nicht mit der Karte vor dem Gesicht.
           - text: Sie blickt kurz auf die Karte und dann wieder hoch.
             correct: true
             info: Genau dafür ist der Zettel da.

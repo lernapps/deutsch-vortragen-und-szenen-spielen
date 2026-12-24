@@ -16,7 +16,7 @@ blocks:
           Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
 
           Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
-          Szene „Berta will fliegen“: Gleich spielst du sie.
+          Szene „Berta will fliegen“: Gleich spielst du diese oder eine andere kurze Szene.
       - type: quote
         text: |
           BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
@@ -64,9 +64,9 @@ blocks:
         id: sp-stimme
         text: "In einer neuen Szene sagt Berta: „Mir ist gar nicht kalt.“ Sie friert, will es aber vor der Gans verbergen. Wie spielst du das?"
         options:
-          - text: Laut und kräftig, mit festem Stand und hohem Kinn
+          - text: Laut und munter, und dabei reibt sie sich beide Arme
             correct: false
-            info: So spielt man jemanden, der sich durchsetzen will. Vom Frieren bleibt nichts zu sehen.
+            info: Die Stimme tut fröhlich, aber das Reiben verrät das Frieren ganz offen.
           - text: Leise, mit festem Lächeln und hochgezogenen Schultern
             correct: true
             info: Das Lächeln soll verbergen, die Schultern und die leise Stimme verraten das Frieren.

@@ -29,7 +29,7 @@ blocks:
         rows:
           - [These, "Was meine ich?", "Du solltest „Das Licht im Keller“ lesen."]
           - [Begründung, "Warum?", "Die Spannung bleibt bis zum Schluss."]
-          - [Beispiel, "Woran sieht man das?", "Als unten die Lampe angeht, konnte ich nicht aufhören."]
+          - [Beispiel, "Woran sieht man das?", "Als unten die Lampe anging, konnte ich nicht aufhören."]
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
@@ -85,7 +85,7 @@ blocks:
             info: Das beschreibt den Ort, nicht was die Figur tut.
           - text: "„Zum Beispiel hat sie zwei beste Freunde im Dorf.“"
             correct: false
-            info: Freunde haben zeigt nichts darüber, ob sie mutig ist.
+            info: Dass sie Freunde hat, zeigt nicht, ob sie mutig ist.
         explanation: Das Beispiel zeigt genau die Begründung.
       - type: vue-component
         id: em-waage
@@ -138,7 +138,7 @@ blocks:
           - text: Meine Empfehlung hat ganze Sätze.
             kind: form
         solution: |
-          „Ich empfehle „Die Kuh, die rückwärts flog“, weil man oft lachen muss. Zum Beispiel verwechselt die Kuh im
+          „Ich empfehle ‚Die Kuh, die rückwärts flog‘, weil man oft lachen muss. Zum Beispiel verwechselt die Kuh im
           Laden Salz und Zucker und merkt es erst beim Tee. Wer gern lustige Tiergeschichten hat, wird Spaß haben.“
       - type: vue-component
         id: em-bogen

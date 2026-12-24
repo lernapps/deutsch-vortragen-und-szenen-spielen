@@ -10,7 +10,7 @@
       }
     - {
         text: "Dann sagte Jule ganz leise: „Hört ihr das?“",
-        richtig: [leiser],
+        richtig: [leiser, langsamer],
         grund: "„ganz leise“ sagt dir, wie Jule spricht.",
       }
     - {
@@ -54,7 +54,7 @@
       }
     - {
         text: "„Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“",
-        richtig: [leiser],
+        richtig: [leiser, langsamer],
         grund: "„flüsterte“ sagt dir, wie er spricht.",
       }
 - id: kueche
@@ -72,7 +72,7 @@
       }
     - {
         text: "Unter dem Tisch hörte man es ganz leise schmatzen.",
-        richtig: [leiser],
+        richtig: [leiser, langsamer],
         grund: "„ganz leise“ sagt, wie es klingt.",
       }
     - {
