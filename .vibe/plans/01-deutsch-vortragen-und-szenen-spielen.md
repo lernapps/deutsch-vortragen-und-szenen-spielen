@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-vortragen-und-szenen-spielen, first version
@@ -215,7 +215,7 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 - [x] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
 - [x] Kapitel 2: partitur (Sprechpartitur pausen und stellen) und gedicht (Gedichtluecken).
 - [x] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
-- [ ] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
+- [x] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
 - [ ] Kapitel 5: aufbau-und-leseprobe und empfehlung (Argumentbaukasten kopiert).
 - [ ] Kapitel 6: recap, szene-untersuchen (Figurenkarte), szene-spielen, szene-schreiben (Szenenzeile).
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

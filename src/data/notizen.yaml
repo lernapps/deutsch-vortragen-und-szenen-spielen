@@ -1,0 +1,60 @@
+# Notizen nach einem Vortrag (Komponente Checkliste, K-02). Für diese App geschrieben (CC BY 4.0). Je Frage des
+# Feedback-Bogens gelungene und nicht gelungene Beobachtungen. Keine verrät sich durch ein einzelnes Wort.
+- {
+    frage: stimme,
+    gut: true,
+    text: "Ich war erst aufgeregt, dann ruhig. Die letzte Reihe hat jedes Wort verstanden, und ich habe oft hochgeschaut.",
+  }
+- {
+    frage: stimme,
+    gut: true,
+    text: "Ich habe lieber langsam als schnell geredet und beim Sprechen nacheinander verschiedene Kinder angesehen.",
+  }
+- {
+    frage: stimme,
+    gut: true,
+    text: "Niemand hat nachgefragt, was ich gesagt habe. Auf mein Blatt habe ich nur kurz geschaut.",
+  }
+- { frage: stimme, gut: false, text: "Ich war laut genug, habe aber fast nur das Kind in der ersten Reihe angesehen." }
+- { frage: stimme, gut: false, text: "Ich habe laut geredet, aber so schnell, dass die Endungen verschluckt waren." }
+- {
+    frage: stimme,
+    gut: false,
+    text: "Vorn saß alles still, doch hinten hat jemand zweimal gefragt, wie das Tier heißt.",
+  }
+- {
+    frage: sinn,
+    gut: true,
+    text: "Vor der wichtigsten Zahl habe ich kurz gewartet und sie dann deutlicher gesprochen.",
+  }
+- {
+    frage: sinn,
+    gut: true,
+    text: "Am Satzende habe ich Pausen gemacht. Bei „nicht giftig“ habe ich „nicht“ betont, darauf kam es an.",
+  }
+- {
+    frage: sinn,
+    gut: true,
+    text: "Als ich vom Schleichen erzählte, wurde ich langsamer. Die Pausen saßen an den Punkten.",
+  }
+- { frage: sinn, gut: false, text: "Ich habe alle Sätze im gleichen Ton aneinandergehängt, ohne einmal abzusetzen." }
+- { frage: sinn, gut: false, text: "Ich habe mitten in „im / Winter“ eine lange Pause gemacht und am Satzende keine." }
+- { frage: sinn, gut: false, text: "Jedes letzte Wort habe ich betont, auch wenn es gar nicht wichtig war." }
+- {
+    frage: zettel,
+    gut: true,
+    text: "Auf meinen Karten standen nur Wörter und Zahlen. Die Sätze habe ich selbst gebildet.",
+  }
+- { frage: zettel, gut: true, text: "Ich habe auf das Bild des Plakats gezeigt und dabei zur Klasse gesprochen." }
+- {
+    frage: zettel,
+    gut: true,
+    text: "Einmal habe ich den Faden verloren, kurz auf die Karte geschaut und frei weitergesprochen.",
+  }
+- { frage: zettel, gut: false, text: "Ich habe meine Karte Wort für Wort vorgelesen, weil ganze Sätze darauf standen." }
+- {
+    frage: zettel,
+    gut: false,
+    text: "Auf dem Plakat stand so viel Text, dass alle gelesen haben, statt mir zuzuhören.",
+  }
+- { frage: zettel, gut: false, text: "Ich habe mich zum Plakat gedreht und davon abgelesen." }
