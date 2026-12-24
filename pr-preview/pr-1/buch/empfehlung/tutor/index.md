@@ -66,6 +66,11 @@ Die drei Teile:
 
 **So nicht:** „Lies es, sonst rede ich nicht mehr mit dir.“ Das ist Druck, kein Grund.
 
+**Merke: Keine Gründe**
+
+Drohen, schmeicheln, etwas versprechen oder „alle lesen das“ überredet nur. Wägst du ab, sammelst du, was
+für das Buch spricht (Pro) und was dagegen (Contra).
+
 **Merke: Typischer Fehler**
 
 Ein Beispiel aus einer anderen Stelle belegt deine Begründung nicht. Prüf: Sieht man daran genau das, was
@@ -208,7 +213,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, lang
   - P1 (Inhalt) Ich habe gesagt, ob ich das Buch empfehle. Quelle: [/buch/empfehlung/#regel](../../../buch/empfehlung/#regel)
   - P2 (Inhalt) Ich habe einen Grund genannt, der die Frage „Warum?“ beantwortet. Quelle: [/buch/empfehlung/#regel](../../../buch/empfehlung/#regel)
   - P3 (Inhalt) Ich habe ein Beispiel aus dem Buch genannt, das genau diesen Grund zeigt. Quelle: [/buch/empfehlung/#regel](../../../buch/empfehlung/#regel)
-  - P4 (Inhalt) Ich habe ohne Werbespruch oder Druck gesprochen. Quelle: [/buch/empfehlung/#regel](../../../buch/empfehlung/#regel)
+  - P4 (Inhalt) Ich habe ohne Druck, Schmeichelei oder Versprechen gesprochen. Quelle: [/buch/empfehlung/#regel](../../../buch/empfehlung/#regel)
   - P5 (Form) Meine Empfehlung hat ganze Sätze.
 - Musterantwort: „Ich empfehle „Die Kuh, die rückwärts flog“, weil man oft lachen muss. Zum Beispiel verwechselt die Kuh im Laden Salz und Zucker und merkt es erst beim Tee. Wer gern lustige Tiergeschichten hat, wird Spaß haben.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

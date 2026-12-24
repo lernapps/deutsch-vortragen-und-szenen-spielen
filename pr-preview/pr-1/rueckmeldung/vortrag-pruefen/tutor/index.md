@@ -111,12 +111,12 @@ Als Nächstes machst du aus deinen Notizen eine Rückmeldung, die man gern hört
 
 ### Aufgabe vp-kriterium
 
-- Aufgabe: Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht, und dabei zur Wand geschaut.“ Zu welcher Frage gehört das am ehesten?
+- Aufgabe: Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht.“ Zu welcher Frage des Feedback-Bogens gehört das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Betont er so, dass man den Sinn hört? – Davon steht nichts in der Notiz. Es geht darum, wohin er spricht und woher er abliest.
-  - ✓ Spricht er frei, und hilft das Plakat? – Er liest vom Plakat ab, statt frei zu sprechen. Das Plakat hilft dann nicht.
-  - ✗ Passt seine Lautstärke zum Raum? – Wer zur Wand spricht, ist vielleicht schlechter zu hören. Vom Ablesen sagt diese Frage aber nichts.
+  - ✗ Spricht er laut, langsam und deutlich genug? – Wie laut oder schnell er war, steht nicht in der Notiz.
+  - ✗ Betont er so, dass man den Sinn hört? – Von Betonung und Pausen steht nichts in der Notiz.
+  - ✓ Spricht er frei, und hilft das Plakat? – Er liest ab, statt frei zu sprechen. Das Plakat hilft dann nicht.
 - Lösung: Spricht er frei, und hilft das Plakat?
 - Erklärung: Ordne jede Beobachtung der Frage zu, die sie beantwortet.
 - Link: [../?via=tutor#vp-kriterium](../?via=tutor#vp-kriterium)

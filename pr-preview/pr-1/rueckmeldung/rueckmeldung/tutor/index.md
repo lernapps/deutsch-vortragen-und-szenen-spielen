@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=rm-botschaft`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=rm-reihe`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/rueckmeldung/rueckmeldung/?via=tutor#rm-botschaft`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/rueckmeldung/rueckmeldung/?via=tutor#rm-reihe`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -50,13 +50,14 @@ Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person 
 „Du hast total genuschelt!“ oder „Ich habe hinten das Wort „Winterschlaf“ nicht verstanden. Sprich es nächstes
 Mal langsamer.“ Welches würdest du lieber hören?
 
-### Die zwei Schritte
+### Erst gelungen, dann ein Tipp
 
 - **Ich-Botschaft**: Ein Satz, der sagt, was du wahrgenommen hast oder dir wünschst, ohne die andere Person anzugreifen.
 
 Erst das Gelungene, dann der Tipp:
 - Schritt | So fängst du an
 - 1. Gelungen | „Mir hat gefallen, dass du …“
+- Dazwischen, wenn nötig | „Bei … habe ich …“ (was dir auffiel)
 - 2. Tipp | „Beim nächsten Mal wünsche ich mir, dass du …“
 
 **Beispiel: Beispiel und Gegenbeispiel**
@@ -72,13 +73,13 @@ Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle un
 
 ### Übungen
 
+- Aufgabe `rm-reihe` (unten)
+
 - Aufgabe `rm-botschaft` (unten)
 
 - Aufgabe `rm-tipps` (unten)
 
 - Aufgabe `rm-umformen` (unten)
-
-- Aufgabe `rm-reihe` (unten)
 
 ### Jetzt gibst du Rückmeldung
 
@@ -86,15 +87,23 @@ Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle un
 
 Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie oder er laut, langsam und deutlich genug, und schaut die Zuhörer an? 2. Betont sie oder er so, dass man den Sinn hört? 3. Spricht sie oder er frei mit Stichwortzettel, und hilft das Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? Frage 4 ist neu.
 
+### Aufgabe rm-reihe
+
+- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. „Deine Frage am Anfang hat mich sofort gepackt.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
+- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
+- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
+
 ### Aufgabe rm-botschaft
 
 - Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Dein Anfang war toll, aber du klebst am Schluss am Blatt.“ – Das Lob ist gut, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
-  - ✗ „Dein Anfang war toll, und insgesamt kannst du das gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
-  - ✓ „Dein Anfang war toll. Ich wünsche mir am Schluss Blickkontakt.“ – Erst das Gelungene, dann ein Wunsch in der Ich-Form mit einer Stelle.
-- Lösung: „Dein Anfang war toll. Ich wünsche mir am Schluss Blickkontakt.“
+  - ✗ „Deine Frage am Anfang war gut, aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Deine Frage am Anfang war gut, und du kannst das wirklich.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
+- Lösung: „Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“
 - Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
 - Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
 
@@ -104,28 +113,24 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Mach nach jedem Unterpunkt eine kurze Pause.“ – Man weiß, wann und was.
-  - ✗ „Streng dich beim nächsten Mal einfach mehr an.“ – Was anders sein soll, bleibt offen.
+  - ✗ „Sprich beim nächsten Mal bitte viel besser.“ – Was anders sein soll, bleibt offen.
   - ✓ „Schreib die Stichwörter größer auf die Karten.“ – Eine klare Handlung, die man sofort tun kann.
-  - ✗ „Der ganze Vortrag sollte irgendwie anders sein.“ – Ohne Stelle und ohne Handlung hilft das nicht.
+  - ✗ „Sei beim nächsten Mal nicht so nervös.“ – Wie das gehen soll und wo, bleibt offen.
 - Lösung: „Mach nach jedem Unterpunkt eine kurze Pause.“; „Schreib die Stichwörter größer auf die Karten.“
 - Erklärung: Ein Tipp nennt eine Handlung und oft eine Stelle.
 - Link: [../?via=tutor#rm-tipps](../?via=tutor#rm-tipps)
 
 ### Aufgabe rm-umformen
 
-- Aufgabe: Welche Ich-Botschaft passt zu welchem Du-Vorwurf?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Du redest viel zu schnell! – Ich kam beim Teil über das Nest nicht mit. Sprich dort langsamer.; Du nuschelst! – Ich habe die Namen nicht verstanden. Sprich sie bitte deutlich aus.; Dein Plakat ist chaotisch! – Ich wusste nicht, wo ich anfangen soll. Ordne die Teile untereinander.; Du hast nie hochgeschaut! – Ich hätte gern öfter Blickkontakt gehabt, vor allem am Ende.
+- Aufgabe: „Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Ich finde, du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
+  - ✓ „Ich habe die Namen nicht verstanden. Sprich sie deutlich.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
+  - ✗ „Ich habe manchmal etwas nicht ganz so gut verstanden.“ – Freundlich, aber Tom weiß weder die Stelle noch, was er tun soll.
+- Lösung: „Ich habe die Namen nicht verstanden. Sprich sie deutlich.“
 - Erklärung: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
 - Link: [../?via=tutor#rm-umformen](../?via=tutor#rm-umformen)
-
-### Aufgabe rm-reihe
-
-- Aufgabe: Eine ausführliche Rückmeldung: erst gelungen, dann was dir auffiel, dann der Tipp. Bring sie in die Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Mir hat gefallen, wie du die Frage am Anfang gestellt hast, da war ich sofort dabei.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
-- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
-- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
 
 ### Aufgabe rm-geben
 

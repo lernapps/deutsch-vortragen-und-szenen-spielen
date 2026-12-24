@@ -47,7 +47,16 @@ Eine Rolle mit passender Stimme, Mimik, Gestik und Haltung spielen.
 
 Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
 
-Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei?
+Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
+Szene „Berta will fliegen“: Gleich spielst du sie.
+
+> BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
+> GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
+> BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!\
+> GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin.\
+> BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.
+>
+> – Szene für diese App
 
 ### So spielst du eine Rolle
 
@@ -59,6 +68,12 @@ Vom Wunsch zum Spiel:
 - Angst verbergen | leise, Schultern hoch, ein festes Lächeln
 
 - **Standbild**: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
+
+**Beispiel: Beispiel und Gegenbeispiel**
+
+**So klappt es:** Berta will Hilfe. Sie dreht sich zur Gans, öffnet die Hände und bittet leise.
+
+**So nicht:** Sie sagt die Bitte auf wie ein Gedicht, die Arme hängen, der Blick geht zum Boden.
 
 **Merke: Typischer Fehler**
 
@@ -123,7 +138,9 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?sp-stellen=n&via=tutor#sp-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Du sprichst die Zeilen aus „Berta will fliegen“. Wähle für jede eine Sprechweise. - Gans, zeigst du mir, wie man vorwärts fliegt? - Eine Kuh mit Flügeln? Dass ich nicht lache! - Ich fliege trotzdem zum Fest, so wie ich eben bin! - So hoch war ich noch nie. → Lösung: So passt es - Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - So hoch war ich noch nie.: langsamer oder leiser
+  - Nr. 1: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BAUER: (ruft) Gib mir den Hut! - GANS: (schaut sich um) Welchen Hut meinst du? - BAUER: (seufzt, sehr müde) Den auf deinem Kopf. - GANS: (flüstert) Oh. Den habe ich ganz vergessen. → Lösung: So passt es - BAUER: (ruft) Gib mir den Hut!: lauter - GANS: (schaut sich um) Welchen Hut meinst du?: wie sonst - BAUER: (seufzt, sehr müde) Den auf deinem Kopf.: langsamer oder leiser - GANS: (flüstert) Oh. Den habe ich ganz vergessen.: leiser
+  - Nr. 2: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - MIA: (liest den Fahrplan) Der Bus kommt um acht. - TOM: (springt auf, erschrocken) Es ist schon acht! - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich. - TOM: (ruft, rennt los) Da hinten fährt er! → Lösung: So passt es - MIA: (liest den Fahrplan) Der Bus kommt um acht.: wie sonst - TOM: (springt auf, erschrocken) Es ist schon acht!: lauter oder schneller - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.: langsamer - TOM: (ruft, rennt los) Da hinten fährt er!: lauter oder schneller
+  - Nr. 3: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt? - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache! - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin! - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie. → Lösung: So passt es - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.: langsamer oder leiser
 
 ### Aufgabe sp-spiel
 

@@ -73,11 +73,11 @@ jemandem vor, der das Buch nicht kennt.
 
 - Aufgabe `bu-teile` (unten)
 
+- Aufgabe `bu-ende` (unten)
+
 - Aufgabe `bu-reihe` (unten)
 
 - Aufgabe `bu-probe` (unten)
-
-- Aufgabe `bu-ende` (unten)
 
 ### Jetzt du
 
@@ -90,6 +90,19 @@ jemandem vor, der das Buch nicht kennt.
 - Lösung: „Das Buch stammt von Ada Sturm und ist eine lustige Tiergeschichte.“ – Das Buch; „Kuh Berta kann nur rückwärts fliegen und will trotzdem zum Fest im Dorf.“ – Worum geht es; „Ich lese euch vor, wie Berta zum ersten Mal abhebt.“ – Leseprobe; „Ich empfehle es, weil man beim Salz im Tee laut lachen muss.“ – Meine Meinung
 - Erklärung: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
 - Link: [../?via=tutor#bu-teile](../?via=tutor#bu-teile)
+
+### Aufgabe bu-ende
+
+- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
+  - ✓ Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+  - ✓ Die Gans ist in Wahrheit der verkleidete Bürgermeister. – Die Überraschung am Schluss ist damit weg.
+- Lösung: Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh.; Die Gans ist in Wahrheit der verkleidete Bürgermeister.
+- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
+- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
 
 ### Aufgabe bu-reihe
 
@@ -111,19 +124,6 @@ jemandem vor, der das Buch nicht kennt.
 - Erklärung: Eine gute Leseprobe ist kurz, spannend und verständlich.
 - Link: [../?via=tutor#bu-probe](../?via=tutor#bu-probe)
 
-### Aufgabe bu-ende
-
-- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
-  - ✓ Am Schluss landet Berta rückwärts auf dem Fest und wird Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
-  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
-  - ✓ Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister. – Die Überraschung am Schluss ist damit weg.
-- Lösung: Am Schluss landet Berta rückwärts auf dem Fest und wird Ehrenkuh.; Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister.
-- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
-- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
-
 ### Aufgabe bu-eigenes
 
 - Aufgabe: Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche Stelle du vorliest (Seite und erster Satz) und warum gerade diese.
@@ -132,7 +132,8 @@ jemandem vor, der das Buch nicht kennt.
   - P1 (Inhalt) Ich habe Figur und Problem genannt, aber nicht das Ende. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
   - P2 (Inhalt) Meine Leseprobe ist kurz und auch ohne das ganze Buch verständlich. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
   - P3 (Inhalt) Ich habe begründet, warum die Stelle neugierig macht. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
-  - P4 (Inhalt) Ich habe mir vorher angestrichen, wo ich Pausen mache. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
+  - P4 (Form) Ich habe in ganzen Sätzen geschrieben.
+  - P5 (Inhalt) Ich habe mir vorher angestrichen, wo ich Pausen mache. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
 - Musterantwort: „Das Licht im Keller“ von Jon Reh. Nora hört nachts Geräusche im Keller, obwohl dort niemand sein dürfte. Ich lese Seite 12 vor, ab „Nora stand still.“ Die Stelle ist spannend, weil man nicht weiß, wer das Licht anmacht, und man versteht sie, ohne das Buch zu kennen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#bu-eigenes](../?via=tutor#bu-eigenes)

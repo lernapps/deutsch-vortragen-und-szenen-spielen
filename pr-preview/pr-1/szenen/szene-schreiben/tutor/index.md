@@ -52,6 +52,9 @@ die sagt, wer lacht. Wie weiß dann jeder, wer spricht?
 
 ### So wird aus Erzählen Spielen
 
+Für deine Szene gehst du wieder den Schreibfahrplan ab: Ziel, Plan,
+Schreiben, Überarbeiten.
+
 Was aus den Teilen wird:
 - In der Geschichte | Im Spieltext
 - die Gans lachte | GANS: (lacht)
@@ -75,9 +78,9 @@ Sonst geht es verloren.
 
 ### Übungen
 
-- Aufgabe `ss-zeile` (unten)
-
 - Aufgabe `ss-zeichen` (unten)
+
+- Aufgabe `ss-zeile` (unten)
 
 - Aufgabe `ss-fahrplan` (unten)
 
@@ -91,6 +94,18 @@ Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und 
 Nimm deinen Feedback-Bogen mit zu deinem nächsten Auftritt.
 
 Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonung und Pausen. 3. Stichwortzettel und Plakat. 4. Erst Gelungenes, dann Tipp. 5. Beispiel aus dem Buch. 6. Stimme, Mimik und Gestik zur Rolle.
+
+### Aufgabe ss-zeichen
+
+- Aufgabe: Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ BAUER: „Gib mir den Hut!“, ruft er. – Im Spieltext stehen weder Anführungszeichen noch „ruft er“.
+  - ✓ BAUER: (ruft) Gib mir den Hut! – Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
+  - ✗ BAUER: ruft, gib mir den Hut! – „ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit.
+- Lösung: BAUER: (ruft) Gib mir den Hut!
+- Erklärung: Name, Regie, Rede.
+- Link: [../?via=tutor#ss-zeichen](../?via=tutor#ss-zeichen)
 
 ### Aufgabe ss-zeile
 
@@ -107,18 +122,6 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - Nr. 3: Aus diesem Satz soll eine Zeile im Spieltext werden. Was wird aus jedem Teil? Der Bauer rief wütend: „Halt, das ist mein Heuhaufen!“ - Teil 1: Der Bauer - Teil 2: rief - Teil 3: wütend - Teil 4: Halt, das ist mein Heuhaufen! - Rollenname - Regieanweisung - Rede - fällt weg → Lösung: BAUER: (ruft wütend) Halt, das ist mein Heuhaufen!
   - Nr. 4: Aus diesem Satz soll eine Zeile im Spieltext werden. Was wird aus jedem Teil? Die Kuh flüsterte ängstlich: „Ist der Mond heute aus Käse?“ - Teil 1: Die Kuh - Teil 2: flüsterte - Teil 3: ängstlich - Teil 4: Ist der Mond heute aus Käse? - Rollenname - Regieanweisung - Rede - fällt weg → Lösung: KUH: (flüstert ängstlich) Ist der Mond heute aus Käse?
   - Nr. 5: Aus diesem Satz soll eine Zeile im Spieltext werden. Was wird aus jedem Teil? „Ich fliege jetzt heim“, sagte die Gans und schüttelte die Flügel. - Teil 1: Ich fliege jetzt heim - Teil 2: sagte - Teil 3: die Gans - Teil 4: und schüttelte die Flügel - Rollenname - Regieanweisung - Rede - fällt weg → Lösung: GANS: (schüttelt die Flügel) Ich fliege jetzt heim.
-
-### Aufgabe ss-zeichen
-
-- Aufgabe: Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ BAUER: „Gib mir den Hut!“, ruft er. – Im Spieltext stehen weder Anführungszeichen noch „ruft er“.
-  - ✓ BAUER: (ruft) Gib mir den Hut! – Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
-  - ✗ BAUER: ruft, gib mir den Hut! – „ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit.
-- Lösung: BAUER: (ruft) Gib mir den Hut!
-- Erklärung: Name, Regie, Rede.
-- Link: [../?via=tutor#ss-zeichen](../?via=tutor#ss-zeichen)
 
 ### Aufgabe ss-fahrplan
 

@@ -70,12 +70,14 @@ Vom Text zum Zeichen:
 - „flüsterte“, „ganz leise“, „schlich“ | leiser, oft auch langsamer
 - „brüllte“, „rief“, „schrie“ | lauter
 - „rannte“, „so schnell sie konnten“ | schneller
+- „langsam“, „blieb stehen“, „müde“ | langsamer
+- „lief, lief, lief“ (Wiederholung) | schneller oder langsamer
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
-**So klappt es:** „Als Mio die Tür öffnete \| erschrak er. \|\| Im Flur stand **ein Pony**!“
+**So klappt es:** „Als Mio die Tür öffnete, \| erschrak er. \|\| Im Flur stand **ein Pony**!“
 
-**So nicht:** „Als Mio \| die \| Tür öffnete erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
+**So nicht:** „Als Mio \| die \| Tür öffnete, erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
 Wörter, die zusammengehören, und am Satzende fehlt die Pause.
 
 **Merke: Typischer Fehler**
@@ -157,7 +159,7 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?pa-stellen=n&via=tutor#pa-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Dann blieb er stehen und holte tief Luft. - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller oder langsamer - Dann blieb er stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“: leiser
+  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Sein Freund Ali sah ihm vom Rand aus zu. - Dann blieb er stehen und holte tief Luft. - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller oder langsamer - Sein Freund Ali sah ihm vom Rand aus zu.: wie sonst - Dann blieb er stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“: leiser
   - Nr. 2: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Oma stellte den Kuchen auf den Tisch. - „Wer hat meine Sahne gegessen?“, schrie Opa. - Unter dem Tisch hörte man es ganz leise schmatzen. - Langsam, ganz langsam hob Oma die Tischdecke an. - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg! → Lösung: So passt die Partitur - Oma stellte den Kuchen auf den Tisch.: wie sonst - „Wer hat meine Sahne gegessen?“, schrie Opa.: lauter - Unter dem Tisch hörte man es ganz leise schmatzen.: leiser - Langsam, ganz langsam hob Oma die Tischdecke an.: langsamer oder leiser - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!: schneller
   - Nr. 3: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Die Kinder liefen fröhlich den Waldweg entlang. - Dann sagte Jule ganz leise: „Hört ihr das?“ - Sie schlichen Schritt für Schritt in die dunkle Höhle. - Plötzlich brüllte jemand: „Raus hier!“ - Alle rannten, so schnell sie konnten, davon! → Lösung: So passt die Partitur - Die Kinder liefen fröhlich den Waldweg entlang.: wie sonst - Dann sagte Jule ganz leise: „Hört ihr das?“: leiser - Sie schlichen Schritt für Schritt in die dunkle Höhle.: langsamer oder leiser - Plötzlich brüllte jemand: „Raus hier!“: lauter - Alle rannten, so schnell sie konnten, davon!: schneller
 
