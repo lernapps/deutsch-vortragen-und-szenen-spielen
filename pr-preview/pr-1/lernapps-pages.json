@@ -72,6 +72,32 @@
       "competencies": [
         "buch-vorstellen"
       ]
+    },
+    {
+      "path": "szenen/wiederholung/",
+      "title": "Kurz wiederholt, Figuren verstehen",
+      "recap": "deutsch/figuren-untersuchen"
+    },
+    {
+      "path": "szenen/szene-untersuchen/",
+      "title": "Eine Spielszene untersuchen",
+      "competencies": [
+        "spielszene-untersuchen"
+      ]
+    },
+    {
+      "path": "szenen/szene-spielen/",
+      "title": "Spielen mit Stimme und Körper",
+      "competencies": [
+        "szenisch-spielen"
+      ]
+    },
+    {
+      "path": "szenen/szene-schreiben/",
+      "title": "Deine eigene Szene",
+      "competencies": [
+        "szene-schreiben"
+      ]
     }
   ]
 }

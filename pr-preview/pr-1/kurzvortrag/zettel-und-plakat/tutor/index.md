@@ -105,7 +105,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langs
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Unser Sprungturm ist sehr hoch und nur die Mutigen springen. – Ein ganzer Satz. Du liest ihn ab, statt zu erzählen.
   - ✓ Sprungturm: 5 m, nur Mutige – Zahl und Stichwörter erinnern dich, den Satz machst du selbst.
-  - ✗ Turm, Sachen, so was halt – Zu ungenau. Am Vortragstag weißt du nicht mehr, was gemeint war.
+  - ✗ Sprungturm, Leute, Springen – Zu ungenau. Wie hoch und wer springt, hast du dann vergessen.
 - Lösung: Sprungturm: 5 m, nur Mutige
 - Erklärung: Kurz, aber so genau, dass du dich erinnerst.
 - Link: [../?via=tutor#zp-karte](../?via=tutor#zp-karte)

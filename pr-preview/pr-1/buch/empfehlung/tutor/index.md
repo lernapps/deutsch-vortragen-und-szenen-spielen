@@ -179,8 +179,8 @@ Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, lang
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Zum Beispiel steigt sie allein in den dunklen Keller.“ – Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
-  - ✗ „Zum Beispiel ist das Buch 120 Seiten dick.“ – Die Länge zeigt nichts über den Mut der Figur.
-  - ✗ „Zum Beispiel habe ich es gestern gelesen.“ – Das zeigt nur, dass Ben es gelesen hat, nicht dass die Figur mutig ist.
+  - ✗ „Zum Beispiel ist der Keller im Buch sehr dunkel.“ – Das beschreibt den Ort, nicht was die Figur tut.
+  - ✗ „Zum Beispiel hat sie zwei beste Freunde im Dorf.“ – Freunde haben zeigt nichts darüber, ob sie mutig ist.
 - Lösung: „Zum Beispiel steigt sie allein in den dunklen Keller.“
 - Erklärung: Das Beispiel zeigt genau die Begründung.
 - Link: [../?via=tutor#em-probe](../?via=tutor#em-probe)
