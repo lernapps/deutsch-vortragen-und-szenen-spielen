@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aufbau und Leseprobe
+description: Ein Buch so vorstellen, dass andere neugierig werden, ohne das Ende zu verraten.
+competencies: [buch-vorstellen]
+scope: |
+  Eine Buchvorstellung in vier Teilen: Titel und Autorin oder Autor, worum es geht (ohne Ende), eine kurze Leseprobe,
+  die eigene Meinung mit Begründung. Eine gute Leseprobe ist kurz, spannend, verständlich und verrät das Ende nicht.
+  Typische Fehler: die ganze Handlung samt Ende erzählen, eine Leseprobe, die ohne Vorwissen nicht zu verstehen ist.
+blocks:
+  - type: section
+    id: einstieg
+    title: Neugierig machen, nicht alles verraten
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du ein **Buch vorstellen** und eine **Leseprobe** aussuchen.
+
+          Stell dir vor, jemand erzählt dir ein Buch und gleich am Anfang, wer am Ende gewinnt. Würdest du es noch lesen?
+  - type: section
+    id: regel
+    title: So ist eine Buchvorstellung gebaut
+    blocks:
+      - type: table
+        caption: Die vier Teile
+        header: [Teil, Das sagst du]
+        rows:
+          - ["1. Das Buch", "Titel, Autorin oder Autor, um welche Art Geschichte es geht."]
+          - ["2. Worum geht es", "Die Hauptfigur und ihr Problem. Kein Ende."]
+          - ["3. Leseprobe", "Eine kurze, spannende Stelle vorlesen."]
+          - ["4. Meine Meinung", "Empfehlung oder nicht, mit Begründung und Beispiel."]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** „Nora findet im Keller ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
+
+              **So nicht:** „Nora findet das Licht, geht runter, und am Ende ist es nur ihr Opa mit der Taschenlampe.“
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Eine Stelle, die man nur versteht, wenn man das ganze Buch kennt, ist keine gute Leseprobe. Lies sie
+              jemandem vor, der das Buch nicht kennt.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: bu-teile
+        text: "Zum Buch „Die Kuh, die rückwärts flog“: Zu welchem Teil gehört jeder Satz?"
+        pairs:
+          - { left: "„Das Buch stammt von Ada Sturm und ist eine lustige Tiergeschichte.“", right: "Das Buch" }
+          - {
+              left: "„Kuh Berta kann nur rückwärts fliegen und will trotzdem zum Fest im Dorf.“",
+              right: "Worum geht es",
+            }
+          - { left: "„Ich lese euch vor, wie Berta zum ersten Mal abhebt.“", right: "Leseprobe" }
+          - { left: "„Ich empfehle es, weil man beim Salz im Tee laut lachen muss.“", right: "Meine Meinung" }
+        explanation: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
+      - type: multiple-choice
+        id: bu-ende
+        text: "Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?"
+        options:
+          - text: "Berta will zum Fest, obwohl sie nur rückwärts fliegen kann."
+            correct: false
+            info: Das ist das Problem der Figur. Es macht neugierig.
+          - text: "Am Schluss gewinnt Berta den Flugwettbewerb und wird Ehrenkuh."
+            correct: true
+            info: Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+          - text: "Berta trifft unterwegs eine Gans, die ihr nicht glaubt."
+            correct: false
+            info: Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+          - text: "Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister."
+            correct: true
+            info: Die Überraschung am Schluss ist damit weg.
+        explanation: Erzähl Figur und Problem, aber nicht die Lösung.
+      - type: single-choice
+        id: bu-probe
+        text: Welche Stelle eignet sich als Leseprobe aus „Das Licht im Keller“?
+        options:
+          - text: "„Und so war alles gut, denn der Opa hatte die Lampe nur vergessen.“"
+            correct: false
+            info: Das ist das Ende. Es nimmt jede Spannung.
+          - text: "„Nora stand still. Unten klickte etwas. Dann ging das Licht wieder an.“"
+            correct: true
+            info: Kurz, spannend, ohne Vorwissen verständlich, und man will wissen, wie es weitergeht.
+          - text: "„Danach sagte er das, was er beim dritten Treffen schon gesagt hatte.“"
+            correct: false
+            info: Ohne das ganze Buch versteht niemand, wer „er“ ist und was er gesagt hat.
+        explanation: Eine gute Leseprobe ist kurz, spannend und verständlich.
+      - type: ordering
+        id: bu-reihe
+        text: Bring Miras Buchvorstellung in eine gute Reihenfolge.
+        items:
+          - "„Mein Buch heißt „Das Licht im Keller“ und ist eine Gruselgeschichte von Jon Reh.“"
+          - "„Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“"
+          - "„Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“"
+          - "„Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“"
+        explanation: Erst das Buch, dann die Handlung, dann die Probe, dann deine Meinung.
+  - type: section
+    id: jetzt-du
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: bu-eigenes
+        task: |
+          Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche
+          Stelle du vorliest (Seite und erster Satz) und warum gerade diese.
+        points:
+          - text: Ich habe Figur und Problem genannt, aber nicht das Ende.
+            source: /buch/aufbau-und-leseprobe/#regel
+          - text: Meine Leseprobe ist kurz und auch ohne das ganze Buch verständlich.
+            source: /buch/aufbau-und-leseprobe/#regel
+          - text: Ich habe begründet, warum die Stelle neugierig macht.
+            source: /buch/aufbau-und-leseprobe/#regel
+          - text: Ich habe mir vorher angestrichen, wo ich Pausen mache.
+            source: /vorlesen/partitur/#regel
+        solution: |
+          „Das Licht im Keller“ von Jon Reh. Nora hört nachts Geräusche im Keller, obwohl dort niemand sein dürfte.
+          Ich lese Seite 12 vor, ab „Nora stand still.“ Die Stelle ist spannend, weil man nicht weiß, wer das Licht
+          anmacht, und man versteht sie, ohne das Buch zu kennen.

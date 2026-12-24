@@ -1,0 +1,180 @@
+# Streitfragen und Bausteine für den Argumentationsbaukasten (K-10). Für diese App geschrieben (CC BY 4.0). Die Bücher
+# sind erfunden. pro und contra sind die beiden Thesen.
+- id: kuh
+  frage: Soll ich „Die Kuh, die rückwärts flog“ lesen?
+  pro: Du solltest „Die Kuh, die rückwärts flog“ lesen.
+  contra: Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.
+  bausteine:
+    - {
+        id: kuh-pro1-b,
+        text: "Das Buch bringt einen oft zum Lachen.",
+        typ: begruendung,
+        seite: pro,
+        argumentId: kuh-pro1,
+        gewicht: 1,
+      }
+    - {
+        id: kuh-pro1-e,
+        text: "Als die Kuh im Tierladen Salz mit Zucker verwechselt, musste ich laut lachen.",
+        typ: beispiel,
+        seite: pro,
+        argumentId: kuh-pro1,
+      }
+    - {
+        id: kuh-pro2-b,
+        text: "Man will immer wissen, wie es weitergeht.",
+        typ: begruendung,
+        seite: pro,
+        argumentId: kuh-pro2,
+        gewicht: 1,
+      }
+    - {
+        id: kuh-pro2-e,
+        text: "Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.",
+        typ: beispiel,
+        seite: pro,
+        argumentId: kuh-pro2,
+      }
+    - {
+        id: kuh-contra1-b,
+        text: "Die Geschichte dreht sich oft im Kreis.",
+        typ: begruendung,
+        seite: contra,
+        argumentId: kuh-contra1,
+        gewicht: 1,
+      }
+    - {
+        id: kuh-contra1-e,
+        text: "Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.",
+        typ: beispiel,
+        seite: contra,
+        argumentId: kuh-contra1,
+      }
+    - {
+        id: kuh-contra2-b,
+        text: "Es kommen zu viele Figuren auf einmal vor.",
+        typ: begruendung,
+        seite: contra,
+        argumentId: kuh-contra2,
+        gewicht: 1,
+      }
+    - {
+        id: kuh-contra2-e,
+        text: "Schon auf Seite drei reden sieben Tiere durcheinander, und ich habe sie verwechselt.",
+        typ: beispiel,
+        seite: contra,
+        argumentId: kuh-contra2,
+      }
+    - {
+        id: kuh-s1,
+        text: "Alle in der Klasse lesen es schon.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: alle-machen-das,
+      }
+    - {
+        id: kuh-s2,
+        text: "Wenn du es nicht liest, bin ich beleidigt.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: drohung,
+      }
+    - {
+        id: kuh-s3,
+        text: "Du bist doch so klug, dir gefällt es bestimmt.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: schmeichelei,
+      }
+- id: keller
+  frage: Soll ich „Das Licht im Keller“ lesen?
+  pro: Du solltest „Das Licht im Keller“ lesen.
+  contra: Du solltest „Das Licht im Keller“ nicht lesen.
+  bausteine:
+    - {
+        id: keller-pro1-b,
+        text: "Die Spannung bleibt bis zur letzten Seite.",
+        typ: begruendung,
+        seite: pro,
+        argumentId: keller-pro1,
+        gewicht: 1,
+      }
+    - {
+        id: keller-pro1-e,
+        text: "Als im dunklen Keller plötzlich eine Lampe angeht, konnte ich nicht aufhören.",
+        typ: beispiel,
+        seite: pro,
+        argumentId: keller-pro1,
+      }
+    - {
+        id: keller-pro2-b,
+        text: "Die Hauptfigur ist mutig und trotzdem ängstlich wie wir.",
+        typ: begruendung,
+        seite: pro,
+        argumentId: keller-pro2,
+        gewicht: 1,
+      }
+    - {
+        id: keller-pro2-e,
+        text: "Nora zittert beim Treppensteigen und geht trotzdem weiter.",
+        typ: beispiel,
+        seite: pro,
+        argumentId: keller-pro2,
+      }
+    - {
+        id: keller-contra1-b,
+        text: "Für manche ist es zu gruselig.",
+        typ: begruendung,
+        seite: contra,
+        argumentId: keller-contra1,
+        gewicht: 1,
+      }
+    - {
+        id: keller-contra1-e,
+        text: "Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.",
+        typ: beispiel,
+        seite: contra,
+        argumentId: keller-contra1,
+      }
+    - {
+        id: keller-contra2-b,
+        text: "Die Sätze sind sehr lang und schwer zu lesen.",
+        typ: begruendung,
+        seite: contra,
+        argumentId: keller-contra2,
+        gewicht: 1,
+      }
+    - {
+        id: keller-contra2-e,
+        text: "Auf Seite zehn geht ein Satz über acht Zeilen, ich habe ihn dreimal gelesen.",
+        typ: beispiel,
+        seite: contra,
+        argumentId: keller-contra2,
+      }
+    - {
+        id: keller-s1,
+        text: "Die anderen haben es auch alle gelesen.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: alle-machen-das,
+      }
+    - {
+        id: keller-s2,
+        text: "Lies es, dann bekommst du mein Pausenbrot.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: versprechen,
+      }
+    - {
+        id: keller-s3,
+        text: "Es ist ein gutes Buch, weil es gut ist.",
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: behauptung-ohne-grund,
+      }

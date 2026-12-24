@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Begründet empfehlen
+description: Sagen, ob man ein Buch lesen sollte, mit Grund und Beispiel.
+competencies: [buch-vorstellen]
+scope: |
+  Eine Buchempfehlung mit These, Begründung und Beispiel aus dem Buch; Pro und Contra abwägen. Werbesprüche, Drohungen,
+  Versprechen und „alle lesen das“ sind keine Gründe.
+blocks:
+  - type: section
+    id: einstieg
+    title: „Lies das, das ist toll!“
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du ein Buch **begründet** empfehlen oder davon abraten.
+
+          „Lies das, das ist toll!“ sagt nicht, was toll daran ist. Mit Grund und Beispiel weiß dein Gegenüber, ob das
+          Buch etwas für sie oder ihn ist.
+  - type: section
+    id: regel
+    title: Meinung, Grund, Beispiel
+    blocks:
+      - type: table
+        caption: Die drei Teile
+        header: [Teil, Frage, Beispiel]
+        rows:
+          - [These, "Was meine ich?", "Du solltest „Das Licht im Keller“ lesen."]
+          - [Begründung, "Warum?", "Die Spannung bleibt bis zum Schluss."]
+          - [Beispiel, "Woran sieht man das?", "Als unten die Lampe angeht, konnte ich nicht aufhören."]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** „Lies es, weil man oft lachen muss. Zum Beispiel, als die Kuh Salz in den Tee streut.“
+
+              **So nicht:** „Lies es, sonst rede ich nicht mehr mit dir.“ Das ist Druck, kein Grund.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Beispiel aus einer anderen Stelle belegt deine Begründung nicht. Prüf: Sieht man daran genau das, was
+              du behauptest?
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: em-waage
+        component: Argumentbaukasten
+        props:
+          modus: waage
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "keller-pro1": "pro", "keller-contra2": "contra", "keller-pro2": "pro" }
+          rejected:
+            - seed: 1
+              answer: { "keller-pro1": "contra", "keller-contra2": "contra", "keller-pro2": "pro" }
+      - type: vue-component
+        id: em-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          seiteVorgeben: true
+          mitStoerer: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "keller-pro1-b", "beispiel": "keller-pro1-e" }
+          rejected:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "keller-pro1-e", "beispiel": "keller-pro1-b" }
+      - type: single-choice
+        id: em-probe
+        text: "Ben sagt: „Du solltest das Buch lesen, weil die Hauptfigur mutig ist.“ Welches Beispiel passt dazu?"
+        options:
+          - text: "„Zum Beispiel steigt sie allein in den dunklen Keller.“"
+            correct: true
+            info: Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
+          - text: "„Zum Beispiel ist das Buch 120 Seiten dick.“"
+            correct: false
+            info: Die Länge zeigt nichts über den Mut der Figur.
+          - text: "„Zum Beispiel habe ich es gestern gelesen.“"
+            correct: false
+            info: Das zeigt nur, dass Ben es gelesen hat, nicht dass die Figur mutig ist.
+        explanation: Das Beispiel zeigt genau die Begründung.
+  - type: section
+    id: jetzt-du
+    title: Deine Empfehlung
+    blocks:
+      - type: open-task
+        id: em-selbst
+        task: |
+          Halte zu deinem Buch eine kurze Empfehlung vor jemandem, etwa eine Minute: Meinung, Grund, Beispiel. Schreib
+          sie danach auf.
+        points:
+          - text: Ich habe gesagt, ob ich das Buch empfehle.
+            source: /buch/empfehlung/#regel
+          - text: Ich habe einen Grund genannt, der die Frage „Warum?“ beantwortet.
+            source: /buch/empfehlung/#regel
+          - text: Ich habe ein Beispiel aus dem Buch genannt, das genau diesen Grund zeigt.
+            source: /buch/empfehlung/#regel
+          - text: Ich habe ohne Werbespruch oder Druck gesprochen.
+            source: /buch/empfehlung/#regel
+          - text: Meine Empfehlung hat ganze Sätze.
+            kind: form
+        solution: |
+          „Ich empfehle „Die Kuh, die rückwärts flog“, weil man oft lachen muss. Zum Beispiel verwechselt die Kuh im
+          Laden Salz und Zucker und merkt es erst beim Tee. Wer gern lustige Tiergeschichten hat, wird Spaß haben.“
+      - type: vue-component
+        id: em-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 5
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört? 3. Spreche ich frei mit Stichwortzettel, und hilft mein Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? 5. Begründe ich meine Empfehlung mit einem Beispiel aus dem Buch? Frage 5 ist neu."

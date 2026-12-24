@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Buch vorstellen
+summary: Aufbau, Leseprobe und eine begründete Empfehlung.
+pages: [aufbau-und-leseprobe, empfehlung]
