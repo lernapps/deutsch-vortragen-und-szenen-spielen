@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "stimme-koerper/stimme/",
+      "title": "Deine Stimme",
+      "competencies": [
+        "koerpersprache-und-stimme"
+      ]
+    },
+    {
+      "path": "stimme-koerper/koerper/",
+      "title": "Dein Körper spricht mit",
+      "competencies": [
+        "koerpersprache-und-stimme"
+      ]
+    },
+    {
+      "path": "vorlesen/partitur/",
+      "title": "Die Sprechpartitur",
+      "competencies": [
+        "vorlesen-und-vortragen"
+      ]
+    },
+    {
+      "path": "vorlesen/gedicht/",
+      "title": "Ein Gedicht auswendig",
+      "competencies": [
+        "vorlesen-und-vortragen"
+      ]
+    },
+    {
+      "path": "kurzvortrag/planen/",
+      "title": "Kurzvortrag planen",
+      "competencies": [
+        "kurzvortrag"
+      ]
+    },
+    {
+      "path": "kurzvortrag/zettel-und-plakat/",
+      "title": "Stichwortzettel und Plakat",
+      "competencies": [
+        "kurzvortrag"
+      ]
+    },
+    {
+      "path": "rueckmeldung/vortrag-pruefen/",
+      "title": "Einen Vortrag prüfen",
+      "competencies": [
+        "feedback-geben"
+      ]
+    },
+    {
+      "path": "rueckmeldung/rueckmeldung/",
+      "title": "Faire Rückmeldung",
+      "competencies": [
+        "feedback-geben"
+      ]
+    },
+    {
+      "path": "buch/aufbau-und-leseprobe/",
+      "title": "Aufbau und Leseprobe",
+      "competencies": [
+        "buch-vorstellen"
+      ]
+    },
+    {
+      "path": "buch/empfehlung/",
+      "title": "Begründet empfehlen",
+      "competencies": [
+        "buch-vorstellen"
+      ]
+    },
+    {
+      "path": "szenen/wiederholung/",
+      "title": "Kurz wiederholt, Figuren verstehen",
+      "recap": "deutsch/figuren-untersuchen"
+    },
+    {
+      "path": "szenen/szene-untersuchen/",
+      "title": "Eine Spielszene untersuchen",
+      "competencies": [
+        "spielszene-untersuchen"
+      ]
+    },
+    {
+      "path": "szenen/szene-spielen/",
+      "title": "Spielen mit Stimme und Körper",
+      "competencies": [
+        "szenisch-spielen"
+      ]
+    },
+    {
+      "path": "szenen/szene-schreiben/",
+      "title": "Deine eigene Szene",
+      "competencies": [
+        "szene-schreiben"
+      ]
+    }
+  ]
+}
