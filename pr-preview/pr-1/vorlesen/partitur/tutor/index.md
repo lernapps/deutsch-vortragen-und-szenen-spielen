@@ -110,10 +110,10 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Aufgabe: Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lina öffnete \| die Schublade und fand einen \| Schlüssel, der golden glänzte. – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
-  - ✓ Lina öffnete die Schublade und fand einen Schlüssel, \| der golden glänzte. \|\| – Die kurze Pause steht am Komma, die lange am Satzende. Kein Wort wird von seinem Partner getrennt.
-  - ✗ Lina \|\| öffnete die Schublade und fand einen Schlüssel der golden glänzte. – Eine lange Pause mitten im Satz klingt, als wäre der Satz zu Ende. Die Pause am Komma fehlt.
-- Lösung: Lina öffnete die Schublade und fand einen Schlüssel, \| der golden glänzte. \|\|
+  - ✗ Lina öffnete die Schublade \| und fand einen \| Schlüssel, der golden glänzte. \|\| – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
+  - ✓ Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\| – Die kurzen Pausen trennen Sinnschritte, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
+  - ✗ Lina öffnete die Schublade \| und fand einen Schlüssel, der \| golden glänzte. \|\| – „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
+- Lösung: Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\|
 - Erklärung: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
 - Link: [../?via=tutor#pa-pause](../?via=tutor#pa-pause)
 
@@ -155,7 +155,7 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil jeder Satz mit Ausrufezeichen schnell gelesen wird. – Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-  - ✗ Weil man lange Sätze immer schnell liest, um fertig zu werden. – Das Tempo richtet sich nach dem Inhalt, nicht nach der Länge.
+  - ✗ Weil man eine spannende Stelle immer schneller liest als den Rest. – Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
   - ✓ Weil die Figuren rennen und die Stimme die Eile zeigen soll. – Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
 - Lösung: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
 - Erklärung: Begründe jedes Zeichen mit etwas, das im Text steht.

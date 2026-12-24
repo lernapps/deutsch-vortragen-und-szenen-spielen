@@ -105,9 +105,9 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 - Aufgabe: Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Noch lauter rufen, bis die Stimme kippt – Laut warst du schon. Wer schreit, wird eher undeutlicher.
+  - ✗ Noch lauter lesen, aber im selben Tempo wie vorher – Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
   - ✓ Langsamer lesen, mit Pausen und deutlichen Endungen – In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
-  - ✗ Schneller lesen, damit niemand den Faden verliert – Im großen Raum verschwimmen schnelle Wörter noch mehr.
+  - ✗ Langsamer, aber leiser lesen, damit es ruhig wirkt – Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
 - Lösung: Langsamer lesen, mit Pausen und deutlichen Endungen
 - Erklärung: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
 - Link: [../?via=tutor#st-raum](../?via=tutor#st-raum)
@@ -117,8 +117,8 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 - Aufgabe: Du liest drei Freunden im Zelt zwei spannende Stellen vor: „Die Tür ging ganz langsam auf.“ Und: „Alle rannten schreiend die Treppe hinunter!“ Wie liest du sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide leise und langsam, weil beide spannend sind – Bei der Flucht passt langsam nicht. Die Figuren rennen.
-  - ✗ Beide laut und schnell, damit die Spannung steigt – Bei der Tür nimmt Tempo die Zeit zum Gruseln.
+  - ✗ Die erste leise und langsam, die zweite noch leiser – Bei der Flucht passt leise nicht. Die Figuren rennen und schreien.
+  - ✗ Die erste laut und schnell, die zweite genauso – Bei der Tür nimmt Tempo die Zeit zum Gruseln. Sie geht ganz langsam auf.
   - ✓ Die erste leise und langsam, die zweite lauter und schneller – Die Tür ist unheimlich, deshalb leise und langsam. Die Flucht ist wild, deshalb lauter und schneller.
 - Lösung: Die erste leise und langsam, die zweite lauter und schneller
 - Erklärung: Frag bei jeder Stelle, was gerade passiert. Spannend kann leise oder wild sein.

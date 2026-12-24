@@ -109,9 +109,9 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
 - Aufgabe: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was tut sie mit ihrem Körper?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie schaut auf ihr Blatt und antwortet von dort. – Wer beim Antworten aufs Blatt schaut, spricht am Fragenden vorbei.
+  - ✗ Sie schaut in die erste Reihe und antwortet laut. – Die Frage kam von hinten. So spricht sie am Fragenden vorbei.
   - ✓ Sie schaut das Kind an und dreht sich ihm zu. – Der Blick und die Schulter zeigen dem Kind, dass es gemeint ist.
-  - ✗ Sie schaut aus dem Fenster und denkt kurz nach. – Nachdenken darf sie, aber der Blick aus dem Fenster wirkt, als sei die Frage egal.
+  - ✗ Sie schaut auf ihr Meerschweinchen und erklärt es. – Zeigen darf sie es. Wer aber beim Antworten nur das Tier ansieht, meint nicht das Kind.
 - Lösung: Sie schaut das Kind an und dreht sich ihm zu.
 - Erklärung: Blickkontakt heißt nicht starren. Schau nacheinander zu verschiedenen Zuhörern.
 - Link: [../?via=tutor#ko-lage](../?via=tutor#ko-lage)
@@ -124,6 +124,7 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
   - ✓ Dass er seitlich zur Tafel steht – Dann spricht er zur Wand, und hinten versteht man ihn schlecht.
   - ✓ Dass er nur auf seine Karten schaut – Ohne Blickkontakt merkt er nicht, ob alle mitkommen.
   - ✗ Dass er bei „leise“ flüstert und den Finger auf den Mund legt – Das passt zum Inhalt. Stimme und Gestik zeigen, was er meint.
+  - ✗ Dass er Stichwortkarten in der Hand hält – Karten sind erlaubt. Es stört erst, wenn er nur noch auf sie schaut.
   - ✓ Dass er beim Zuhören ungeduldig mit dem Fuß klopft – Der Körper sagt, dass ihn die Frage nervt.
 - Lösung: Dass er seitlich zur Tafel steht; Dass er nur auf seine Karten schaut; Dass er beim Zuhören ungeduldig mit dem Fuß klopft
 - Erklärung: Gestik und Mimik sind gut, wenn sie zum Inhalt passen. Sie stören, wenn sie von ihm ablenken.
