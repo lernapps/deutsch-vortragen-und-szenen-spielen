@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vorlesen und vortragen
+summary: Pausen, Betonung, laut und leise planen und ein Gedicht auswendig vortragen.
+pages: [partitur]

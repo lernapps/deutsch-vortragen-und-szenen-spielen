@@ -1,0 +1,38 @@
+# Der Feedback-Bogen (K-02, E09): eine Frage je Kapitel, lernapps/apps#1484. textFremd: dieselbe Frage über den Vortrag
+# eines anderen Kindes (ab Kapitel 4). hinweis: woran man die Antwort erkennt.
+- id: stimme
+  nr: 1
+  kapitel: 1
+  text: Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an?
+  textFremd: Spricht sie oder er laut, langsam und deutlich genug, und schaut sie oder er die Zuhörer an?
+  hinweis: "Achte auf die letzte Reihe: Versteht man jedes Wort? Geht der Blick öfter vom Blatt hoch?"
+- id: sinn
+  nr: 2
+  kapitel: 2
+  text: Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen?
+  textFremd: Betont sie oder er so, dass man den Sinn hört, mit Pausen an den richtigen Stellen?
+  hinweis: Am Punkt ist eine lange Pause, am Komma eine kurze. Betont ist das Wort, auf das es ankommt.
+- id: zettel
+  nr: 3
+  kapitel: 3
+  text: Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören?
+  textFremd: Spricht sie oder er frei mit Stichwortzettel, und hilft das Plakat beim Zuhören?
+  hinweis: Wer frei spricht, liest nicht ab. Ein Plakat hilft, wenn man es aus der letzten Reihe lesen kann.
+- id: rueckmeldung
+  nr: 4
+  kapitel: 4
+  text: Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp?
+  textFremd: Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp?
+  hinweis: Ein konkreter Tipp nennt eine Stelle und sagt, was beim nächsten Mal anders gehen kann.
+- id: begruendung
+  nr: 5
+  kapitel: 5
+  text: Begründe ich meine Empfehlung mit einem Beispiel aus dem Buch?
+  textFremd: Begründet sie oder er die Empfehlung mit einem Beispiel aus dem Buch?
+  hinweis: "Ein Beispiel ist eine Stelle aus dem Buch, nicht nur das Wort „toll“."
+- id: rolle
+  nr: 6
+  kapitel: 6
+  text: Passen Stimme, Mimik und Gestik zu meiner Rolle und zu dem, was die Figur will?
+  textFremd: Passen Stimme, Mimik und Gestik zur Rolle und zu dem, was die Figur will?
+  hinweis: "Frag dich zuerst, was die Figur will. Ängstlich klingt anders als wütend, auch bei denselben Wörtern."

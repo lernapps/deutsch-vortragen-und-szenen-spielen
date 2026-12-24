@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Stimme und Körper
 summary: Laut oder leise, schnell oder langsam, welches Wort du betonst und was dein Körper dabei sagt.
-pages: [stimme]
+pages: [stimme, koerper]

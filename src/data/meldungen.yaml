@@ -1,0 +1,4 @@
+# Texte für Kinder, die mehrere Komponenten teilen.
+- { id: chk.liste, text: Feedback-Bogen }
+- { id: chk.neu, text: neu }
+- { id: chk.hinweis, text: Woran erkenne ich das? }

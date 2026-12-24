@@ -41,7 +41,8 @@ blocks:
               "Großer Raum: lauter, damit sie dich hört. Zwei Kinder am Tisch: leiser.",
             ]
           - ["Müssen die Zuhörer etwas mitschreiben oder sich merken?", "Langsamer, mit einer kleinen Pause danach."]
-          - ["Ist die Stelle spannend oder geheim?", "Langsamer und leiser, aber jedes Wort deutlich."]
+          - ["Ist die Stelle unheimlich oder geheim?", "Langsamer und leiser, aber jedes Wort deutlich."]
+          - ["Geht es wild zu, rennt oder streitet jemand?", "Schneller und lauter, aber trotzdem deutlich."]
           - ["Welche Frage beantwortet dein Satz?", "Betone das Wort, das die Antwort gibt."]
       - type: example
         title: Beispiel und Gegenbeispiel
@@ -66,32 +67,32 @@ blocks:
     blocks:
       - type: single-choice
         id: st-raum
-        text: Du liest beim Vorlesewettbewerb in der Aula. Rund 60 Leute hören zu. Wie liest du?
+        text: "Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?"
         options:
-          - text: Laut, in ruhigem Tempo und deutlich
+          - text: Noch lauter rufen, bis die Stimme kippt
+            correct: false
+            info: Laut warst du schon. Wer schreit, wird eher undeutlicher.
+          - text: Langsamer lesen, mit Pausen und deutlichen Endungen
             correct: true
-            info: In der Aula muss deine Stimme bis hinten reichen, und in einem großen Raum brauchen Wörter mehr Zeit.
-          - text: Laut und möglichst schnell, damit keinem langweilig wird
+            info: In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
+          - text: Schneller lesen, damit niemand den Faden verliert
             correct: false
-            info: Im großen Raum verschwimmen schnelle Wörter. Die hinteren Reihen verstehen dich dann nicht.
-          - text: Mit normaler Gesprächsstimme, damit es natürlich klingt
-            correct: false
-            info: Für zwei Leute am Tisch reicht das. In der Aula hört dich hinten niemand.
-        explanation: Die Lautstärke richtet sich nach dem Raum, das Tempo danach, ob alle folgen können.
+            info: Im großen Raum verschwimmen schnelle Wörter noch mehr.
+        explanation: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
       - type: single-choice
         id: st-grusel
-        text: Du liest drei Freunden im Zelt vor, „Und dann … ging die Tür … ganz langsam auf.“ Wie klingt das am spannendsten?
+        text: "Du liest drei Freunden im Zelt zwei spannende Stellen vor: „Die Tür ging ganz langsam auf.“ Und: „Alle rannten schreiend die Treppe hinunter!“ Wie liest du sie?"
         options:
-          - text: Laut und fröhlich, damit alle wach bleiben
+          - text: Beide leise und langsam, weil beide spannend sind
             correct: false
-            info: Fröhlich passt nicht zu einer Tür, die unheimlich aufgeht. Die Zuhörer merken die Spannung nicht.
-          - text: Schnell, weil die Spannung rasch vorbei sein soll
+            info: Bei der Flucht passt langsam nicht. Die Figuren rennen.
+          - text: Beide laut und schnell, damit die Spannung steigt
             correct: false
-            info: Wer hetzt, nimmt den Zuhörern die Zeit zum Gruseln.
-          - text: Leise und langsam, jedes Wort deutlich
+            info: Bei der Tür nimmt Tempo die Zeit zum Gruseln.
+          - text: Die erste leise und langsam, die zweite lauter und schneller
             correct: true
-            info: Die drei sitzen nah bei dir, deshalb reicht eine leise Stimme. Langsam lässt die Spannung wachsen.
-        explanation: Leise heißt nicht undeutlich. Die Stelle wird spannend, weil die Zuhörer genau hinhören müssen.
+            info: Die Tür ist unheimlich, deshalb leise und langsam. Die Flucht ist wild, deshalb lauter und schneller.
+        explanation: Frag bei jeder Stelle, was gerade passiert. Spannend kann leise oder wild sein.
       - type: vue-component
         id: st-betonen
         component: Sprechpartitur
@@ -100,12 +101,13 @@ blocks:
           saetze: { data: betonung }
           texte: &texte
             aufgabeFrage: "Jemand fragt dich: „{frage}“ Tippe in deiner Antwort das Wort an, das du betonst."
-            aufgabeWiderspruch: "Jemand fragt: „{frage}“ Das stimmt so nicht. Tippe in deiner Antwort das Wort an, das du betonst, um es richtigzustellen."
+            aufgabeWiderspruch: "Jemand behauptet: „{frage}“ Das stimmt so nicht. Tippe in deiner Antwort das Wort an, das du betonst, um es richtigzustellen."
             woerter: Wörter deines Antwortsatzes
             betont: betont
-            falschFrage: "Die Frage ist „{frage}“ Betonst du „{wort}“, beantwortest du sie nicht. Sprich den Satz und prüfe: Welches Wort gibt die Auskunft, nach der gefragt ist?"
+            falschFrage: "Die Frage ist: „{frage}“ Betonst du „{wort}“, beantwortest du sie nicht. Sprich den Satz und prüfe: Welches Wort gibt die Auskunft, nach der gefragt ist?"
             falschBegleiter: "„{wort}“ ist nur der Begleiter. Die Auskunft steckt im Wort, das danach kommt oder an anderer Stelle. Frag noch einmal: „{frage}“"
             falschWiderspruch: "„{wort}“ war in „{frage}“ schon richtig. Vergleiche Wort für Wort: Was ist in deiner Antwort anders?"
+            falschNein: "Das „Nein“ sagt nur, dass etwas nicht stimmt. Welches Wort im Satz stellt es richtig?"
             loesung: "Du betonst „{wort}“: {satz}"
             unbeantwortet: Tippe das Wort an, das du betonst.
         examples:
@@ -127,21 +129,21 @@ blocks:
             - { seed: 1, answer: 8 }
       - type: single-choice
         id: st-rueckwaerts
-        text: Was stellt Lena mit ihrer Betonung richtig?
+        text: Was hat Tim wohl vorher gesagt?
         material:
           - type: text
-            text: "Lena sagt: „Ich habe **dir** das Buch geliehen.“"
+            text: "Lena antwortet Tim: „Ich habe **dir** das Buch geliehen.“"
         options:
-          - text: Sie hat das Buch nicht verschenkt.
+          - text: "„Du hast mir das Buch doch geschenkt!“"
             correct: false
-            info: Dann läge die Betonung auf „geliehen“.
-          - text: Sie hat es dir geliehen, nicht jemand anderem.
+            info: Dann läge die Betonung auf „geliehen“, denn Lena würde „geschenkt“ richtigstellen.
+          - text: "„Hat nicht Ben mir das Buch geliehen?“"
+            correct: false
+            info: Dann läge die Betonung auf „Ich“, denn es geht darum, wer verliehen hat.
+          - text: "„Du hast das Buch doch Emre geliehen, oder?“"
             correct: true
-            info: Betont ist „dir“, also geht es darum, wer das Buch bekommen hat.
-          - text: Sie hat dir ein Buch geliehen, kein Spiel.
-            correct: false
-            info: Dann läge die Betonung auf „Buch“.
-        explanation: Du kannst auch rückwärts schließen. Aus der Betonung erkennst du, worauf es der Sprecherin ankommt.
+            info: Betont ist „dir“. Lena stellt also richtig, wer das Buch bekommen hat.
+        explanation: Du kannst auch rückwärts schließen. Aus der Betonung erkennst du, was richtiggestellt wird.
   - type: section
     id: jetzt-du
     title: Jetzt du mit deiner Stimme
@@ -151,20 +153,20 @@ blocks:
         task: |
           Such dir jemanden, der zuhört, und stellt euch drei Meter auseinander. Kein Partner da? Dann stell dich vor
           einen Spiegel und sprich in die andere Zimmerecke. Sag den Satz „Morgen fällt der Sportunterricht aus“
-          zuerst als wichtige Durchsage, dann als Geheimnis, dann so, dass man hört: nicht heute, **morgen**. Schreib
-          danach auf, was du jedes Mal anders gemacht hast.
+          zuerst als wichtige Durchsage, dann als Geheimnis, dann als Antwort auf die Frage „Fällt morgen Mathe aus?“.
+          Schreib danach auf, was du jedes Mal anders gemacht hast.
         points:
           - text: Als Durchsage war ich lauter und langsamer als beim normalen Reden.
             source: /stimme-koerper/stimme/#regel
           - text: Als Geheimnis war ich leiser, aber jedes Wort war noch zu verstehen.
             source: /stimme-koerper/stimme/#regel
-          - text: Beim dritten Mal habe ich „morgen“ hörbar betont.
+          - text: Beim dritten Mal habe ich das Wort betont, das den Irrtum richtigstellt.
             source: /stimme-koerper/stimme/#regel
           - text: Ich habe zu jeder Fassung aufgeschrieben, was ich an Lautstärke, Tempo oder Betonung geändert habe.
             kind: form
         solution: |
           So kann es aussehen: **Durchsage:** laut, langsam, „**Morgen** fällt der **Sportunterricht** aus“, danach
-          eine Pause. **Geheimnis:** leise, langsam, mit dem Kopf näher zum Zuhörer. **Nicht heute:** normal laut,
-          „**Morgen**“ deutlich kräftiger als der Rest.
+          eine Pause. **Geheimnis:** leise, langsam, mit dem Kopf näher zum Zuhörer. **Mathe?:** normal laut,
+          „**Sport**unterricht“ deutlich kräftiger als der Rest.
       - type: text
         text: Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
