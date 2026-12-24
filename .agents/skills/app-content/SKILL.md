@@ -23,7 +23,7 @@ Strang `sprechen-zuhoeren`, außer `texte-medien` (markiert).
 1. `stimme-koerper`: `koerpersprache-und-stimme` – Seiten `stimme`, `koerper`.
 2. `vorlesen`: `vorlesen-und-vortragen` – `partitur`, `gedicht`.
 3. `kurzvortrag`: `kurzvortrag` – `planen`, `zettel-und-plakat`.
-4. `feedback`: `feedback-geben` – `vortrag-pruefen`, `rueckmeldung`.
+4. `rueckmeldung`: `feedback-geben` – `vortrag-pruefen`, `rueckmeldung`.
 5. `buch`: `buch-vorstellen` – `aufbau-und-leseprobe`, `empfehlung`.
 6. `szenen`: `wiederholung` (recap `deutsch/figuren-untersuchen`), `szene-untersuchen` (`spielszene-untersuchen`,
    texte-medien), `szene-spielen` (`szenisch-spielen`), `szene-schreiben` (`szene-schreiben`, texte-medien).
@@ -34,6 +34,15 @@ Abschnitte je Seite: `einstieg` (Ziel, erste Aufgabe), `regel` (Prinzip, Beispie
 `uebung` (mindestens vier Übungen, leicht → schwer, darunter eine Frage), Kapitelende `jetzt-du` (offene Aufgabe mit
 Checkliste und Musterlösung) und `bogen` (`ChecklisteAnzeige` bis zur Frage des Kapitels). Jede Sprechaufgabe nennt,
 wer zuhört und wie groß der Raum ist. Jede Seite hat `scope`.
+
+## Komponenten
+
+- `Sprechpartitur` (neu): Modi `betonung`, `pausen`, `stellen` (Daten `betonung`, `partitur-texte`, `partitur-stellen`,
+  `szenen-stellen`).
+- `Gedichtluecken` (neu, `gedicht.yaml`), `Plakat` (neu, `plakate.yaml`), `Szenenzeile` (neu, `szenen-zeilen.yaml`).
+- `ChecklisteAnzeige`, `Checkliste` (K-02, Erzeuger „Notizen“, `checkfragen`, `notizen`), `Schreibfahrplan` und
+  `SchreibfahrplanAnzeige` (K-01, mit `zusatz`), `Figurenkarte` (K-05, Modus `absicht`, `figuren.yaml`),
+  `Argumentbaukasten` (K-10, unverändert, `streitfragen`, `baukasten-texte`).
 
 ## Terminology
 
@@ -55,7 +64,7 @@ Daten liegen in `src/data/`, Komponenten in `src/components/`; kopierte Komponen
 
 ## Figures
 
-Haltungen als eigene Strichfiguren (`src/images/haltung-*.svg`, CC0-1.0, eigene Zeichnung), `alt` beschreibt die
+Haltungen als eigene Strichfiguren (`src/images/haltungen.svg`, CC0-1.0, eigene Zeichnung), `alt` beschreibt die
 Haltung, nie ihre Wirkung.
 
 ## Sources
@@ -70,4 +79,7 @@ nach `src/data/`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
-None yet.
+- Falsche Optionen sind Fehler, die Kinder wirklich machen: gleich lang, gleich ernst, keine Übertreibungen, die sich
+  selbst verraten.
+- Die Spielszene „Berta will fliegen“ und die erfundenen Bücher „Die Kuh, die rückwärts flog“ und „Das Licht im Keller“
+  kommen auf mehreren Seiten vor: Namen und Handlung überall gleich halten.
