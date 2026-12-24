@@ -1,0 +1,46 @@
+# Schreibformen für den Schreibfahrplan (K-01), für den Kurzvortrag. Für diese App geschrieben (CC BY 4.0). Jede Karte:
+# Ich-Form, Präsens, eine Tätigkeit.
+- id: kurzvortrag
+  name: Kurzvortrag
+  checkliste:
+    - Kennt man nach dem ersten Satz das Thema?
+    - Steht auf dem Zettel nur, was ich zum Erinnern brauche?
+    - Passt der Schluss zum Thema, und dankt er den Zuhörern?
+  auftraege:
+    - id: kv-haustier
+      anlass: In der Tierwoche stellst du ein Tier vor.
+      adressat: deine Klasse
+      schreibform: Kurzvortrag, drei Minuten
+    - id: kv-hobby
+      anlass: Beim Elternabend zeigt die Klasse ihre Hobbys.
+      adressat: Eltern und Kinder
+      schreibform: Kurzvortrag, zwei Minuten
+  karten:
+    - { id: kv-k1, text: "Ich überlege, wer mir zuhört und was die Leute schon wissen.", stationen: [1] }
+    - { id: kv-k2, text: "Ich lege fest, was die Zuhörer am Ende behalten sollen.", stationen: [1] }
+    - { id: kv-k3, text: "Ich suche drei Unterpunkte zu meinem Thema.", stationen: [2] }
+    - { id: kv-k4, text: "Ich ordne die Unterpunkte in eine Reihenfolge.", stationen: [2] }
+    - { id: kv-k5, text: "Ich schreibe Stichwörter auf meine Karteikarten.", stationen: [3] }
+    - { id: kv-k6, text: "Ich gestalte mein Plakat mit Überschrift und Bild.", stationen: [3] }
+    - { id: kv-k7, text: "Ich halte den Vortrag zur Probe vor einer Person.", stationen: [4] }
+    - { id: kv-k8, text: "Ich streiche, was für mein Thema nicht nötig ist.", stationen: [2, 4] }
+    - { id: kv-k9, text: "Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.", stationen: [4] }
+- id: spielszene
+  name: Spielszene
+  checkliste:
+    - Steht vor jeder Rede ein Rollenname?
+    - Sagen die Regieanweisungen, wie jemand spricht oder was er tut?
+    - Versteht man, was die Figuren wollen?
+  auftraege:
+    - id: sz-schulfest
+      anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor.
+      adressat: die Gäste des Schulfests
+      schreibform: Spielszene
+  karten:
+    - { id: sz-k1, text: "Ich überlege, wer zuschaut und was die Szene zeigen soll.", stationen: [1] }
+    - { id: sz-k2, text: "Ich lege fest, wer mitspielt und was jede Figur will.", stationen: [2] }
+    - { id: sz-k3, text: "Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.", stationen: [2] }
+    - { id: sz-k4, text: "Ich schreibe die Rollennamen und die Rede auf.", stationen: [3] }
+    - { id: sz-k5, text: "Ich setze Regieanweisungen in Klammern dazu.", stationen: [3] }
+    - { id: sz-k6, text: "Ich spiele die Szene zur Probe und streiche, was stockt.", stationen: [4] }
+    - { id: sz-k7, text: "Ich prüfe, ob man versteht, was jede Figur will.", stationen: [4] }

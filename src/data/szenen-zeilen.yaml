@@ -1,0 +1,43 @@
+# Erzählsätze für die Szenenzeile. Für diese App geschrieben (CC BY 4.0). Je Teil das Ziel im Spieltext; das erste Ziel
+# ist das der Lösung.
+# „sagte“ und „fragte“ fallen weg; „flüsterte“ und „rief“ nennen die Art zu sprechen und gehören in die Klammer.
+- id: mond
+  satz: "Die Kuh flüsterte ängstlich: „Ist der Mond heute aus Käse?“"
+  teile:
+    - { text: Die Kuh, ziel: [name] }
+    - { text: flüsterte, ziel: [regie] }
+    - { text: ängstlich, ziel: [regie] }
+    - { text: "Ist der Mond heute aus Käse?", ziel: [rede] }
+  fertig: "KUH: (flüstert ängstlich) Ist der Mond heute aus Käse?"
+- id: heim
+  satz: "„Ich fliege jetzt heim“, sagte die Gans und schüttelte die Flügel."
+  teile:
+    - { text: "Ich fliege jetzt heim", ziel: [rede] }
+    - { text: sagte, ziel: [weg] }
+    - { text: die Gans, ziel: [name] }
+    - { text: und schüttelte die Flügel, ziel: [regie] }
+  fertig: "GANS: (schüttelt die Flügel) Ich fliege jetzt heim."
+- id: halt
+  satz: "Der Bauer rief wütend: „Halt, das ist mein Heuhaufen!“"
+  teile:
+    - { text: Der Bauer, ziel: [name] }
+    - { text: rief, ziel: [regie] }
+    - { text: wütend, ziel: [regie] }
+    - { text: "Halt, das ist mein Heuhaufen!", ziel: [rede] }
+  fertig: "BAUER: (ruft wütend) Halt, das ist mein Heuhaufen!"
+- id: komme
+  satz: "„Kommst du mit zum Fest?“, fragte Berta und lächelte."
+  teile:
+    - { text: "Kommst du mit zum Fest?", ziel: [rede] }
+    - { text: fragte, ziel: [weg] }
+    - { text: Berta, ziel: [name] }
+    - { text: und lächelte, ziel: [regie] }
+  fertig: "BERTA: (lächelt) Kommst du mit zum Fest?"
+- id: nein
+  satz: "Die Gans schüttelte den Kopf und antwortete: „Niemals!“"
+  teile:
+    - { text: Die Gans, ziel: [name] }
+    - { text: schüttelte den Kopf, ziel: [regie] }
+    - { text: und antwortete, ziel: [weg] }
+    - { text: "Niemals!", ziel: [rede] }
+  fertig: "GANS: (schüttelt den Kopf) Niemals!"

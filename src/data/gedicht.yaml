@@ -1,0 +1,113 @@
+# Christian Morgenstern, „Die drei Spatzen“ (Klein Irmchen, 1921; gemeinfrei). Wortlaut nach Wikisource (dort nach dem
+# Scan geprüft). Zu jedem Vers die Ablenker der Lücken: reim (letztes Wort) und innen, in Wortart und Silbenzahl passend,
+# dazu dreh, der Vers mit vertauschter Wortstellung.
+- {
+    id: v1,
+    strophe: 1,
+    vers: 1,
+    text: "In einem leeren Haselstrauch",
+    reim: "Haselstrauch",
+    reimFalsch: ["Rosenstrauch", "Fliederstrauch", "Himbeerstrauch"],
+    innen: "leeren",
+    innenFalsch: ["kahlen", "grünen", "alten"],
+    dreh: "Auf einem leeren Haselstrauch",
+  }
+- {
+    id: v2,
+    strophe: 1,
+    vers: 2,
+    text: "da sitzen drei Spatzen, Bauch an Bauch.",
+    reim: "Bauch an Bauch",
+    reimFalsch: ["Kopf an Kopf", "Bein an Bein", "Flügel an Flügel"],
+    innen: "Spatzen",
+    innenFalsch: ["Meisen", "Raben", "Finken"],
+    dreh: "da sitzen drei Spatzen, Bauch bei Bauch.",
+  }
+- {
+    id: v3,
+    strophe: 2,
+    vers: 3,
+    text: "Der Erich rechts und links der Franz",
+    reim: "Franz",
+    reimFalsch: ["Fritz", "Klaus", "Heinz"],
+    innen: "links",
+    innenFalsch: ["vorn", "dort", "hier"],
+    dreh: "Der Erich links und rechts der Franz",
+  }
+- {
+    id: v4,
+    strophe: 2,
+    vers: 4,
+    text: "und mitten drin der freche Hans.",
+    reim: "Hans",
+    reimFalsch: ["Fritz", "Klaus", "Heinz"],
+    innen: "freche",
+    innenFalsch: ["dicke", "kleine", "brave"],
+    dreh: "und oben drauf der freche Hans.",
+  }
+- {
+    id: v5,
+    strophe: 3,
+    vers: 5,
+    text: "Sie haben die Augen zu, ganz zu,",
+    reim: "zu",
+    reimFalsch: ["fest", "schwer", "halb"],
+    innen: "Augen",
+    innenFalsch: ["Flügel", "Ohren", "Schnäbel"],
+    dreh: "Sie haben die Augen ganz zu, zu,",
+  }
+- {
+    id: v6,
+    strophe: 3,
+    vers: 6,
+    text: "und obendrüber da schneit es, hu!",
+    reim: "hu",
+    reimFalsch: ["brr", "ach", "oh"],
+    innen: "schneit",
+    innenFalsch: ["stürmt", "tropft", "blitzt"],
+    dreh: "und obendrüber es schneit da, hu!",
+  }
+- {
+    id: v7,
+    strophe: 4,
+    vers: 7,
+    text: "Sie rücken zusammen dicht an dicht.",
+    reim: "dicht an dicht",
+    reimFalsch: ["eng an eng", "Kopf an Kopf", "nah an nah"],
+    innen: "rücken",
+    innenFalsch: ["hocken", "kuscheln", "drängen"],
+    dreh: "Sie rücken ganz nah und dicht an dicht.",
+  }
+- {
+    id: v8,
+    strophe: 4,
+    vers: 8,
+    text: "So warm wie der Hans hats niemand nicht.",
+    reim: "niemand nicht",
+    reimFalsch: ["niemand mehr", "keiner nicht", "niemand sonst"],
+    innen: "warm",
+    innenFalsch: ["froh", "satt", "gut"],
+    dreh: "So warm hats niemand nicht wie der Hans.",
+  }
+- {
+    id: v9,
+    strophe: 5,
+    vers: 9,
+    text: "Sie hör’n alle drei ihrer Herzlein Gepoch.",
+    reim: "Gepoch",
+    reimFalsch: ["Klopfen", "Pochen", "Gepiep"],
+    innen: "Herzlein",
+    innenFalsch: ["Flügel", "Füßchen", "Stimmchen"],
+    dreh: "Sie hör’n alle drei das Gepoch ihrer Herzlein.",
+  }
+- {
+    id: v10,
+    strophe: 5,
+    vers: 10,
+    text: "Und wenn sie nicht weg sind, so sitzen sie noch.",
+    reim: "noch",
+    reimFalsch: ["da", "dort", "stumm"],
+    innen: "sitzen",
+    innenFalsch: ["hocken", "schlafen", "warten"],
+    dreh: "Und wenn sie nicht weg sind, sie sitzen noch da.",
+  }

@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Vortrag prüfen
+description: Mit dem Feedback-Bogen genau hinschauen und jedes Urteil mit einer Beobachtung belegen.
+competencies: [feedback-geben]
+scope: |
+  Einen Vortrag mit dem Feedback-Bogen prüfen: je Frage „erfüllt“ oder „nicht erfüllt“, belegt mit einer konkreten
+  Beobachtung. Konkret heißt: eine Stelle oder etwas, das man sehen oder hören kann. Typische Fehler: „war gut“,
+  über die Person statt über den Vortrag urteilen, einen Mangel überhören, weil der Rest gefällt.
+blocks:
+  - type: section
+    id: einstieg
+    title: „War gut“ hilft niemandem
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du einen Vortrag **prüfen** und dein Urteil belegen.
+
+          Ali hat einen Vortrag über den Igel gehalten. Lea sagt: „War gut.“ Und Ben sagt: „Du hast bei der Zahl mit den Stacheln
+          eine Pause gemacht, da habe ich aufgepasst.“ Welcher Satz hilft Ali beim nächsten Mal?
+  - type: section
+    id: regel
+    title: So prüfst du
+    blocks:
+      - type: definition
+        term: Beobachtung
+        explanation: Etwas, das du gesehen oder gehört hast, mit der Stelle, an der es war.
+      - type: table
+        caption: Urteil oder Beobachtung
+        header: [Nur ein Urteil, Eine Beobachtung]
+        rows:
+          - ["Du warst leise.", "Hinten habe ich das Wort „Winterschlaf“ nicht verstanden."]
+          - ["Das Plakat ist toll.", "Auf dem Plakat konnte ich die Zahlen von meinem Platz aus lesen."]
+          - ["Langweilig.", "Nach der Einleitung hast du lange nur abgelesen."]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** „Frage 1, erfüllt: Du hast oft in die Runde geschaut.“ Oder: „Frage 2, nicht erfüllt: Am
+              Satzende hast du keine Pause gemacht.“
+
+              **So nicht:** „Alles super.“ oder „Du kannst das einfach nicht.“ Das eine sagt nichts, das andere greift
+              die Person an.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Weil ein Vortrag im Ganzen gefällt, überhört man den einen Mangel. Geh Frage für Frage durch und such zu
+              jeder eine Beobachtung.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: vp-belege
+        text: Welche Beobachtung belegt welches Urteil?
+        pairs:
+          - { left: "Du warst gut zu verstehen.", right: "Die Kinder in der letzten Reihe haben nicht nachgefragt." }
+          - { left: "Du hast die Zuhörer einbezogen.", right: "Du hast nacheinander in verschiedene Ecken geschaut." }
+          - { left: "Die Pausen haben geholfen.", right: "Nach jeder Zahl hast du kurz gewartet, bevor es weiterging." }
+          - { left: "Dein Plakat hat geholfen.", right: "Du hast auf das Bild gezeigt, als du vom Nest erzählt hast." }
+        explanation: Jedes Urteil braucht etwas, das man gesehen oder gehört hat.
+      - type: single-choice
+        id: vp-konkret
+        text: "Welche Notiz kannst du Jana später weitergeben, weil sie eine Beobachtung ist?"
+        options:
+          - text: "„Jana war gut zu verstehen und wirkte sicher.“"
+            correct: false
+            info: Das sind Urteile. Woran man sie erkennt und an welcher Stelle, fehlt.
+          - text: "„Jana hätte sich mehr Mühe geben können.“"
+            correct: false
+            info: Das ist eine Vermutung über Jana, keine Beobachtung.
+          - text: "„Jana hat nach der Einleitung lange geschwiegen.“"
+            correct: true
+            info: Man kann das sehen und hören, und man weiß die Stelle.
+        explanation: Eine Beobachtung nennt, was man gesehen oder gehört hat, und wann.
+      - type: single-choice
+        id: vp-kriterium
+        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht.“ Zu welcher Frage des Feedback-Bogens gehört das?"
+        options:
+          - text: "Spricht er laut, langsam und deutlich genug?"
+            correct: false
+            info: "Wie laut oder schnell er war, steht nicht in der Notiz."
+          - text: "Betont er so, dass man den Sinn hört?"
+            correct: false
+            info: "Von Betonung und Pausen steht nichts in der Notiz."
+          - text: "Spricht er frei, und hilft das Plakat?"
+            correct: true
+            info: "Er liest ab, statt frei zu sprechen. Das Plakat hilft dann nicht."
+        explanation: "Ordne jede Beobachtung der Frage zu, die sie beantwortet."
+      - type: vue-component
+        id: vp-notizen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          notizen: { data: notizen }
+          bisKapitel: 3
+          texte:
+            auftrag: "Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz."
+            notiz: Notiz
+            erfuellt: erfüllt
+            nichtErfuellt: nicht erfüllt
+            zeigen: "Welche Notiz zeigt das?"
+            zuviel: "Frage {nr}: Lies die passende Notiz noch einmal ganz, ohne an einem Wort hängen zu bleiben. {hinweis}"
+            uebersehen: "Frage {nr}: Da steckt ein Mangel in einer Notiz. {hinweis}"
+            stelle: "Frage {nr}: Notiz {notiz} sagt nichts zu dieser Frage. Such die Notiz, die dazu passt."
+            loesungErfuellt: "Frage {nr}: erfüllt (Notiz {notiz})."
+            loesungNicht: "Frage {nr}: nicht erfüllt (Notiz {notiz})."
+            unbeantwortet: Urteile bei jeder Frage. Bei „nicht erfüllt“ tippe auf die Notiz.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                stimme: { urteil: erfuellt }
+                sinn: { urteil: nicht-erfuellt, stelle: 3 }
+                zettel: { urteil: nicht-erfuellt, stelle: 2 }
+          rejected:
+            - seed: 1
+              answer:
+                stimme: { urteil: erfuellt }
+                sinn: { urteil: erfuellt }
+                zettel: { urteil: nicht-erfuellt, stelle: 2 }
+  - type: section
+    id: jetzt-du
+    title: Jetzt prüfst du echt
+    blocks:
+      - type: open-task
+        id: vp-echt
+        task: |
+          Hör jemandem zwei Minuten beim Erzählen oder Vorlesen zu (jemand zu Hause oder ein Video). Schreib zu den
+          Fragen 1 bis 3 des Feedback-Bogens (Stimme und Blick, Betonung und Pausen, Stichwortzettel
+          und Plakat) je eine Beobachtung auf, mit der Stelle.
+        points:
+          - text: Zu jeder Frage habe ich etwas notiert, das ich gesehen oder gehört habe.
+            source: /rueckmeldung/vortrag-pruefen/#regel
+          - text: Zu jeder Beobachtung steht die Stelle dabei.
+            source: /rueckmeldung/vortrag-pruefen/#regel
+          - text: Kein Satz bewertet die Person selbst, nur das, was sie getan hat.
+            source: /rueckmeldung/vortrag-pruefen/#regel
+          - text: Ich habe drei Notizen in ganzen Sätzen geschrieben.
+            kind: form
+        solution: |
+          Frage 1: „Bei den ersten Sätzen habe ich alles verstanden, gegen Ende wurde es leiser.“ Frage 2: „Vor dem
+          Namen des Ortes war eine Pause.“ Frage 3: „Er hat nur beim Datum auf den Zettel geschaut.“
+      - type: text
+        text: Als Nächstes machst du aus deinen Notizen eine Rückmeldung, die man gern hört.

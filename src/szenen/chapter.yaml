@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Szenen spielen
+summary: Eine Spielszene lesen, mit Stimme und Körper spielen und selbst schreiben.
+pages: [wiederholung, szene-untersuchen, szene-spielen, szene-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /szenen/szene-untersuchen/#su-absicht
+        - /szenen/szene-untersuchen/#su-fehlt
+    - exercises:
+        - /szenen/szene-spielen/#sp-stimme
+        - /szenen/szene-spielen/#sp-publikum
+    - exercises:
+        - /szenen/szene-schreiben/#ss-zeile
+        - /szenen/szene-schreiben/#ss-fehler

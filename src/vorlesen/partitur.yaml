@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Sprechpartitur
+description: Pausen und Tempo planen, bevor du laut vorliest.
+competencies: [vorlesen-und-vortragen]
+scope: |
+  Eine Sprechpartitur: Zeichen im Text für kurze und lange Pausen, Betonung, lauter, leiser, schneller, langsamer.
+  Pausen richten sich nach Satzzeichen und Sinn, Lautstärke und Tempo nach Signalwörtern im Text. Typische Fehler:
+  ohne Pause durchlesen, am Zeilenende statt am Sinn absetzen, alles gleich laut lesen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Lesen wie erzählt
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du einen Text so vorbereiten, dass du ihn **sinngestaltend** vorliest, also so, dass
+          man den Sinn hört.
+
+          Du kennst schon Lautstärke, Tempo und Betonung. Jetzt schreibst du sie in den Text, wie die Noten für ein
+          Lied. So eine beschriftete Fassung heißt **Sprechpartitur**.
+      - type: table
+        caption: Die Zeichen der Sprechpartitur
+        header: [Zeichen, Das bedeutet]
+        rows:
+          - ["\\|", "kurze Pause, meist am Komma"]
+          - ["\\|\\|", "lange Pause, am Satzende"]
+          - ["**fett**", "dieses Wort betonen"]
+          - ["leiser / lauter", "so liest du diesen Abschnitt"]
+          - ["langsamer / schneller", "so schnell liest du diesen Abschnitt"]
+  - type: section
+    id: regel
+    title: So planst du Pausen und Stimme
+    blocks:
+      - type: definition
+        term: Sprechpartitur
+        explanation: Ein Text mit Zeichen dafür, wo du Pausen machst, was du betonst und wo du lauter, leiser, schneller oder langsamer liest.
+      - type: table
+        caption: Vom Text zum Zeichen
+        header: [Im Text steht, Du planst]
+        rows:
+          - ["Punkt, Fragezeichen, Ausrufezeichen", "lange Pause"]
+          - ["Komma, Doppelpunkt", "kurze Pause"]
+          - ["„flüsterte“, „ganz leise“, „schlich“", "leiser, oft auch langsamer"]
+          - ["„brüllte“, „rief“, „schrie“", "lauter"]
+          - ["„rannte“, „so schnell sie konnten“", "schneller"]
+          - ["„langsam“, „blieb stehen“, „müde“", "langsamer"]
+          - ["„lief, lief, lief“ (Wiederholung)", "schneller oder langsamer"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** „Als Mio die Tür öffnete, \| erschrak er. \|\| Im Flur stand **ein Pony**!“
+
+              **So nicht:** „Als Mio \| die \| Tür öffnete, erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
+              Wörter, die zusammengehören, und am Satzende fehlt die Pause.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Am Ende einer Zeile ist nicht automatisch Pause. Schau auf die Satzzeichen und darauf, was zusammengehört,
+              nicht darauf, wo die Zeile endet.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: pa-pause
+        text: "Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“"
+        options:
+          - text: "Lina öffnete die Schublade | und fand einen | Schlüssel, der golden glänzte. ||"
+            correct: false
+            info: Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
+          - text: "Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. ||"
+            correct: true
+            info: Die kurzen Pausen stehen zwischen Wortgruppen, die lange am Satzende. Kein Wort wird von seinem Partner getrennt.
+          - text: "Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. ||"
+            correct: false
+            info: „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
+        explanation: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
+      - type: single-choice
+        id: pa-grund
+        text: "Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?"
+        options:
+          - text: Weil jeder Satz mit Ausrufezeichen schnell gelesen wird.
+            correct: false
+            info: Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
+          - text: Weil man eine spannende Stelle immer schneller liest als den Rest.
+            correct: false
+            info: Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
+          - text: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
+            correct: true
+            info: Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
+        explanation: Begründe jedes Zeichen mit etwas, das im Text steht.
+      - type: vue-component
+        id: pa-pausen
+        component: Sprechpartitur
+        props:
+          modus: pausen
+          pausentexte: { data: partitur-texte }
+          pausenTexte:
+            aufgabePausen: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange.
+            luecke: Pause nach
+            keine: keine Pause
+            kurz: kurze Pause
+            lang: lange Pause
+            fehltLang: "Nach „{wort}“ endet ein Satz, denn dort steht „{zeichen}“. Dort gehört eine lange Pause hin."
+            fehltKurz: "Nach „{wort}“ steht ein „{zeichen}“. Dort machst du wenigstens eine kurze Pause."
+            zuviel: "Nach „{wort}“ geht der Sinn weiter. Lies laut mit Pause an dieser Stelle und ohne: Was klingt besser zusammen?"
+            loesungPausen: "So passen die Pausen: {text}"
+            unbeantwortetPausen: Setz mindestens eine Pause.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["", "|", "", "", "", "", "||", "", "", "|", "", "", "", "||", "", "", "", "|", ""] }
+          rejected:
+            - { seed: 1, answer: ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""] }
+      - type: vue-component
+        id: pa-stellen
+        component: Sprechpartitur
+        props:
+          modus: stellen
+          stellentexte: { data: partitur-stellen }
+          stellenTexte:
+            aufgabeStellen: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll.
+            abschnitt: Abschnitt
+            normal: wie sonst
+            lauter: lauter
+            leiser: leiser
+            schneller: schneller
+            langsamer: langsamer
+            falschStelle: "„{satz}“ {grund} Lies den Abschnitt halblaut und probiere es anders."
+            loesungStellen: So passt die Partitur
+            unbeantwortetStellen: Wähle für jeden Abschnitt eine Sprechweise.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["normal", "lauter", "schneller", "normal", "langsamer", "leiser"] }
+          rejected:
+            - { seed: 1, answer: ["lauter", "normal", "normal", "lauter", "normal", "normal"] }
+  - type: section
+    id: jetzt-du
+    title: Jetzt liest du vor
+    blocks:
+      - type: text
+        text: Du brauchst jemanden, der zuhört, oder einen Spiegel. Stell dir vor, du sitzt am Vorlesetisch, vor dir sitzen sechs Kinder im Halbkreis.
+      - type: quote
+        text: "Nachts hörte Toni ein Geräusch. Ganz langsam schlich er die Treppe hinunter. In der Küche brannte Licht! „Wer ist da?“, flüsterte er. Da sprang der Hund aus dem Schrank, bellte laut und rannte mit der Wurst davon."
+        origin: { author: Text für diese App }
+        source: eigener Text
+        licence: CC-BY-4.0
+      - type: open-task
+        id: pa-vorlesen
+        task: |
+          Schreib den Text ab und setze Zeichen hinein: Pausen (| und ||), Wörter in GROSSBUCHSTABEN für die Betonung
+          und am Rand „leiser“, „lauter“, „langsamer“ oder „schneller“. Lies ihn dann nach deiner Partitur vor. Schreib
+          hier deine Partitur auf.
+        points:
+          - text: Am Ende jedes Satzes habe ich eine lange Pause eingezeichnet.
+            source: /vorlesen/partitur/#regel
+          - text: Beim Treppe-Hinunterschleichen habe ich leiser oder langsamer geplant.
+            source: /vorlesen/partitur/#regel
+          - text: Beim Hund, der davonrennt, habe ich schneller oder lauter geplant.
+            source: /vorlesen/partitur/#regel
+          - text: Ich habe mindestens ein Wort zum Betonen ausgewählt und beim Vorlesen wirklich betont.
+            source: /stimme-koerper/stimme/#regel
+          - text: Ich habe den Text laut gelesen und in der Partitur Zeichen notiert.
+            kind: form
+        solution: |
+          Nachts hörte Toni ein GERÄUSCH. || *langsamer, leiser:* Ganz langsam schlich er die Treppe hinunter. ||
+          *normal:* In der Küche brannte LICHT! || *leiser:* „Wer ist da?“, | flüsterte er. || *lauter, schneller:* Da
+          sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der WURST davon. ||
+      - type: text
+        text: "Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächstes lernst du ein Gedicht auswendig."

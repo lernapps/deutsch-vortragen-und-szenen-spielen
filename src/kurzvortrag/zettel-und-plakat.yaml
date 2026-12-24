@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stichwortzettel und Plakat
+description: Mit Stichwörtern frei sprechen und ein Plakat machen, das beim Zuhören hilft.
+competencies: [kurzvortrag]
+scope: |
+  Stichwortzettel (Stichwörter und Zahlen, keine ganzen Sätze, groß und nummeriert) und Plakat (Überschrift, große
+  Schrift, wenig Text, ein passendes Bild, geordnet). Frei sprechen mit dem Zettel. Typische Fehler: ganze Sätze
+  ablesen, alles aufs Plakat schreiben, mit dem Rücken zur Klasse vom Plakat ablesen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Spickzettel für freies Sprechen
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du mit einem **Stichwortzettel** frei sprechen und ein **Plakat** machen, das beim
+          Zuhören hilft.
+
+          Stell dir vor, du liest einen ganzen Text ab: Du schaust nie auf, und wer die Zeile verliert, ist verloren.
+          Mit Stichwörtern erzählst du in eigenen Sätzen.
+  - type: section
+    id: regel
+    title: So machst du Zettel und Plakat
+    blocks:
+      - type: definition
+        term: Stichwort
+        explanation: Ein wichtiges Wort oder eine kurze Wortgruppe, die dich an einen ganzen Gedanken erinnert.
+      - type: table
+        caption: Zettel und Plakat
+        header: [Stichwortzettel, Plakat]
+        rows:
+          - ["Für dich", "Für die Zuhörer"]
+          - ["Stichwörter und Zahlen, keine Sätze", "wenige Wörter in großer Schrift"]
+          - ["Karte nummeriert, in der Reihenfolge des Vortrags", "Überschrift, ein passendes Bild, geordnet"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              Du willst sagen: „Der Igel hat etwa sechstausend Stacheln, die ihn vor Feinden schützen.“
+
+              **So klappt es:** Auf der Karte steht „6000 Stacheln, Schutz“.
+
+              **So nicht:** Auf der Karte steht der ganze Satz. Dann liest du ihn ab.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein volles Plakat liest jeder, statt dir zuzuhören. Probier es aus drei Metern: Was du nicht erkennst,
+              lass weg oder mach es größer.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: zp-stichwort
+        text: Dein Vortrag ist über den Igel. Welches Stichwort erinnert dich an welchen Satz?
+        pairs:
+          - { left: "Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen.", right: "Winterschlaf" }
+          - { left: "Sobald es dunkel ist, geht er los und sucht etwas zu fressen.", right: "nachts: Futtersuche" }
+          - { left: "Kein Fuchs beißt gern in so ein Fell hinein.", right: "Stacheln: Schutz" }
+          - { left: "Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball.", right: "Gefahr: einrollen" }
+        explanation: Ein Stichwort trägt den Kern. Den Satz bildest du beim Sprechen selbst.
+      - type: single-choice
+        id: zp-karte
+        text: "Du sprichst über den Sprungturm im Schwimmbad. Was schreibst du auf deine Karte?"
+        options:
+          - text: "Unser Sprungturm ist sehr hoch und nur die Mutigen springen."
+            correct: false
+            info: Ein ganzer Satz. Du liest ihn ab, statt zu erzählen.
+          - text: "Sprungturm: 5 m, nur Mutige"
+            correct: true
+            info: Zahl und Stichwörter erinnern dich, den Satz machst du selbst.
+          - text: "Sprungturm, Leute, Springen"
+            correct: false
+            info: Zu ungenau. Wie hoch und wer springt, hast du dann vergessen.
+        explanation: Kurz, aber so genau, dass du dich erinnerst.
+      - type: vue-component
+        id: zp-plakat
+        component: Plakat
+        props:
+          themen: { data: plakate }
+          texte:
+            aufgabe: Schau dir das Plakat wie aus drei Metern an. Was stört? Kreuze alles an, was du findest.
+            plakat: Plakat
+            optionen:
+              ueberschrift: Die Überschrift fehlt.
+              schrift: Die Schrift ist zu klein.
+              textmenge: Es steht zu viel Text darauf.
+              bild: Das Bild passt nicht zum Thema.
+              ordnung: Alles liegt schief und durcheinander.
+              nichts: Nichts stört.
+            uebersehen:
+              ueberschrift: "Such oben nach dem Titel. Woran erkennt man von weitem das Thema?"
+              schrift: "Halte das Gerät weit weg: Kannst du noch alles lesen?"
+              textmenge: "Zähl die Wörter. Schafft man das Lesen, während jemand spricht?"
+              bild: "Frag bei jedem Bild: Was hat es mit dem Thema zu tun?"
+              ordnung: "Folge mit dem Finger: Weiß das Auge, wo es anfangen soll?"
+            zuviel:
+              ueberschrift: "Schau noch einmal: Oben steht eine Überschrift."
+              schrift: Die Schrift ist groß genug, um sie von weitem zu lesen.
+              textmenge: Es stehen nur wenige Stichwörter darauf.
+              bild: Das Bild zeigt etwas aus dem Thema.
+              ordnung: Die Teile stehen ordentlich untereinander.
+            widerspruch: "Wenn etwas stört, kann nicht zugleich „Nichts stört“ stimmen."
+            loesung: "Angekreuzt gehört: {maengel}"
+            unbeantwortet: Kreuze mindestens ein Kästchen an.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["nichts"] }
+          rejected:
+            - { seed: 1, answer: ["schrift"] }
+      - type: multiple-choice
+        id: zp-vortragen
+        text: "Mia hält ihren Vortrag mit Karten und Plakat. Was macht sie richtig?"
+        material:
+          - type: quote
+            text: "Mia steht neben dem Plakat und schaut in die Klasse. Sie zeigt auf das Bild, wenn sie davon spricht. Sie dreht sich zum Plakat und liest es vor. Auf ihre Karte blickt sie kurz und schaut dann wieder auf. Bei den Zahlen hält sie die Karte vor ihr Gesicht."
+            origin: { author: Beschreibung für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
+        options:
+          - text: Sie steht neben dem Plakat und schaut zur Klasse.
+            correct: true
+            info: So sehen alle das Plakat, und sie spricht mit den Zuhörern.
+          - text: Sie zeigt auf das Bild, wenn sie davon spricht.
+            correct: true
+            info: Die Zuhörer wissen, was sie meint. Das Plakat hilft beim Zuhören.
+          - text: Sie dreht sich um und liest das Plakat vor.
+            correct: false
+            info: Dann spricht sie zur Wand, und die Zuhörer können selbst lesen.
+          - text: Sie hält die Karte bei den Zahlen vor ihr Gesicht.
+            correct: false
+            info: Zahlen darfst du ablesen, aber nicht mit der Karte vor dem Gesicht.
+          - text: Sie blickt kurz auf die Karte und dann wieder hoch.
+            correct: true
+            info: Genau dafür ist der Zettel da.
+        explanation: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
+  - type: section
+    id: jetzt-du
+    title: Jetzt hältst du den Vortrag
+    blocks:
+      - type: open-task
+        id: zp-halten
+        task: |
+          Schreib zu deinem Plan drei nummerierte Karten mit Stichwörtern. Mach ein Plakat auf einem Blatt. Halte dann
+          den Vortrag vor jemandem, etwa drei Minuten lang, im Stehen. Schreib danach auf, was gut ging und was nicht.
+        points:
+          - text: Auf meinen Karten stehen nur Stichwörter und Zahlen, nummeriert.
+            source: /kurzvortrag/zettel-und-plakat/#regel
+          - text: Mein Plakat hat Überschrift, große Schrift, wenig Text und ein passendes Bild.
+            source: /kurzvortrag/zettel-und-plakat/#regel
+          - text: Ich habe beim Sprechen meine Zuhörer angeschaut und nicht vom Zettel abgelesen.
+            source: /stimme-koerper/koerper/#regel
+          - text: Ich habe aufgeschrieben, was gut ging und was nicht.
+            kind: form
+        solution: |
+          Karte 1: „Wer schläft bis April? Igel!“ Karte 2: „Speck, Nest, Winterschlaf“. Karte 3: „Kurz: Speck, Nest, Schlaf.
+          Danke!“ Plakat: Überschrift „Der Igel im Winter“, großes Bild eines Igels, darunter „Speck, Nest, Schlaf“.
+          Gut ging: Ich habe aufgeschaut. Nicht so gut: Am Anfang war ich zu schnell.
+      - type: vue-component
+        id: zp-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 3
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? 3. Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? Frage 3 ist neu."

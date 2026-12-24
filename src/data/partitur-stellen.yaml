@@ -1,0 +1,87 @@
+# Stellen für die Sprechpartitur, Modus stellen: je Abschnitt, wie man ihn liest, mit dem Signal im Text (grund).
+# richtig: alle Lesarten, die der Text trägt. Für diese App geschrieben (CC BY 4.0).
+- id: hoehle
+  titel: In der Höhle
+  abschnitte:
+    - {
+        text: "Die Kinder liefen fröhlich den Waldweg entlang.",
+        richtig: [normal],
+        grund: "Hier passiert noch nichts Besonderes, du erzählst ganz normal.",
+      }
+    - {
+        text: "Dann sagte Jule ganz leise: „Hört ihr das?“",
+        richtig: [leiser, langsamer],
+        grund: "„ganz leise“ sagt dir, wie Jule spricht.",
+      }
+    - {
+        text: "Sie schlichen Schritt für Schritt / in die dunkle Höhle.",
+        richtig: [langsamer, leiser],
+        grund: "„schlichen“ und „Schritt für Schritt“ zeigen: Alles geht vorsichtig.",
+      }
+    - {
+        text: "Plötzlich brüllte jemand: „Raus hier!“",
+        richtig: [lauter],
+        grund: "„brüllte“ und das Ausrufezeichen verlangen Lautstärke.",
+      }
+    - {
+        text: "Alle rannten, so schnell sie konnten, davon!",
+        richtig: [schneller],
+        grund: "„rannten, so schnell sie konnten“ verlangt Tempo.",
+      }
+- id: turnhalle
+  titel: In der Turnhalle
+  abschnitte:
+    - {
+        text: "Am Nachmittag traf sich die Mannschaft in der Turnhalle.",
+        richtig: [normal],
+        grund: "Das ist nur der Anfang der Geschichte.",
+      }
+    - {
+        text: "„Los, los, los!“, rief die Trainerin.",
+        richtig: [lauter, schneller],
+        grund: "„rief“ und das dreimal wiederholte „Los“ treiben an.",
+      }
+    - {
+        text: "Ben lief, lief, lief und lief.",
+        richtig: [schneller, langsamer],
+        grund: "Die Wiederholung zeigt, dass es lange dauert: schnell vor Eile oder langsam vor Erschöpfung.",
+      }
+    - { text: "Sein Freund Ali sah ihm vom Rand aus zu.", richtig: [normal], grund: "Hier wird nur berichtet." }
+    - {
+        text: "Dann blieb er stehen / und holte tief Luft.",
+        richtig: [langsamer],
+        grund: "Ben ruht sich aus, also wird auch deine Stimme ruhiger.",
+      }
+    - {
+        text: "„Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“",
+        richtig: [leiser, langsamer],
+        grund: "„flüsterte“ sagt dir, wie er spricht.",
+      }
+- id: kueche
+  titel: In der Küche
+  abschnitte:
+    - {
+        text: "Oma stellte den Kuchen auf den Tisch.",
+        richtig: [normal],
+        grund: "Hier wird nur berichtet, was passiert.",
+      }
+    - {
+        text: "„Wer hat meine Sahne gegessen?“, schrie Opa.",
+        richtig: [lauter],
+        grund: "„schrie“ verlangt eine laute Stimme.",
+      }
+    - {
+        text: "Unter dem Tisch hörte man es ganz leise schmatzen.",
+        richtig: [leiser, langsamer],
+        grund: "„ganz leise“ sagt, wie es klingt.",
+      }
+    - {
+        text: "Langsam, ganz langsam / hob Oma die Tischdecke an.",
+        richtig: [langsamer, leiser],
+        grund: "„Langsam, ganz langsam“ sagt dir das Tempo.",
+      }
+    - {
+        text: "Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!",
+        richtig: [schneller],
+        grund: "„schoss hinaus“ und die kurzen Stücke hintereinander zeigen Tempo.",
+      }

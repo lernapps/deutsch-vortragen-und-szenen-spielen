@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Spielszene untersuchen
+description: Rede und Regieanweisung unterscheiden und erschließen, was die Figuren wollen.
+competencies: [spielszene-untersuchen]
+scope: |
+  Eine Spielszene lesen: Rollenname, Rede und Regieanweisung (in Klammern, sagt, wie jemand spricht oder was er tut).
+  Die Absicht einer Figur aus Wort und Regie erschließen. Typische Fehler: Regieanweisungen laut mitsprechen, die
+  Absicht nur an einem Wort festmachen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Berta will fliegen
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du eine **Spielszene** lesen und verstehen, was die Figuren wollen.
+
+          Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“. Sie
+          will zum Fest im Dorf und bittet eine Gans um Hilfe. Lies die Szene. Überleg dabei: Was will Berta? Was will die Gans?
+      - type: quote
+        text: |
+          BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
+          GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
+          BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!\
+          GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin.\
+          BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.
+        origin: { author: Szene für diese App }
+        source: eigener Text
+        licence: CC-BY-4.0
+  - type: section
+    id: regel
+    title: So ist eine Spielszene geschrieben
+    blocks:
+      - type: definition
+        term: Regieanweisung
+        explanation: Der Teil in Klammern. Er sagt, wie jemand spricht oder was er tut, und wird nicht vorgelesen.
+      - type: table
+        caption: Die drei Bausteine
+        header: [Baustein, Woran du ihn erkennst, Sprichst du ihn?]
+        rows:
+          - ["Rollenname", "in Großbuchstaben mit Doppelpunkt", "nein"]
+          - ["Regieanweisung", "in Klammern", "nein, du tust es"]
+          - ["Rede", "alles andere", "ja"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Regieanweisungen liest man nicht laut vor. „(lacht)“ heißt: Du lachst, du sagst nicht „lacht“.
+      - type: example
+        title: Absicht erschließen
+        blocks:
+          - type: text
+            text: |
+              „GANS: (lacht) Eine Kuh mit Flügeln?“ Aus dem Lachen und der Frage schließt du: Die Gans will Berta
+              **verspotten**. Ohne die Regieanweisung wäre das schwerer zu erkennen.
+
+              **So nicht:** „Flügel“ kommt vor, also will die Gans vom Fliegen erzählen. Ein einzelnes Wort reicht nicht:
+              Lies die ganze Zeile mit Klammer.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: su-bausteine
+        text: Was ist was?
+        pairs:
+          - { left: "BERTA:", right: "Rollenname" }
+          - { left: "(stampft)", right: "Regieanweisung: eine Handlung" }
+          - { left: "(leise)", right: "Regieanweisung: wie gesprochen wird" }
+          - { left: "Schau her, so macht das eine Meisterin.", right: "Rede" }
+        explanation: Regieanweisungen stehen in Klammern und beschreiben Handlung oder Sprechweise.
+      - type: single-choice
+        id: su-regie
+        text: "Die Regieanweisung ändert die Bedeutung. Welche Regieanweisung macht aus „Gans, hilfst du mir?“ eine Bitte, die man ernst nimmt?"
+        options:
+          - text: "(schaut die Gans an, spricht leise und langsam)"
+            correct: true
+            info: Blick und leise Stimme zeigen, dass Berta wirklich Hilfe will.
+          - text: "(grinst breit ins Publikum, spricht laut und fröhlich)"
+            correct: false
+            info: Breites Grinsen ins Publikum klingt, als mache sie sich lustig, nicht als brauche sie Hilfe.
+          - text: "(schaut auf den Boden, spricht schnell und gleichgültig)"
+            correct: false
+            info: Ohne Blick und gleichgültig klingt es, als sei ihr die Antwort egal.
+        explanation: Dieselbe Rede kann je nach Regie etwas anderes bedeuten.
+      - type: vue-component
+        id: su-absicht
+        component: Figurenkarte
+        props:
+          modus: absicht
+          figuren: { data: figuren }
+          texte: &figurtexte
+            aufgabe: "Was verrät diese Zeile über {name}?"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen"
+            falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu dieser Zeile. {grund} Schau auf die Klammer und auf die Wörter."
+            unbeantwortet: Wähle einen Satz. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: "Die Gans macht sich über Berta lustig." }
+          rejected:
+            - { seed: 1, answer: "Die Gans macht sich Sorgen um Berta." }
+      - type: single-choice
+        id: su-fehlt
+        text: "„GANS: Na gut, komm mit.“ Aus dieser Zeile allein weiß man nicht, wie die Gans das meint. Was fehlt am meisten?"
+        options:
+          - text: Ein längerer Satz, damit die Gans mehr sagen kann
+            correct: false
+            info: Mehr Wörter helfen nicht, solange man nicht weiß, wie sie klingen.
+          - text: Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“
+            correct: true
+            info: Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
+          - text: Ein zweiter Rollenname vor derselben Rede
+            correct: false
+            info: Wer spricht, steht schon da. Offen ist, wie die Gans es meint.
+        explanation: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
+  - type: section
+    id: jetzt-du
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: su-erklaeren
+        task: |
+          Wähle Berta oder die Gans. Schreib auf, was diese Figur in der Szene will, und belege es mit zwei Zeilen aus
+          der Szene, einmal mit der Rede, einmal mit der Regieanweisung.
+        points:
+          - text: Ich habe gesagt, was die Figur will.
+            source: /szenen/szene-untersuchen/#regel
+          - text: Ich habe eine Stelle aus der Rede genannt.
+            source: /szenen/szene-untersuchen/#regel
+          - text: Ich habe eine Regieanweisung genannt und erklärt, was sie zeigt.
+            source: /szenen/szene-untersuchen/#regel
+          - text: Ich habe ganze Sätze geschrieben.
+            kind: form
+        solution: |
+          Berta will trotz allem zum Fest. Das zeigt ihre Rede „Ich fliege trotzdem zum Fest“. Auch „(stampft)“ zeigt,
+          dass sie sich nicht abhalten lässt.

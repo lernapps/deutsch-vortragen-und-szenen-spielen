@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine eigene Szene
+description: Aus einer Erzählung eine Spielszene machen und selbst eine schreiben.
+competencies: [szene-schreiben]
+scope: |
+  Aus Erzählsätzen Spieltext machen: Rollenname vor der Rede (ohne Anführungszeichen), Art zu sprechen und Handlung in
+  Klammern, „sagte“ und „fragte“ fallen weg. Eine eigene kurze Spielszene planen (Schreibfahrplan), schreiben und prüfen.
+  Typische Fehler: Begleitsätze stehen lassen, Regie vergessen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Von der Geschichte zur Bühne
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du eine eigene **Spielszene** schreiben.
+
+          In einer Geschichte steht: „Die Gans lachte: ‚Eine Kuh mit Flügeln?‘“ Auf der Bühne gibt es keine Erzählerin,
+          die sagt, wer lacht. Wie weiß dann jeder, wer spricht?
+  - type: section
+    id: regel
+    title: So wird aus Erzählen Spielen
+    blocks:
+      - type: text
+        text: |
+          Für deine Szene gehst du wieder den [Schreibfahrplan](/kurzvortrag/planen/#einstieg) ab: Ziel, Plan,
+          Schreiben, Überarbeiten.
+      - type: table
+        caption: Was aus den Teilen wird
+        header: [In der Geschichte, Im Spieltext]
+        rows:
+          - ["die Gans lachte", "GANS: (lacht)"]
+          - ["„Eine Kuh mit Flügeln?“", "Eine Kuh mit Flügeln?"]
+          - ["sagte, fragte, antwortete", "fällt weg"]
+          - ["rief, flüsterte", "(ruft), (flüstert)"]
+          - ["traurig, mit gesenktem Kopf", "(traurig, senkt den Kopf)"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              Aus „‚Ich fliege heim‘, sagte die Gans und schüttelte die Flügel.“ wird:
+
+              **So klappt es:** GANS: (schüttelt die Flügel) Ich fliege heim.
+
+              **So nicht:** Die Gans sagte: „Ich fliege heim.“ Das ist immer noch Erzählung.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Sagt die Geschichte, wie jemand spricht („ängstlich“, „wütend“), dann gehört das in die Regieanweisung.
+              Sonst geht es verloren.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: ss-zeichen
+        text: "Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?"
+        options:
+          - text: "BAUER: „Gib mir den Hut!“, ruft er."
+            correct: false
+            info: "Im Spieltext stehen weder Anführungszeichen noch „ruft er“."
+          - text: "BAUER: (ruft) Gib mir den Hut!"
+            correct: true
+            info: "Name, die Art in Klammern, dann die Rede ohne Anführungszeichen."
+          - text: "BAUER: ruft, gib mir den Hut!"
+            correct: false
+            info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
+        explanation: Name, Regie, Rede.
+      - type: vue-component
+        id: ss-zeile
+        component: Szenenzeile
+        props:
+          zeilen: { data: szenen-zeilen }
+          texte:
+            aufgabe: "Aus diesem Satz soll eine Zeile im Spieltext werden. Was wird aus jedem Teil?"
+            teil: Teil
+            name: Rollenname
+            regie: Regieanweisung
+            rede: Rede
+            weg: fällt weg
+            falschName: "„{teil}“ nennt, wer spricht. Das kommt nach vorn, in Großbuchstaben mit Doppelpunkt."
+            falschRegie: "„{teil}“ sagt, wie oder was die Figur tut. Das gehört in Klammern."
+            falschRede: "„{teil}“ wird laut gesprochen. Das ist die Rede."
+            falschWeg: "„{teil}“ sagt nur, dass jemand spricht. Das sieht man im Spieltext schon am Rollennamen."
+            loesung: "{zeile}"
+            unbeantwortet: Wähle für jeden Teil ein Ziel.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["rede", "weg", "name", "regie"] }
+          rejected:
+            - { seed: 1, answer: ["name", "weg", "name", "regie"] }
+      - type: vue-component
+        id: ss-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          auswahl: spielszene
+          anzahl: 5
+          texte:
+            aufgabe: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Art
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Aufschreiben oder danach beim Prüfen?"
+            unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer: { sz-k2: 2, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+          rejected:
+            - seed: 1
+              answer: { sz-k2: 1, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+      - type: multiple-choice
+        id: ss-fehler
+        text: "Ida hat eine Szene geschrieben. Welche Zeilen haben einen Fehler?"
+        options:
+          - text: "HUND: (bellt) Da ist jemand an der Tür!"
+            correct: false
+            info: Name, Regie in Klammern, Rede. Hier stimmt alles.
+          - text: "KATZE: Ich schaue nach, sagt sie leise."
+            correct: true
+            info: "„sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit."
+          - text: "HUND: (versteckt sich) Geh du zuerst."
+            correct: false
+            info: Auch eine Handlung darf in der Regieanweisung stehen.
+          - text: "Die Katze öffnet die Tür."
+            correct: true
+            info: Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+        explanation: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
+  - type: section
+    id: jetzt-du
+    title: Schreib deine Szene
+    blocks:
+      - type: open-task
+        id: ss-schreiben
+        task: |
+          Schreib eine kurze Spielszene für zwei Figuren, sechs bis zehn Zeilen. Eine Figur will etwas, die andere will
+          etwas anderes. Spiel sie danach einmal zur Probe.
+        points:
+          - text: Vor jeder Rede steht ein Rollenname.
+            source: /szenen/szene-schreiben/#regel
+          - text: Regieanweisungen stehen in Klammern und sagen, wie jemand spricht oder was er tut.
+            source: /szenen/szene-schreiben/#regel
+          - text: Man versteht, was jede Figur will.
+            source: /szenen/szene-untersuchen/#regel
+          - text: Die Rede steht ohne Anführungszeichen.
+            kind: form
+        solution: |
+          HUND: (zieht an der Leine) Komm, wir gehen in den Park!\
+          KATZE: (gähnt) Ich schlafe gerade so schön.\
+          HUND: (bettelt) Dort gibt es Eichhörnchen!\
+          KATZE: (öffnet ein Auge) Wie viele?\
+          HUND: Mindestens drei.\
+          KATZE: (steht langsam auf) Na gut. Aber du trägst mich.
+      - type: text
+        text: |
+          Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und Szenen spielen und schreiben.
+          Nimm deinen Feedback-Bogen mit zu deinem nächsten Auftritt.
+      - type: vue-component
+        id: ss-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 6
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonung und Pausen. 3. Stichwortzettel und Plakat. 4. Erst Gelungenes, dann Tipp. 5. Beispiel aus dem Buch. 6. Stimme, Mimik und Gestik zur Rolle."

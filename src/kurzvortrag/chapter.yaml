@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kurzvortrag
+summary: Planen, Stichwortzettel und Plakat machen und frei sprechen.
+pages: [planen, zettel-und-plakat]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kurzvortrag/planen/#pl-zuordnen
+        - /kurzvortrag/planen/#pl-ordnen
+    - exercises:
+        - /kurzvortrag/zettel-und-plakat/#zp-karte
+        - /kurzvortrag/zettel-und-plakat/#zp-plakat

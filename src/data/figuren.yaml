@@ -1,0 +1,60 @@
+# Figuren der Spielszene „Berta will fliegen“ (Komponente Figurenkarte, K-05, Modus absicht). Für diese App geschrieben
+# (CC BY 4.0). Die Zeilen stehen so in der Szene auf der Seite „Eine Spielszene untersuchen“.
+- id: berta
+  name: Berta
+  rolle: haupt
+  absichten:
+    - id: be-bitte
+      text: "BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?"
+      passend: ["Berta braucht Hilfe und bittet vorsichtig darum."]
+      falsch:
+        [
+          "Berta prüft, ob die Gans wirklich fliegen kann.",
+          "Berta will der Gans zeigen, was sie schon kann.",
+          "Berta verlangt, dass die Gans ihr gehorcht.",
+        ]
+      grund: "Sie fragt, ob die Gans ihr etwas zeigt, und spricht leise."
+    - id: be-trotz
+      text: "BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!"
+      passend: ["Berta lässt sich von niemandem vom Fest abhalten."]
+      falsch:
+        [
+          "Berta ist beleidigt und gibt das Fliegen auf.",
+          "Berta will die Gans doch noch um Hilfe bitten.",
+          "Berta macht sich über sich selbst lustig.",
+        ]
+      grund: "„Trotzdem“ und das Stampfen zeigen: Sie macht weiter."
+    - id: be-mut
+      text: "BERTA: (schaut nach unten, zittert) So hoch war ich noch nie."
+      passend: ["Berta bekommt so hoch oben auf einmal Angst."]
+      falsch:
+        [
+          "Berta ist stolz, dass sie so hoch gekommen ist.",
+          "Berta sucht unten die Gans, um zu winken.",
+          "Berta freut sich über die Aussicht von oben.",
+        ]
+      grund: "Zittern und der Blick nach unten verraten Angst."
+- id: gans
+  name: die Gans
+  rolle: neben
+  absichten:
+    - id: ga-spott
+      text: "GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!"
+      passend: ["Die Gans macht sich über Berta lustig."]
+      falsch:
+        [
+          "Die Gans freut sich über den Besuch.",
+          "Die Gans macht sich Sorgen um Berta.",
+          "Die Gans will wissen, wie Berta das macht.",
+        ]
+      grund: "Das Lachen und die Frage zeigen Spott."
+    - id: ga-stolz
+      text: "GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin."
+      passend: ["Die Gans will, dass Berta sie dafür bewundert."]
+      falsch:
+        [
+          "Die Gans will Berta Mut machen.",
+          "Die Gans will Berta vor der Höhe warnen.",
+          "Die Gans will sich bei Berta entschuldigen.",
+        ]
+      grund: "Sie nennt sich Meisterin und zeigt ihre Flügel."

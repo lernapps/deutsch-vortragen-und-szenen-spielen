@@ -1,0 +1,42 @@
+# Texte des Argumentationsbaukastens (K-10). Ein Datensatz; Wortlaut aus lernapps/deutsch-miteinander-sprechen-und-ueberzeugen.
+- aufgabeStecken: "Frage: {frage} Steck ein Argument. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenPro: "Frage: {frage} Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenContra: "Frage: {frage} Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeWaage: "Frage: {frage} Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
+  aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
+  aufgabeSortieren: "Frage: {frage} Was ist jeder Satz? Jede Art kommt zweimal vor."
+  vorrat: Bausteine
+  argument: Dein Argument
+  leer: "(leer)"
+  gewaehlt: gewählt
+  slotThese: These
+  frageThese: Was meine ich?
+  slotBegruendung: Begründung
+  frageBegruendung: Warum?
+  slotBeispiel: Beispiel
+  frageBeispiel: "Woran sieht man, dass das stimmt?"
+  seiteFuer: "Das Argument soll dafür sein. Frage: {frage}"
+  seiteGegen: "Das Argument soll dagegen sein. Frage: {frage}"
+  waagePro: Pro
+  waageContra: Contra
+  waageGleich: "{pro}, {contra}: Die Waage steht gerade."
+  waageNeigt: "{pro}, {contra}: Die Waage neigt sich zu {seite}."
+  typThese: These
+  typBegruendung: Begründung
+  typBeispiel: Beispiel
+  typStoerer: Überredung
+  waehlen: "{slot} passt nicht"
+  unbeantwortet: "Wähle erst alles aus. Dann kannst du prüfen."
+  falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er ist ein anderer Baustein."
+  falschStoerer: "Das ist Überredung, kein Grund und kein Beispiel: {art}"
+  falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
+  falschPaar: "Feld {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
+  falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
+  falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
+  falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur Druck?"
+  falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: etwas Erlebtes, an dem man sieht, dass die Begründung stimmt."
+  drohung: Der Satz droht. Er sagt nicht, warum.
+  schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.
+  versprechen: Der Satz verspricht eine Belohnung. Er sagt nicht, warum.
+  alleMachenDas: "„Alle machen das“ ist kein Grund. Es sagt nicht, warum es gut ist."
+  behauptungOhneGrund: Der Satz wiederholt nur die Meinung. Er nennt keinen Grund.

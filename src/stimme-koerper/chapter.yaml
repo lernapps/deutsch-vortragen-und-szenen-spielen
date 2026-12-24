@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stimme und Körper
+summary: Laut oder leise, schnell oder langsam, welches Wort du betonst und was dein Körper dabei sagt.
+pages: [stimme, koerper]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stimme-koerper/stimme/#st-betonen
+        - /stimme-koerper/stimme/#st-rueckwaerts
+    - exercises:
+        - /stimme-koerper/koerper/#ko-lage
+        - /stimme-koerper/koerper/#ko-fehler

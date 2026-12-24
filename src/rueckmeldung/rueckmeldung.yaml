@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Faire Rückmeldung
+description: Zuerst sagen, was gelungen ist, dann einen konkreten Tipp geben, freundlich und in der Ich-Form.
+competencies: [feedback-geben]
+scope: |
+  Rückmeldung nach einem Vortrag: zuerst etwas Gelungenes mit Beispiel, dann ein konkreter Tipp für das nächste Mal, in
+  Ich-Sätzen („Ich habe …“, „Ich wünsche mir …“), freundlich und über den Vortrag, nicht über die Person. Typische
+  Fehler: Du-Vorwürfe, nur Lob oder nur Kritik, Tipps ohne Stelle.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie hättest du es gern gehört?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
+
+          „Du hast total genuschelt!“ oder „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sprich es nächstes
+          Mal langsamer.“ Welches würdest du lieber hören?
+  - type: section
+    id: regel
+    title: Erst gelungen, dann ein Tipp
+    blocks:
+      - type: definition
+        term: Ich-Botschaft
+        explanation: Ein Satz, der sagt, was du wahrgenommen hast oder dir wünschst, ohne die andere Person anzugreifen.
+      - type: table
+        caption: Erst das Gelungene, dann der Tipp
+        header: [Schritt, So fängst du an]
+        rows:
+          - ["1. Gelungen", "„Mir hat gefallen, dass du …“"]
+          - ["Dazwischen, wenn nötig", "„Bei … habe ich …“ (was dir auffiel)"]
+          - ["2. Tipp", "„Beim nächsten Mal wünsche ich mir, dass du …“"]
+          - ["Am Ende, wenn du magst", "etwas Freundliches"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** „Mir hat gefallen, dass du bei den Zahlen Pausen gemacht hast. Beim nächsten Mal wünsche
+              ich mir, dass du beim Schluss öfter hochschaust.“
+
+              **So nicht:** „Du schaust nie hoch, und das Ganze war irgendwie komisch.“
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle und was genau anders sein kann.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: rm-reihe
+        text: Bring die Rückmeldung in eine gute Reihenfolge.
+        items:
+          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
+          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
+          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
+          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
+        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
+      - type: single-choice
+        id: rm-botschaft
+        text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
+        options:
+          - text: "„Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“"
+            correct: false
+            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
+          - text: "„Mir hat deine Frage gefallen, und du kannst das wirklich.“"
+            correct: false
+            info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
+          - text: "„Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“"
+            correct: true
+            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
+        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
+      - type: multiple-choice
+        id: rm-tipps
+        text: "Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?"
+        options:
+          - text: "„Mach nach jedem Unterpunkt eine kurze Pause.“"
+            correct: true
+            info: Man weiß, wann und was.
+          - text: "„Sprich beim nächsten Mal bitte viel besser.“"
+            correct: false
+            info: Was anders sein soll, bleibt offen.
+          - text: "„Schreib die Stichwörter größer auf die Karten.“"
+            correct: true
+            info: Eine klare Handlung, die man sofort tun kann.
+          - text: "„Sei beim nächsten Mal nicht so nervös.“"
+            correct: false
+            info: Wie das gehen soll und wo, bleibt offen.
+        explanation: Ein Tipp nennt eine Handlung und oft eine Stelle.
+      - type: single-choice
+        id: rm-umformen
+        text: "„Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?"
+        options:
+          - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
+            correct: false
+            info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
+          - text: "„Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“"
+            correct: true
+            info: "Was du wahrgenommen hast, wo, und was anders sein kann."
+          - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
+            correct: false
+            info: "Freundlich, aber man erfährt weder die Stelle noch, was man tun soll."
+        explanation: "Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle."
+  - type: section
+    id: jetzt-du
+    title: Jetzt gibst du Rückmeldung
+    blocks:
+      - type: open-task
+        id: rm-geben
+        task: |
+          Nimm deine Notizen von der letzten Seite oder hör jemandem zu. Formuliere eine Rückmeldung in zwei bis vier
+          Sätzen: zuerst etwas Gelungenes mit Beispiel, dann ein Tipp. Sag sie der Person laut und freundlich.
+        points:
+          - text: Ich habe zuerst etwas Gelungenes mit einer Stelle genannt.
+            source: /rueckmeldung/rueckmeldung/#regel
+          - text: Ich habe einen Tipp gegeben, der eine Handlung nennt.
+            source: /rueckmeldung/rueckmeldung/#regel
+          - text: Ich habe in Ich-Sätzen gesprochen und niemanden angegriffen.
+            source: /rueckmeldung/rueckmeldung/#regel
+          - text: Ich habe zwei bis vier Sätze geschrieben.
+            kind: form
+        solution: |
+          „Mir hat gefallen, dass du beim Nest die Hände benutzt hast, um zu zeigen, wie groß es ist. Beim nächsten Mal
+          wünsche ich mir, dass du die Zahlen langsamer sagst, ich kam dort nicht mit.“
+      - type: vue-component
+        id: rm-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 4
+          fremd: true
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie oder er laut, langsam und deutlich genug, und schaut die Zuhörer an? 2. Betont sie oder er so, dass man den Sinn hört? 3. Spricht sie oder er frei mit Stichwortzettel, und hilft das Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? Frage 4 ist neu."
