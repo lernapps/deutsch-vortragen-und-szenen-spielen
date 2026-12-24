@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 8 }
 ---
@@ -59,6 +59,15 @@ Seiten (Kapitel / Seite: Baustein; fehlende Voraussetzung):
 4 feedback: vortrag-pruefen, rueckmeldung (feedback-geben)
 5 buch-vorstellen: aufbau-und-leseprobe, empfehlung (buch-vorstellen)
 6 szenen: wiederholung Figuren (recap figuren-untersuchen), szene-untersuchen (spielszene-untersuchen), szene-spielen (szenisch-spielen), szene-schreiben (szene-schreiben)
+
+Prüfungen über alle Seiten (2026-12-24, je ein Prüfer als Kind der Klasse 5 und als Deutschlehrkraft), behoben:
+Antwortangebote bei der Figurenkarte am Komma zerteilt; Widerspruch zwischen Szene und Spielaufgabe (Angst verbergen);
+Aufgaben mit zwei richtigen Lösungen (Körper, Partitur, Notizen, Schreibfahrplan, Einleitung); Stachelzahl; zu leichte
+Zuordnungen (Reime, Stichwörter); Übungen von leicht zu schwer umgestellt, je mindestens vier; Fachwörter erklärt;
+Abschluss am Ende der App. Beim Ansehen der Screenshots: sichtbare Rückstriche in den Partitur-Angeboten behoben.
+Offen, nicht in dieser App zu beheben (Laufzeit): schmale Textspalte beim Ordnen auf 360 px trennt Wörter mitten
+durch; die Wiederholungsseite zeigt „deutsch/figuren-untersuchen“ als Linktext.
+Nicht geprüft: Sachaussagen zur Körpersprache an einer Quelle; Rechtschreibung nicht systematisch am Regelwerk.
 
 ## Explore
 
@@ -221,10 +230,10 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

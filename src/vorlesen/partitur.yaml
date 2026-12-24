@@ -67,13 +67,13 @@ blocks:
         id: pa-pause
         text: "Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“"
         options:
-          - text: "Lina öffnete die Schublade \\| und fand einen \\| Schlüssel, der golden glänzte. \\|\\|"
+          - text: "Lina öffnete die Schublade | und fand einen | Schlüssel, der golden glänzte. ||"
             correct: false
             info: Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
-          - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, \\| der golden glänzte. \\|\\|"
+          - text: "Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. ||"
             correct: true
             info: Die kurzen Pausen trennen Wörter, die zusammengehören, von den nächsten, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
-          - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, der \\| golden glänzte. \\|\\|"
+          - text: "Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. ||"
             correct: false
             info: „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
         explanation: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
