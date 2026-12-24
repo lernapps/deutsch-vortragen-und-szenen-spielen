@@ -22,7 +22,7 @@ blocks:
         rows:
           - ["**Jonas** hat heute gekocht.", "Nicht jemand anderes, sondern Jonas."]
           - ["Jonas hat **heute** gekocht.", "Heute, nicht gestern."]
-          - ["Jonas hat heute **gekocht**.", "Er hat gekocht, nicht nur den Tisch gedeckt."]
+          - ["Jonas hat heute **gekocht**.", "Er hat gekocht, nicht den Tisch gedeckt."]
       - type: text
         text: Die Wörter bleiben gleich. Deine Betonung sagt, worauf es ankommt.
   - type: section
@@ -59,7 +59,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Lauter und schneller ist besser“ stimmt nicht. Wer schreit, klingt schnell wütend. Wer rast, wird
+              „Lauter und schneller ist besser“ stimmt nicht. Wer schreit, klingt leicht wütend. Wer rast, wird
               undeutlich. Deutlich heißt: Du sprichst auch die Endungen aus.
   - type: section
     id: uebung
@@ -100,12 +100,12 @@ blocks:
           stufe: frage
           saetze: { data: betonung }
           texte: &texte
-            aufgabeFrage: "Jemand fragt dich: „{frage}“ Tippe in deiner Antwort das Wort an, das du betonst."
-            aufgabeWiderspruch: "Jemand behauptet: „{frage}“ Das stimmt so nicht. Tippe in deiner Antwort das Wort an, das du betonst, um es richtigzustellen."
-            woerter: Wörter deines Antwortsatzes
+            aufgabeFrage: "Jemand fragt dich: „{frage}“ Unten steht deine Antwort. Tippe das Wort an, das du betonst."
+            aufgabeWiderspruch: "Jemand behauptet: „{frage}“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen."
+            woerter: Deine Antwort
             betont: betont
             falschFrage: "Die Frage ist: „{frage}“ Betonst du „{wort}“, beantwortest du sie nicht. Sprich den Satz und prüfe: Welches Wort gibt die Auskunft, nach der gefragt ist?"
-            falschBegleiter: "„{wort}“ ist nur der Begleiter. Die Auskunft steckt im Wort, das danach kommt oder an anderer Stelle. Frag noch einmal: „{frage}“"
+            falschBegleiter: "„{wort}“ ist nur der Artikel und gibt keine Auskunft. Frag noch einmal „{frage}“ und such das Wort, das darauf antwortet."
             falschWiderspruch: "„{wort}“ war in „{frage}“ schon richtig. Vergleiche Wort für Wort: Was ist in deiner Antwort anders?"
             falschNein: "Das „Nein“ sagt nur, dass etwas nicht stimmt. Welches Wort im Satz stellt es richtig?"
             loesung: "Du betonst „{wort}“: {satz}"
@@ -132,7 +132,7 @@ blocks:
         text: Was hat Tim wohl vorher gesagt?
         material:
           - type: text
-            text: "Lena antwortet Tim: „Ich habe **dir** das Buch geliehen.“"
+            text: "Lena antwortet Tim und betont das fett gedruckte Wort: „Ich habe **dir** das Buch geliehen.“"
         options:
           - text: "„Du hast mir das Buch doch geschenkt!“"
             correct: false
@@ -152,9 +152,10 @@ blocks:
         id: st-sprechen
         task: |
           Such dir jemanden, der zuhört, und stellt euch drei Meter auseinander. Kein Partner da? Dann stell dich vor
-          einen Spiegel und sprich in die andere Zimmerecke. Sag den Satz „Morgen fällt der Sportunterricht aus“
-          zuerst als wichtige Durchsage, dann als Geheimnis, dann als Antwort auf die Frage „Fällt morgen Mathe aus?“.
-          Schreib danach auf, was du jedes Mal anders gemacht hast.
+          einen Spiegel und tu so, als stünde dein Zuhörer in der anderen Zimmerecke. Sag den Satz „Morgen fällt der
+          Sportunterricht aus“ zuerst als wichtige Durchsage, dann als Geheimnis. Beim dritten Mal behauptet jemand:
+          „Morgen fällt Mathe aus!“ Antworte: „Nein, morgen fällt der Sportunterricht aus.“ Schreib danach auf, was du
+          jedes Mal anders gemacht hast.
         points:
           - text: Als Durchsage war ich lauter und langsamer als beim normalen Reden.
             source: /stimme-koerper/stimme/#regel
@@ -166,7 +167,7 @@ blocks:
             kind: form
         solution: |
           So kann es aussehen: **Durchsage:** laut, langsam, „**Morgen** fällt der **Sportunterricht** aus“, danach
-          eine Pause. **Geheimnis:** leise, langsam, mit dem Kopf näher zum Zuhörer. **Mathe?:** normal laut,
+          eine Pause. **Geheimnis:** leise und langsam, jedes Wort deutlich. **Antwort wegen Mathe:** normal laut,
           „**Sport**unterricht“ deutlich kräftiger als der Rest.
       - type: text
         text: Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.

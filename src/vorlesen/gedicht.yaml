@@ -1,0 +1,159 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Gedicht auswendig
+description: "„Die drei Spatzen“ Schritt für Schritt lernen und so vortragen, dass man sie vor sich sieht."
+competencies: [vorlesen-und-vortragen]
+scope: |
+  Ein kurzes Gedicht auswendig lernen und vortragen: Christian Morgenstern, „Die drei Spatzen“. Lernen in Stufen
+  (Reimwort, Wort im Vers, ganzer Vers), Reihenfolge der Verse, Vortrag mit Pausen und passender Stimme. Typische
+  Fehler: ein ähnliches Wort einsetzen, leiern, am Versende automatisch mit der Stimme nach unten gehen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Spatzen im Winter
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du ein Gedicht **auswendig** vortragen.
+
+          Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
+      - type: quote
+        text: |
+          In einem leeren Haselstrauch\
+          da sitzen drei Spatzen, Bauch an Bauch.
+
+          Der Erich rechts und links der Franz\
+          und mitten drin der freche Hans.
+
+          Sie haben die Augen zu, ganz zu,\
+          und obendrüber da schneit es, hu!
+
+          Sie rücken zusammen dicht an dicht.\
+          So warm wie der Hans hats niemand nicht.
+
+          Sie hör’n alle drei ihrer Herzlein Gepoch.\
+          Und wenn sie nicht weg sind, so sitzen sie noch.
+        origin: { author: Christian Morgenstern, work: "Die drei Spatzen, in: Klein Irmchen", year: 1921 }
+        source: https://de.wikisource.org/wiki/Die_drei_Spatzen
+        licence: gemeinfrei
+  - type: section
+    id: regel
+    title: So lernst du auswendig
+    blocks:
+      - type: table
+        caption: In Stufen vom Lesen zum Aufsagen
+        header: [Stufe, Das tust du]
+        rows:
+          - [
+              "1. Bild",
+              "Stell dir jede Strophe wie ein Bild vor: Strauch, Sitzplätze, Schnee, Zusammenrücken, Herzklopfen.",
+            ]
+          - ["2. Reim", "Merk dir die Reimpaare, zum Beispiel „Franz“ und „Hans“."]
+          - ["3. Vers für Vers", "Deck einen Vers zu und sag ihn. Dann vergleich."]
+          - ["4. Ganz", "Sag alles am Stück, am nächsten Tag noch einmal."]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **So klappt es:** Du sprichst „Sie haben die Augen zu, \| ganz zu,“ leise und langsam, als wärst du selbst
+              müde.
+
+              **So nicht:** Du leierst jede Zeile im gleichen Ton herunter und gehst am Ende jeder Zeile mit der Stimme
+              nach unten, auch wenn der Satz weitergeht.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Wort, das „auch passen würde“, ist nicht das Wort des Gedichts. Der Dichter hat jedes Wort gewählt,
+              wegen Klang und Rhythmus.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: ge-luecken1
+        component: Gedichtluecken
+        props:
+          durchgang: 1
+          verse: { data: gedicht }
+          texte: &lueckentexte
+            aufgabe1: "Strophe {strophe}: Welche Reimwörter fehlen? Wähle für jede Lücke eines."
+            aufgabe2: "Strophe {strophe}: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf."
+            aufgabe3: "Strophe {strophe}: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle."
+            luecke: Lücke
+            falsch: "Lücke {nr}: „{wort}“ steht so nicht im Gedicht. Sag laut den Vers davor, „{davor}“, und lass den nächsten folgen."
+            falschErster: "Lücke {nr}: „{wort}“ steht so nicht im Gedicht. Stell dir den Haselstrauch vor und sag den Vers noch einmal."
+            loesung: "Im Gedicht steht: {woerter}"
+            unbeantwortet: Fülle jede Lücke.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["dicht", "nicht"] }
+          rejected:
+            - { seed: 1, answer: ["fest", "heut"] }
+      - type: vue-component
+        id: ge-luecken2
+        component: Gedichtluecken
+        props:
+          durchgang: 2
+          verse: { data: gedicht }
+          texte: *lueckentexte
+        examples:
+          accepted:
+            - { seed: 1, answer: ["rücken", "warm"] }
+          rejected:
+            - { seed: 1, answer: ["drängen", "satt"] }
+      - type: vue-component
+        id: ge-luecken3
+        component: Gedichtluecken
+        props:
+          durchgang: 3
+          verse: { data: gedicht }
+          texte: *lueckentexte
+        examples:
+          accepted:
+            - { seed: 1, answer: ["Sie rücken zusammen dicht an dicht."] }
+          rejected:
+            - { seed: 1, answer: ["Sie drängen zusammen dicht an dicht."] }
+      - type: ordering
+        id: ge-reihe
+        text: Bring die Verse in die Reihenfolge des Gedichts.
+        items:
+          - In einem leeren Haselstrauch
+          - Der Erich rechts und links der Franz
+          - Sie haben die Augen zu, ganz zu,
+          - Sie rücken zusammen dicht an dicht.
+          - Sie hör’n alle drei ihrer Herzlein Gepoch.
+        explanation: "Die Bilder helfen: erst der Strauch, dann wer wo sitzt, dann Augen zu, dann zusammenrücken, dann Herzklopfen."
+  - type: section
+    id: jetzt-du
+    title: Jetzt trägst du vor
+    blocks:
+      - type: open-task
+        id: ge-vortrag
+        task: |
+          Lern das Gedicht in den vier Stufen. Trag es dann jemandem vor, ohne Blatt, so dass man die Spatzen vor sich
+          sieht. Schreib danach auf: Wo hast du leiser, langsamer oder lauter gesprochen, und warum?
+        points:
+          - text: Ich habe alle zehn Verse ohne Blatt gesagt, mit höchstens zweimal Nachschauen.
+            source: /vorlesen/gedicht/#regel
+          - text: Bei „zu, ganz zu“ war ich leiser oder langsamer.
+            source: /vorlesen/gedicht/#regel
+          - text: Meine Stimme ging nicht am Ende jeder Zeile nach unten.
+            source: /vorlesen/partitur/#regel
+          - text: Beim letzten Vers habe ich vorher eine kurze Pause gemacht oder ein Schmunzeln gezeigt.
+            source: /stimme-koerper/koerper/#regel
+          - text: Ich habe meine Wahl mit einer Stelle aus dem Gedicht begründet.
+            kind: form
+        solution: |
+          So kann es klingen: Die erste Strophe ruhig erzählend, wie der Anfang einer Geschichte. „Der freche Hans“
+          mit einem Grinsen. „Ganz zu“ leise und langsam, „hu!“ wie ein Frösteln. „So warm wie der Hans“ gemütlich. Vor
+          „so sitzen sie noch“ eine kleine Pause, dann freundlich und ruhig zu Ende.
+      - type: vue-component
+        id: ge-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 2
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? Frage 2 ist neu."

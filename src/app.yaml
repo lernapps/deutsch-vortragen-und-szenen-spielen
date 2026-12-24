@@ -4,8 +4,8 @@ subject: deutsch
 title: Vortragen und Szenen spielen
 intro: |
   Deine Stimme und dein Körper erzählen mit, wenn du vorliest, vorträgst, ein Buch vorstellst oder eine Rolle spielst.
-  Hier übst du, beides bewusst einzusetzen. Ein Feedback-Bogen wächst von Kapitel zu Kapitel mit: Damit prüfst du
-  deinen Vortrag und gibst anderen eine faire Rückmeldung.
+  Hier übst du, beides bewusst einzusetzen. Am Ende jedes Kapitels bekommt dein Feedback-Bogen eine Frage dazu. Er ist
+  eine Liste, mit der du deinen Vortrag prüfst und anderen eine faire Rückmeldung gibst.
 languages: [de]
 chapters: [stimme-koerper, vorlesen]
 scope:
