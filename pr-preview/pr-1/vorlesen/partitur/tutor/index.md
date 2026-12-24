@@ -87,11 +87,11 @@ nicht darauf, wo die Zeile endet.
 
 - Aufgabe `pa-pause` (unten)
 
+- Aufgabe `pa-grund` (unten)
+
 - Aufgabe `pa-pausen` (unten)
 
 - Aufgabe `pa-stellen` (unten)
-
-- Aufgabe `pa-grund` (unten)
 
 ### Jetzt liest du vor
 
@@ -111,11 +111,23 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Lina öffnete die Schublade \| und fand einen \| Schlüssel, der golden glänzte. \|\| – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
-  - ✓ Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\| – Die kurzen Pausen trennen Sinnschritte, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
+  - ✓ Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\| – Die kurzen Pausen trennen Wörter, die zusammengehören, von den nächsten, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
   - ✗ Lina öffnete die Schublade \| und fand einen Schlüssel, der \| golden glänzte. \|\| – „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
 - Lösung: Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\|
 - Erklärung: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
 - Link: [../?via=tutor#pa-pause](../?via=tutor#pa-pause)
+
+### Aufgabe pa-grund
+
+- Aufgabe: Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil jeder Satz mit Ausrufezeichen schnell gelesen wird. – Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
+  - ✗ Weil man eine spannende Stelle immer schneller liest als den Rest. – Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
+  - ✓ Weil die Figuren rennen und die Stimme die Eile zeigen soll. – Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
+- Lösung: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
+- Erklärung: Begründe jedes Zeichen mit etwas, das im Text steht.
+- Link: [../?via=tutor#pa-grund](../?via=tutor#pa-grund)
 
 ### Aufgabe pa-pausen
 
@@ -129,7 +141,7 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Link zu Nummer n: `../?pa-pausen=n&via=tutor#pa-pausen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Liebe Klasse, morgen gibt es einen Ausflug. Bringt Trinken mit, Regenjacken und gute Laune. Wer zu spät kommt, muss rennen. → Lösung: So passen die Pausen: Liebe Klasse, | morgen gibt es einen Ausflug. || Bringt Trinken mit, | Regenjacken und gute Laune. || Wer zu spät kommt, | muss rennen.
-  - Nr. 2: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Unter der alten Eiche wohnt ein Dachs. Er schläft am Tag, sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei Pantoffeln. → Lösung: So passen die Pausen: Unter der alten Eiche wohnt ein Dachs. || Er schläft am Tag, | sobald es dunkel ist, | geht er spazieren. || Manchmal trägt er dabei Pantoffeln.
+  - Nr. 2: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Unter der alten Eiche wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei Pantoffeln. → Lösung: So passen die Pausen: Unter der alten Eiche wohnt ein Dachs. || Er schläft am Tag. || Sobald es dunkel ist, | geht er spazieren. || Manchmal trägt er dabei Pantoffeln.
   - Nr. 3: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Der See war glatt wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich sprang ein Fisch aus dem Wasser! → Lösung: So passen die Pausen: Der See war glatt wie ein Spiegel. || Kein Vogel sang, | kein Blatt bewegte sich. || Plötzlich sprang ein Fisch aus dem Wasser!
   - Nr. 4: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Am Morgen lag Schnee auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das wirklich Schnee? → Lösung: So passen die Pausen: Am Morgen lag Schnee auf dem Dach. || Mika rieb sich die Augen, | denn er traute ihnen nicht. || War das wirklich Schnee?
   - Nr. 5: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Im Schrank raschelte etwas. Lina hielt den Atem an, öffnete die Tür und sah eine Maus. Die Maus hielt einen Keks fest. → Lösung: So passen die Pausen: Im Schrank raschelte etwas. || Lina hielt den Atem an, | öffnete die Tür und sah eine Maus. || Die Maus hielt einen Keks fest.
@@ -145,21 +157,9 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?pa-stellen=n&via=tutor#pa-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf die Signalwörter. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Dann blieb er stehen und holte tief Luft. - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller - Dann blieb er stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“: leiser
-  - Nr. 2: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf die Signalwörter. - Oma stellte den Kuchen auf den Tisch. - „Wer hat meine Sahne gegessen?“, schrie Opa. - Unter dem Tisch hörte man es ganz leise schmatzen. - Langsam, ganz langsam hob Oma die Tischdecke an. - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg! → Lösung: So passt die Partitur - Oma stellte den Kuchen auf den Tisch.: wie sonst - „Wer hat meine Sahne gegessen?“, schrie Opa.: lauter - Unter dem Tisch hörte man es ganz leise schmatzen.: leiser - Langsam, ganz langsam hob Oma die Tischdecke an.: langsamer - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!: schneller
-  - Nr. 3: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf die Signalwörter. - Die Kinder liefen fröhlich den Waldweg entlang. - Dann sagte Jule ganz leise: „Hört ihr das?“ - Sie schlichen Schritt für Schritt in die dunkle Höhle. - Plötzlich brüllte jemand: „Raus hier!“ - Alle rannten, so schnell sie konnten, davon! → Lösung: So passt die Partitur - Die Kinder liefen fröhlich den Waldweg entlang.: wie sonst - Dann sagte Jule ganz leise: „Hört ihr das?“: leiser - Sie schlichen Schritt für Schritt in die dunkle Höhle.: langsamer oder leiser - Plötzlich brüllte jemand: „Raus hier!“: lauter - Alle rannten, so schnell sie konnten, davon!: schneller
-
-### Aufgabe pa-grund
-
-- Aufgabe: Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil jeder Satz mit Ausrufezeichen schnell gelesen wird. – Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-  - ✗ Weil man eine spannende Stelle immer schneller liest als den Rest. – Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
-  - ✓ Weil die Figuren rennen und die Stimme die Eile zeigen soll. – Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
-- Lösung: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
-- Erklärung: Begründe jedes Zeichen mit etwas, das im Text steht.
-- Link: [../?via=tutor#pa-grund](../?via=tutor#pa-grund)
+  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Dann blieb er stehen und holte tief Luft. - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller oder langsamer - Dann blieb er stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“: leiser
+  - Nr. 2: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Oma stellte den Kuchen auf den Tisch. - „Wer hat meine Sahne gegessen?“, schrie Opa. - Unter dem Tisch hörte man es ganz leise schmatzen. - Langsam, ganz langsam hob Oma die Tischdecke an. - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg! → Lösung: So passt die Partitur - Oma stellte den Kuchen auf den Tisch.: wie sonst - „Wer hat meine Sahne gegessen?“, schrie Opa.: lauter - Unter dem Tisch hörte man es ganz leise schmatzen.: leiser - Langsam, ganz langsam hob Oma die Tischdecke an.: langsamer oder leiser - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!: schneller
+  - Nr. 3: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Die Kinder liefen fröhlich den Waldweg entlang. - Dann sagte Jule ganz leise: „Hört ihr das?“ - Sie schlichen Schritt für Schritt in die dunkle Höhle. - Plötzlich brüllte jemand: „Raus hier!“ - Alle rannten, so schnell sie konnten, davon! → Lösung: So passt die Partitur - Die Kinder liefen fröhlich den Waldweg entlang.: wie sonst - Dann sagte Jule ganz leise: „Hört ihr das?“: leiser - Sie schlichen Schritt für Schritt in die dunkle Höhle.: langsamer oder leiser - Plötzlich brüllte jemand: „Raus hier!“: lauter - Alle rannten, so schnell sie konnten, davon!: schneller
 
 ### Aufgabe pa-vorlesen
 

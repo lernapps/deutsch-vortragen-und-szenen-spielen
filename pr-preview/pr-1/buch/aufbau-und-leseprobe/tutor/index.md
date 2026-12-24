@@ -60,9 +60,9 @@ Die vier Teile:
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
-**So klappt es:** „Nora findet im Keller ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
+**So klappt es:** „In „Das Licht im Keller“ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
 
-**So nicht:** „Nora findet das Licht, geht runter, und am Ende ist es nur ihr Opa mit der Taschenlampe.“
+**So nicht:** „Nora findet das Licht, geht runter, und am Ende hatte nur ihr Opa die Lampe vergessen.“
 
 **Merke: Typischer Fehler**
 
@@ -73,11 +73,11 @@ jemandem vor, der das Buch nicht kennt.
 
 - Aufgabe `bu-teile` (unten)
 
-- Aufgabe `bu-ende` (unten)
+- Aufgabe `bu-reihe` (unten)
 
 - Aufgabe `bu-probe` (unten)
 
-- Aufgabe `bu-reihe` (unten)
+- Aufgabe `bu-ende` (unten)
 
 ### Jetzt du
 
@@ -91,18 +91,13 @@ jemandem vor, der das Buch nicht kennt.
 - Erklärung: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
 - Link: [../?via=tutor#bu-teile](../?via=tutor#bu-teile)
 
-### Aufgabe bu-ende
+### Aufgabe bu-reihe
 
-- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
-  - ✓ Am Schluss gewinnt Berta den Flugwettbewerb und wird Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
-  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
-  - ✓ Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister. – Die Überraschung am Schluss ist damit weg.
-- Lösung: Am Schluss gewinnt Berta den Flugwettbewerb und wird Ehrenkuh.; Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister.
-- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
-- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
+- Aufgabe: Bring Miras Buchvorstellung in eine gute Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. „Mein Buch heißt „Das Licht im Keller“ und ist eine Gruselgeschichte von Jon Reh.“, 2. „Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“, 3. „Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“, 4. „Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“
+- Erklärung: Erst das Buch, dann die Handlung, dann die Probe, dann deine Meinung.
+- Link: [../?via=tutor#bu-reihe](../?via=tutor#bu-reihe)
 
 ### Aufgabe bu-probe
 
@@ -116,13 +111,18 @@ jemandem vor, der das Buch nicht kennt.
 - Erklärung: Eine gute Leseprobe ist kurz, spannend und verständlich.
 - Link: [../?via=tutor#bu-probe](../?via=tutor#bu-probe)
 
-### Aufgabe bu-reihe
+### Aufgabe bu-ende
 
-- Aufgabe: Bring Miras Buchvorstellung in eine gute Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Mein Buch heißt „Das Licht im Keller“ und ist eine Gruselgeschichte von Jon Reh.“, 2. „Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“, 3. „Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“, 4. „Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“
-- Erklärung: Erst das Buch, dann die Handlung, dann die Probe, dann deine Meinung.
-- Link: [../?via=tutor#bu-reihe](../?via=tutor#bu-reihe)
+- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
+  - ✓ Am Schluss landet Berta rückwärts auf dem Fest und wird Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+  - ✓ Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister. – Die Überraschung am Schluss ist damit weg.
+- Lösung: Am Schluss landet Berta rückwärts auf dem Fest und wird Ehrenkuh.; Die Gans entpuppt sich zum Schluss als verkleideter Bürgermeister.
+- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
+- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
 
 ### Aufgabe bu-eigenes
 

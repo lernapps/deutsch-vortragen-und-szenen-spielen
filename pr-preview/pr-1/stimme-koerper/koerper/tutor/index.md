@@ -62,7 +62,7 @@ Was die Zuhörer aus deinem Körper lesen:
 - Du zeigst | Die Zuhörer denken
 - Blick in die Runde, immer wieder zu anderen | Die spricht mit mir.
 - Nur auf das Blatt oder den Boden schauen | Der liest ab und ist unsicher.
-- Arme vor der Brust verschränkt | Die macht zu und will nichts hören.
+- Arme vor der Brust verschränkt | Die wirkt, als wolle sie nichts hören.
 - Offene Hände, lockere Haltung | Der erklärt gern etwas.
 - Mimik passt zum Inhalt | Das meint die ernst.
 
@@ -76,7 +76,7 @@ zu verschiedenen Kindern und zeigt mit den Händen, wie groß der Fisch war.
 **Merke: Typischer Fehler**
 
 „Ich bin jetzt wütend“ sagen und dabei lächeln: Dann glaubt dir niemand. Zeig das Gefühl mit Stimme,
-Gesicht und Körper. Die Zuhörer glauben eher dem, was sie sehen.
+Gesicht und Körper. Oft glauben die Zuhörer eher dem, was sie sehen.
 
 ### Übungen
 
@@ -121,12 +121,12 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
 - Aufgabe: Jonas hält einen Vortrag über Eulen. Was stört die Zuhörer?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass er seitlich zur Tafel steht – Dann spricht er zur Wand, und hinten versteht man ihn schlecht.
+  - ✓ Dass er der Klasse halb den Rücken zudreht – Dann spricht er zur Wand, und hinten versteht man ihn schlecht.
   - ✓ Dass er nur auf seine Karten schaut – Ohne Blickkontakt merkt er nicht, ob alle mitkommen.
   - ✗ Dass er bei „leise“ flüstert und den Finger auf den Mund legt – Das passt zum Inhalt. Stimme und Gestik zeigen, was er meint.
-  - ✗ Dass er Stichwortkarten in der Hand hält – Karten sind erlaubt. Es stört erst, wenn er nur noch auf sie schaut.
+  - ✗ Dass er Karten in der Hand hält – Karten sind erlaubt. Es stört erst, wenn er nur noch auf sie schaut.
   - ✓ Dass er beim Zuhören ungeduldig mit dem Fuß klopft – Der Körper sagt, dass ihn die Frage nervt.
-- Lösung: Dass er seitlich zur Tafel steht; Dass er nur auf seine Karten schaut; Dass er beim Zuhören ungeduldig mit dem Fuß klopft
+- Lösung: Dass er der Klasse halb den Rücken zudreht; Dass er nur auf seine Karten schaut; Dass er beim Zuhören ungeduldig mit dem Fuß klopft
 - Erklärung: Gestik und Mimik sind gut, wenn sie zum Inhalt passen. Sie stören, wenn sie von ihm ablenken.
 - Link: [../?via=tutor#ko-fehler](../?via=tutor#ko-fehler)
 
@@ -134,8 +134,8 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
 
 - Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist., 3. Hol einmal ruhig Luft., 4. Sag den ersten Satz langsam und schau dabei jemanden an.
-- Erklärung: Erst stehen, dann schauen, dann atmen, dann sprechen: So bist du bei den Zuhörern, bevor du beginnst.
+- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach danach eine kurze Pause und schau wieder in die Runde.
+- Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
 - Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
 
 ### Aufgabe ko-spiegel

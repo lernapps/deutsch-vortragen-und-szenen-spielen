@@ -47,8 +47,8 @@ Zuerst sagen, was gelungen ist, dann einen konkreten Tipp geben, freundlich und 
 
 Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
 
-„Du hast total genuschelt!“ oder „Ich habe hinten den Vogelnamen nicht verstanden. Sprich ihn nächstes Mal
-langsamer.“ Welches würdest du lieber hören?
+„Du hast total genuschelt!“ oder „Ich habe hinten das Wort „Winterschlaf“ nicht verstanden. Sprich es nächstes
+Mal langsamer.“ Welches würdest du lieber hören?
 
 ### Die zwei Schritte
 
@@ -74,11 +74,11 @@ Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle un
 
 - Aufgabe `rm-botschaft` (unten)
 
+- Aufgabe `rm-tipps` (unten)
+
 - Aufgabe `rm-umformen` (unten)
 
 - Aufgabe `rm-reihe` (unten)
-
-- Aufgabe `rm-tipps` (unten)
 
 ### Jetzt gibst du Rückmeldung
 
@@ -91,12 +91,25 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Du schaust die ganze Zeit nur auf dein Blatt, Tom.“ – Ein Du-Satz klingt wie ein Vorwurf. Und was er anders machen kann, fehlt.
-  - ✗ „Ich fand es gut, mach beim nächsten Mal weiter so.“ – Nett, aber es hilft nicht. Der Mangel kommt nicht vor.
-  - ✓ „Ich wünsche mir, dass du beim Schluss hochschaust.“ – Ich-Form, eine Stelle und ein Wunsch, den Tom umsetzen kann.
-- Lösung: „Ich wünsche mir, dass du beim Schluss hochschaust.“
+  - ✗ „Dein Anfang war toll, aber du klebst am Schluss am Blatt.“ – Das Lob ist gut, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Dein Anfang war toll, und insgesamt kannst du das gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Dein Anfang war toll. Ich wünsche mir am Schluss Blickkontakt.“ – Erst das Gelungene, dann ein Wunsch in der Ich-Form mit einer Stelle.
+- Lösung: „Dein Anfang war toll. Ich wünsche mir am Schluss Blickkontakt.“
 - Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
 - Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
+
+### Aufgabe rm-tipps
+
+- Aufgabe: Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Mach nach jedem Unterpunkt eine kurze Pause.“ – Man weiß, wann und was.
+  - ✗ „Streng dich beim nächsten Mal einfach mehr an.“ – Was anders sein soll, bleibt offen.
+  - ✓ „Schreib die Stichwörter größer auf die Karten.“ – Eine klare Handlung, die man sofort tun kann.
+  - ✗ „Der ganze Vortrag sollte irgendwie anders sein.“ – Ohne Stelle und ohne Handlung hilft das nicht.
+- Lösung: „Mach nach jedem Unterpunkt eine kurze Pause.“; „Schreib die Stichwörter größer auf die Karten.“
+- Erklärung: Ein Tipp nennt eine Handlung und oft eine Stelle.
+- Link: [../?via=tutor#rm-tipps](../?via=tutor#rm-tipps)
 
 ### Aufgabe rm-umformen
 
@@ -108,24 +121,11 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 
 ### Aufgabe rm-reihe
 
-- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
+- Aufgabe: Eine ausführliche Rückmeldung: erst gelungen, dann was dir auffiel, dann der Tipp. Bring sie in die Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. „Mir hat gefallen, wie du die Frage am Anfang gestellt hast, da war ich sofort dabei.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
 - Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
 - Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
-
-### Aufgabe rm-tipps
-
-- Aufgabe: Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Mach nach jeder Überschrift eine kurze Pause.“ – Man weiß, wann und was.
-  - ✗ „Streng dich beim nächsten Mal einfach mehr an.“ – Was anders sein soll, bleibt offen.
-  - ✓ „Schreib die Stichwörter größer auf die Karten.“ – Eine klare Handlung, die man sofort tun kann.
-  - ✗ „Der ganze Vortrag sollte irgendwie anders sein.“ – Ohne Stelle und ohne Handlung hilft das nicht.
-- Lösung: „Mach nach jeder Überschrift eine kurze Pause.“; „Schreib die Stichwörter größer auf die Karten.“
-- Erklärung: Ein Tipp nennt eine Handlung und oft eine Stelle.
-- Link: [../?via=tutor#rm-tipps](../?via=tutor#rm-tipps)
 
 ### Aufgabe rm-geben
 

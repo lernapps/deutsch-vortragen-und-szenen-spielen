@@ -56,7 +56,7 @@ Vom Wunsch zum Spiel:
 - Hilfe haben | leiser, zum anderen gedreht, offene Hände
 - Jemanden verspotten | lauter, Kinn hoch, Lachen
 - Sich durchsetzen | kräftig, fester Stand, stampfen oder zeigen
-- Angst verbergen | langsam, leise, Schultern hoch
+- Angst verbergen | leise, Schultern hoch, ein festes Lächeln
 
 - **Standbild**: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
 
@@ -70,6 +70,8 @@ Spiel zum Publikum: Auch wenn du mit der Gans sprichst, soll man dein Gesicht se
 
 - Aufgabe `sp-standbild` (unten)
 
+- Aufgabe `sp-publikum` (unten)
+
 - Aufgabe `sp-stellen` (unten)
 
 ### Jetzt spielst du
@@ -80,12 +82,12 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 
 ### Aufgabe sp-stimme
 
-- Aufgabe: Berta sagt „So hoch war ich noch nie“ und will ihre Angst verbergen. Wie spielst du das am besten?
+- Aufgabe: In einer neuen Szene sagt Berta: „Mir ist gar nicht kalt.“ Sie friert, will es aber vor der Gans verbergen. Wie spielst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Laut und kräftig, mit festem Stand und hohem Kinn – So spielt man jemanden, der sich durchsetzen will. Von der Angst bleibt nichts zu sehen.
-  - ✓ Leise, mit festem Lächeln und hochgezogenen Schultern – Das Lächeln verbirgt, die Schultern und die leise Stimme verraten die Angst.
-  - ✗ Leise, mit gesenktem Kopf und zitternden Händen – Damit zeigt sie ihre Angst offen. Sie will sie aber verbergen.
+  - ✗ Laut und kräftig, mit festem Stand und hohem Kinn – So spielt man jemanden, der sich durchsetzen will. Vom Frieren bleibt nichts zu sehen.
+  - ✓ Leise, mit festem Lächeln und hochgezogenen Schultern – Das Lächeln soll verbergen, die Schultern und die leise Stimme verraten das Frieren.
+  - ✗ Leise, mit den Armen um den Bauch und klappernden Zähnen – Damit zeigt sie offen, dass sie friert. Sie will es aber verbergen.
 - Lösung: Leise, mit festem Lächeln und hochgezogenen Schultern
 - Erklärung: Stimme, Gesicht und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
 - Link: [../?via=tutor#sp-stimme](../?via=tutor#sp-stimme)
@@ -98,6 +100,18 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Erklärung: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
 - Link: [../?via=tutor#sp-standbild](../?via=tutor#sp-standbild)
 
+### Aufgabe sp-publikum
+
+- Aufgabe: Jonas spielt die Gans. Er lacht laut, hält die Arme wie Flügel und dreht sich dabei ganz zu Berta, mit dem Rücken zum Publikum. Was sollte er ändern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sich so drehen, dass man sein Gesicht sieht – Lachen und Flügel wirken nur, wenn die Zuschauer sie sehen.
+  - ✗ Leiser lachen, damit Berta zu Wort kommt – Das laute Lachen passt zum Spott. Das Problem ist, dass man ihn von hinten sieht.
+  - ✗ Die Arme hängen lassen, damit nichts ablenkt – Die Flügel passen zur Gans. Sie helfen beim Verstehen.
+- Lösung: Sich so drehen, dass man sein Gesicht sieht
+- Erklärung: Spiel zum Publikum, auch wenn du mit einer Figur sprichst.
+- Link: [../?via=tutor#sp-publikum](../?via=tutor#sp-publikum)
+
 ### Aufgabe sp-stellen
 
 - Was zu tun ist: Sprechpartitur: Das Kind bereitet das laute Sprechen vor. Je nach Aufgabe tippt es das betonte Wort an, setzt Pausen (| kurz, || lang) zwischen die Wörter oder wählt je Abschnitt, ob man lauter, leiser, schneller, langsamer oder wie sonst liest. Dann „Prüfen“.
@@ -109,7 +123,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?sp-stellen=n&via=tutor#sp-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Du sprichst die Zeilen aus „Berta will fliegen“. Wähle für jede eine Sprechweise. - Gans, zeigst du mir, wie man vorwärts fliegt? - Eine Kuh mit Flügeln? Dass ich nicht lache! - Ich fliege trotzdem zum Fest! - So hoch … war ich noch nie. → Lösung: So passt es - Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - Ich fliege trotzdem zum Fest!: lauter - So hoch … war ich noch nie.: langsamer oder leiser
+  - Nr. 1: Du sprichst die Zeilen aus „Berta will fliegen“. Wähle für jede eine Sprechweise. - Gans, zeigst du mir, wie man vorwärts fliegt? - Eine Kuh mit Flügeln? Dass ich nicht lache! - Ich fliege trotzdem zum Fest, so wie ich eben bin! - So hoch war ich noch nie. → Lösung: So passt es - Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - So hoch war ich noch nie.: langsamer oder leiser
 
 ### Aufgabe sp-spiel
 

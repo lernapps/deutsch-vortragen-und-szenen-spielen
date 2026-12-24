@@ -57,6 +57,7 @@ Was aus den Teilen wird:
 - die Gans lachte | GANS: (lacht)
 - „Eine Kuh mit Flügeln?“ | Eine Kuh mit Flügeln?
 - sagte, fragte, antwortete | fällt weg
+- rief, flüsterte | (ruft), (flüstert)
 - traurig, mit gesenktem Kopf | (traurig, senkt den Kopf)
 
 **Beispiel: Beispiel und Gegenbeispiel**
@@ -80,9 +81,16 @@ Sonst geht es verloren.
 
 - Aufgabe `ss-fahrplan` (unten)
 
+- Aufgabe `ss-fehler` (unten)
+
 ### Schreib deine Szene
 
 - Aufgabe `ss-schreiben` (unten)
+
+Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und Szenen spielen und schreiben.
+Nimm deinen Feedback-Bogen mit zu deinem nächsten Auftritt.
+
+Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonung und Pausen. 3. Stichwortzettel und Plakat. 4. Erst Gelungenes, dann Tipp. 5. Beispiel aus dem Buch. 6. Stimme, Mimik und Gestik zur Rolle.
 
 ### Aufgabe ss-zeile
 
@@ -105,9 +113,9 @@ Sonst geht es verloren.
 - Aufgabe: Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ BAUER: „Gib mir den Hut!“ – Im Spieltext stehen keine Anführungszeichen. Der Name zeigt, wer spricht.
+  - ✗ BAUER: „Gib mir den Hut!“, ruft er. – Im Spieltext stehen weder Anführungszeichen noch „ruft er“.
   - ✓ BAUER: (ruft) Gib mir den Hut! – Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
-  - ✗ Der Bauer rief: Gib mir den Hut! – Das ist immer noch erzählt, mit Begleitsatz.
+  - ✗ BAUER: ruft, gib mir den Hut! – „ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit.
 - Lösung: BAUER: (ruft) Gib mir den Hut!
 - Erklärung: Name, Regie, Rede.
 - Link: [../?via=tutor#ss-zeichen](../?via=tutor#ss-zeichen)
@@ -171,9 +179,20 @@ Sonst geht es verloren.
   - Nr. 47: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat
   - Nr. 48: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ → Lösung: - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan
   - Nr. 49: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → Lösung: - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten
-  - Nr. 50: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten
-  - Nr. 51: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ → Lösung: - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 49 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe ss-fehler
+
+- Aufgabe: Ida hat eine Szene geschrieben. Welche Zeilen haben einen Fehler?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ HUND: (bellt) Da ist jemand an der Tür! – Name, Regie in Klammern, Rede. Hier stimmt alles.
+  - ✓ KATZE: Ich schaue nach, sagt sie leise. – „sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit.
+  - ✗ HUND: (versteckt sich) Geh du zuerst. – Auch eine Handlung darf in der Regieanweisung stehen.
+  - ✓ Die Katze öffnet die Tür. – Ohne Rollenname und Klammern weiß man nicht, dass es eine Regieanweisung ist.
+- Lösung: KATZE: Ich schaue nach, sagt sie leise.; Die Katze öffnet die Tür.
+- Erklärung: Jede Zeile braucht den Namen, alles nicht Gesprochene steht in Klammern.
+- Link: [../?via=tutor#ss-fehler](../?via=tutor#ss-fehler)
 
 ### Aufgabe ss-schreiben
 

@@ -45,8 +45,8 @@ Was eine Figur tut und sagt, verrät, wie sie ist und was sie will.
 
 ### Wer ist das, und was will sie oder er?
 
-Kannst du schon **Figuren untersuchen**? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so
-handelt. Bevor du eine Figur spielst, musst du sie verstehen. Du achtest auf drei Dinge: Was man an ihr **sieht**, wie
+Kannst du schon **Figuren untersuchen**, also beschreiben, wie eine Figur ist, was sie fühlt und warum sie so
+handelt? Bevor du eine Figur spielst, musst du sie verstehen. Du achtest auf drei Dinge: Was man an ihr **sieht**, wie
 sie **ist** und was sie **will**. Das erkennst du an dem, was sie tut und sagt.
 
 **Beispiel: Ein Beispiel**

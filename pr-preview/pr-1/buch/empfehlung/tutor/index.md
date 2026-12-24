@@ -50,6 +50,8 @@ Nach dieser Seite kannst du ein Buch **begründet** empfehlen oder davon abraten
 „Lies das, das ist toll!“ sagt nicht, was toll daran ist. Mit Grund und Beispiel weiß dein Gegenüber, ob das
 Buch etwas für sie oder ihn ist.
 
+- **These**: Deine Meinung in einem Satz, die du begründen kannst.
+
 ### Meinung, Grund, Beispiel
 
 Die drei Teile:
@@ -71,17 +73,44 @@ du behauptest?
 
 ### Übungen
 
+- Aufgabe `em-gruende` (unten)
+
+- Aufgabe `em-probe` (unten)
+
 - Aufgabe `em-waage` (unten)
 
 - Aufgabe `em-stecken` (unten)
-
-- Aufgabe `em-probe` (unten)
 
 ### Deine Empfehlung
 
 - Aufgabe `em-selbst` (unten)
 
 Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört? 3. Spreche ich frei mit Stichwortzettel, und hilft mein Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? 5. Begründe ich meine Empfehlung mit einem Beispiel aus dem Buch? Frage 5 ist neu.
+
+### Aufgabe em-gruende
+
+- Aufgabe: Welche Sätze sind Gründe, ein Buch zu lesen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Man erfährt viel darüber, wie Igel wirklich leben.“ – Das beantwortet die Frage „Warum?“ und sagt etwas über das Buch.
+  - ✗ „Alle in meiner Klasse haben es schon gelesen.“ – Dass andere es kennen, sagt noch nicht, was am Buch gut ist.
+  - ✓ „Die Kapitel sind kurz, so kommt man gut voran.“ – Das sagt etwas über das Buch, das beim Entscheiden hilft.
+  - ✗ „Es ist einfach ein richtig gutes, tolles Buch.“ – Das wiederholt nur die Meinung. Warum es gut ist, bleibt offen.
+- Lösung: „Man erfährt viel darüber, wie Igel wirklich leben.“; „Die Kapitel sind kurz, so kommt man gut voran.“
+- Erklärung: Ein Grund sagt etwas über das Buch, das deine Meinung erklärt.
+- Link: [../?via=tutor#em-gruende](../?via=tutor#em-gruende)
+
+### Aufgabe em-probe
+
+- Aufgabe: Ben sagt: „Du solltest das Buch lesen, weil die Hauptfigur mutig ist.“ Welches Beispiel passt dazu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Zum Beispiel steigt sie allein in den dunklen Keller.“ – Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
+  - ✗ „Zum Beispiel ist der Keller im Buch sehr dunkel.“ – Das beschreibt den Ort, nicht was die Figur tut.
+  - ✗ „Zum Beispiel hat sie zwei beste Freunde im Dorf.“ – Freunde haben zeigt nichts darüber, ob sie mutig ist.
+- Lösung: „Zum Beispiel steigt sie allein in den dunklen Keller.“
+- Erklärung: Das Beispiel zeigt genau die Begründung.
+- Link: [../?via=tutor#em-probe](../?via=tutor#em-probe)
 
 ### Aufgabe em-waage
 
@@ -126,8 +155,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, lang
   - Nr. 30: Frage: „Soll ich „Das Licht im Keller“ lesen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Die Sätze sind sehr lang und schwer zu lesen.“ - „Die Spannung bleibt bis zur letzten Seite.“ - „Für manche ist es zu gruselig.“ - „Die Hauptfigur ist mutig und trotzdem ängstlich wie wir.“ → Lösung: - „Die Sätze sind sehr lang und schwer zu lesen.“ → Contra - „Die Spannung bleibt bis zur letzten Seite.“ → Pro - „Für manche ist es zu gruselig.“ → Contra - „Die Hauptfigur ist mutig und trotzdem ängstlich wie wir.“ → Pro
   - Nr. 31: Frage: „Soll ich „Die Kuh, die rückwärts flog“ lesen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Es kommen zu viele Figuren auf einmal vor.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Das Buch bringt einen oft zum Lachen.“ → Lösung: - „Es kommen zu viele Figuren auf einmal vor.“ → Contra - „Die Geschichte dreht sich oft im Kreis.“ → Contra - „Das Buch bringt einen oft zum Lachen.“ → Pro
   - Nr. 32: Frage: „Soll ich „Die Kuh, die rückwärts flog“ lesen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Es kommen zu viele Figuren auf einmal vor.“ - „Das Buch bringt einen oft zum Lachen.“ - „Man will immer wissen, wie es weitergeht.“ → Lösung: - „Es kommen zu viele Figuren auf einmal vor.“ → Contra - „Das Buch bringt einen oft zum Lachen.“ → Pro - „Man will immer wissen, wie es weitergeht.“ → Pro
-  - Nr. 33: Frage: „Soll ich „Das Licht im Keller“ lesen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Die Spannung bleibt bis zur letzten Seite.“ - „Für manche ist es zu gruselig.“ - „Die Sätze sind sehr lang und schwer zu lesen.“ → Lösung: - „Die Spannung bleibt bis zur letzten Seite.“ → Pro - „Für manche ist es zu gruselig.“ → Contra - „Die Sätze sind sehr lang und schwer zu lesen.“ → Contra
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe em-stecken
 
@@ -170,20 +198,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, lang
   - Nr. 28: Frage: „Soll ich „Die Kuh, die rückwärts flog“ lesen?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Man will immer wissen, wie es weitergeht.“ - „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“ - „Alle in der Klasse lesen es schon.“ - „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“ - „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - „Schon auf Seite drei reden sieben Tiere durcheinander, und ich habe sie verwechselt.“ - „Es kommen zu viele Figuren auf einmal vor.“ → Lösung: - These: „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - Begründung: „Die Geschichte dreht sich oft im Kreis.“ - Beispiel: „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“
   - Nr. 29: Frage: „Soll ich „Die Kuh, die rückwärts flog“ lesen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Wenn du es nicht liest, bin ich beleidigt.“ - „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“ - „Man will immer wissen, wie es weitergeht.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“ - „Das Buch bringt einen oft zum Lachen.“ - „Als die Kuh im Tierladen Salz mit Zucker verwechselt, musste ich laut lachen.“ → Lösung: - These: „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - Begründung: „Man will immer wissen, wie es weitergeht.“ - Beispiel: „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“
   - Nr. 30: Frage: „Soll ich „Das Licht im Keller“ lesen?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Du solltest „Das Licht im Keller“ lesen.“ - „Für manche ist es zu gruselig.“ - „Die Sätze sind sehr lang und schwer zu lesen.“ - „Als im dunklen Keller plötzlich eine Lampe angeht, konnte ich nicht aufhören.“ - „Du solltest „Das Licht im Keller“ nicht lesen.“ - „Auf Seite zehn geht ein Satz über acht Zeilen, ich habe ihn dreimal gelesen.“ - „Die anderen haben es auch alle gelesen.“ - „Die Spannung bleibt bis zur letzten Seite.“ - „Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.“ → Lösung: - These: „Du solltest „Das Licht im Keller“ nicht lesen.“ - Begründung: „Für manche ist es zu gruselig.“ - Beispiel: „Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.“
-  - Nr. 31: Frage: „Soll ich „Das Licht im Keller“ lesen?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Als im dunklen Keller plötzlich eine Lampe angeht, konnte ich nicht aufhören.“ - „Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.“ - „Die Sätze sind sehr lang und schwer zu lesen.“ - „Du solltest „Das Licht im Keller“ nicht lesen.“ - „Lies es, dann bekommst du mein Pausenbrot.“ - „Für manche ist es zu gruselig.“ - „Die Spannung bleibt bis zur letzten Seite.“ - „Du solltest „Das Licht im Keller“ lesen.“ - „Auf Seite zehn geht ein Satz über acht Zeilen, ich habe ihn dreimal gelesen.“ → Lösung: - These: „Du solltest „Das Licht im Keller“ nicht lesen.“ - Begründung: „Die Sätze sind sehr lang und schwer zu lesen.“ - Beispiel: „Auf Seite zehn geht ein Satz über acht Zeilen, ich habe ihn dreimal gelesen.“
-- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe em-probe
-
-- Aufgabe: Ben sagt: „Du solltest das Buch lesen, weil die Hauptfigur mutig ist.“ Welches Beispiel passt dazu?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Zum Beispiel steigt sie allein in den dunklen Keller.“ – Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
-  - ✗ „Zum Beispiel ist der Keller im Buch sehr dunkel.“ – Das beschreibt den Ort, nicht was die Figur tut.
-  - ✗ „Zum Beispiel hat sie zwei beste Freunde im Dorf.“ – Freunde haben zeigt nichts darüber, ob sie mutig ist.
-- Lösung: „Zum Beispiel steigt sie allein in den dunklen Keller.“
-- Erklärung: Das Beispiel zeigt genau die Begründung.
-- Link: [../?via=tutor#em-probe](../?via=tutor#em-probe)
+- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe em-selbst
 
