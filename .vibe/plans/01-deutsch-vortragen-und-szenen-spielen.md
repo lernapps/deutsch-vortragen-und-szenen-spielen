@@ -209,10 +209,11 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
-- [ ] Kapitel 2: partitur (Sprechpartitur pausen und stellen) und gedicht (Gedichtluecken).
+      Creator: Orchestrator: Ja, die übrigen Seiten folgen diesem Muster. Falsche Optionen sind Fehler, die Kinder wirklich machen, gleich lang und gleich ernst.
+- [x] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
+- [x] Kapitel 2: partitur (Sprechpartitur pausen und stellen) und gedicht (Gedichtluecken).
 - [ ] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
 - [ ] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
 - [ ] Kapitel 5: aufbau-und-leseprobe und empfehlung (Argumentbaukasten kopiert).

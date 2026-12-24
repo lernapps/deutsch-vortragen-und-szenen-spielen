@@ -82,22 +82,22 @@ blocks:
         id: ko-lage
         text: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was tut sie mit ihrem Körper?
         options:
-          - text: Sie schaut auf ihr Blatt und antwortet von dort.
+          - text: "Sie schaut in die erste Reihe und antwortet laut."
             correct: false
-            info: Wer beim Antworten aufs Blatt schaut, spricht am Fragenden vorbei.
-          - text: Sie schaut das Kind an und dreht sich ihm zu.
+            info: Die Frage kam von hinten. So spricht sie am Fragenden vorbei.
+          - text: "Sie schaut das Kind an und dreht sich ihm zu."
             correct: true
             info: Der Blick und die Schulter zeigen dem Kind, dass es gemeint ist.
-          - text: Sie schaut aus dem Fenster und denkt kurz nach.
+          - text: "Sie schaut auf ihr Meerschweinchen und erklärt es."
             correct: false
-            info: Nachdenken darf sie, aber der Blick aus dem Fenster wirkt, als sei die Frage egal.
+            info: Zeigen darf sie es. Wer aber beim Antworten nur das Tier ansieht, meint nicht das Kind.
         explanation: Blickkontakt heißt nicht starren. Schau nacheinander zu verschiedenen Zuhörern.
       - type: multiple-choice
         id: ko-fehler
         text: Jonas hält einen Vortrag über Eulen. Was stört die Zuhörer?
         material:
           - type: quote
-            text: "Jonas steht seitlich zur Tafel. Er schaut nur auf seine Karten. Bei „Eulen sind ganz leise“ flüstert er und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
+            text: "Jonas steht seitlich zur Tafel. Er hält seine Stichwortkarten in der Hand und schaut nur darauf. Bei „Eulen sind ganz leise“ flüstert er und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
             origin: { author: Beschreibung für diese App }
             source: eigener Text
             licence: CC-BY-4.0
@@ -111,6 +111,9 @@ blocks:
           - text: Dass er bei „leise“ flüstert und den Finger auf den Mund legt
             correct: false
             info: Das passt zum Inhalt. Stimme und Gestik zeigen, was er meint.
+          - text: Dass er Stichwortkarten in der Hand hält
+            correct: false
+            info: Karten sind erlaubt. Es stört erst, wenn er nur noch auf sie schaut.
           - text: Dass er beim Zuhören ungeduldig mit dem Fuß klopft
             correct: true
             info: Der Körper sagt, dass ihn die Frage nervt.

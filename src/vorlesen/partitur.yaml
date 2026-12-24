@@ -67,15 +67,15 @@ blocks:
         id: pa-pause
         text: "Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“"
         options:
-          - text: "Lina öffnete \\| die Schublade und fand einen \\| Schlüssel, der golden glänzte."
+          - text: "Lina öffnete die Schublade \\| und fand einen \\| Schlüssel, der golden glänzte. \\|\\|"
             correct: false
             info: Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
-          - text: "Lina öffnete die Schublade und fand einen Schlüssel, \\| der golden glänzte. \\|\\|"
+          - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, \\| der golden glänzte. \\|\\|"
             correct: true
-            info: Die kurze Pause steht am Komma, die lange am Satzende. Kein Wort wird von seinem Partner getrennt.
-          - text: "Lina \\|\\| öffnete die Schublade und fand einen Schlüssel der golden glänzte."
+            info: Die kurzen Pausen trennen Sinnschritte, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
+          - text: "Lina öffnete die Schublade \\| und fand einen Schlüssel, der \\| golden glänzte. \\|\\|"
             correct: false
-            info: Eine lange Pause mitten im Satz klingt, als wäre der Satz zu Ende. Die Pause am Komma fehlt.
+            info: „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
         explanation: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
       - type: vue-component
         id: pa-pausen
@@ -128,9 +128,9 @@ blocks:
           - text: Weil jeder Satz mit Ausrufezeichen schnell gelesen wird.
             correct: false
             info: Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-          - text: Weil man lange Sätze immer schnell liest, um fertig zu werden.
+          - text: Weil man eine spannende Stelle immer schneller liest als den Rest.
             correct: false
-            info: Das Tempo richtet sich nach dem Inhalt, nicht nach der Länge.
+            info: Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
           - text: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
             correct: true
             info: Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
