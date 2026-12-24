@@ -283,12 +283,24 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit, veröffentlicht am 2026-12-24: PR #1 nach `main` gemergt (18b7118), Lauf „Pages“ grün, die App antwortet unter
+http://lernapps.net/deutsch-vortragen-und-szenen-spielen/. Checkpoints Recherche, Plan und Musterseite beantwortet (an
+Stelle des Creators durch die Orchestrator-Session). Checkpoint Veröffentlichen gemeldet; das Ja kam als Merge, ein
+Wortlaut liegt nicht vor, deshalb ist die Aufgabe nicht abgehakt. Katalogeintrag offen (nicht Aufgabe dieser Session).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Creators an diese Session. Von der Orchestrator-Session nach dem Plan drei: Musterseite freigegeben
+(mit der Vorgabe zu falschen Antworten), Checkpoint Veröffentlichen bestätigt, Bitte um diese Rückschau.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Suchbegriffe für Lehrkräfte und Eltern: angenommen (im Plan als „(guess)“).
+- Erfundene Beispiele, Figuren und Bücher sowie die Szene: selbst gewählt, weder Issue noch Plan gaben sie vor.
+- Selbsteinschätzung: zwei Aufgaben je Seite, mehr als die Richtzahl des Skills, damit „Kannst du wahrscheinlich
+  schon“ erreichbar ist; das Gedicht bleibt draußen.
+- Lösungsstelle: Test über die gemischte Position, weil die Laufzeit mischt und die Reihenfolge in der Datei nichts
+  sagt.
+
+Außerdem als Ablauf: Die Aufgabe „jeden Bildschirm ansehen“ war abgehakt, bevor die Screenshots angesehen waren; das
+wurde danach nachgeholt und fand sichtbare Rückstriche in Antwortangeboten.
