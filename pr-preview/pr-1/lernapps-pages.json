@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "stimme-koerper/stimme/",
+      "title": "Deine Stimme",
+      "competencies": [
+        "koerpersprache-und-stimme"
+      ]
+    },
+    {
+      "path": "stimme-koerper/koerper/",
+      "title": "Dein Körper spricht mit",
+      "competencies": [
+        "koerpersprache-und-stimme"
+      ]
+    },
+    {
+      "path": "vorlesen/partitur/",
+      "title": "Die Sprechpartitur",
+      "competencies": [
+        "vorlesen-und-vortragen"
+      ]
+    },
+    {
+      "path": "vorlesen/gedicht/",
+      "title": "Ein Gedicht auswendig",
+      "competencies": [
+        "vorlesen-und-vortragen"
+      ]
+    }
+  ]
+}

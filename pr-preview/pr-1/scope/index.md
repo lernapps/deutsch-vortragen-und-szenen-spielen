@@ -1,0 +1,39 @@
+# Vortragen und Szenen spielen
+
+Stimme und Körper beim Vorlesen, Vortragen und Spielen, Kurzvortrag mit Stichwortzettel und Plakat, Rückmeldung
+geben, Buchvorstellung, Spielszenen untersuchen, spielen und schreiben. Die App nimmt nichts auf und hört nicht zu.
+
+## Stimme und Körper
+
+### Deine Stimme
+
+Lautstärke nach Raum und Zuhörern wählen, Tempo nach dem Inhalt (wichtig oder spannend: langsamer), deutlich
+sprechen, ein Wort betonen. Die Betonung hängt davon ab, welche Frage der Satz beantwortet oder welchen Irrtum er
+richtigstellt. Typische Fehler: immer möglichst laut oder schnell sprechen, aus Gewohnheit das letzte Wort betonen.
+
+### Dein Körper spricht mit
+
+Haltung, Blickkontakt, Mimik (Gesicht) und Gestik (Hände und Arme): wie sie auf Zuhörer wirken und wie man sie
+passend einsetzt. Typische Fehler: auf das Blatt oder den Boden schauen, Arme verschränken, ein Gefühl nur benennen
+statt es zu zeigen.
+
+## Vorlesen und vortragen
+
+### Die Sprechpartitur
+
+Eine Sprechpartitur: Zeichen im Text für kurze und lange Pausen, Betonung, lauter, leiser, schneller, langsamer.
+Pausen richten sich nach Satzzeichen und Sinn, Lautstärke und Tempo nach Signalwörtern im Text. Typische Fehler:
+ohne Pause durchlesen, am Zeilenende statt am Sinn absetzen, alles gleich laut lesen.
+
+### Ein Gedicht auswendig
+
+Ein kurzes Gedicht auswendig lernen und vortragen: Christian Morgenstern, „Die drei Spatzen“. Lernen in Stufen
+(Reimwort, Wort im Vers, ganzer Vers), Reihenfolge der Verse, Vortrag mit Pausen und passender Stimme. Typische
+Fehler: ein ähnliches Wort einsetzen, leiern, am Versende automatisch mit der Stimme nach unten gehen.
+
+## Gehört nicht dazu
+
+- Gespräche führen und in der Diskussion überzeugen
+- Referat mit Recherche
+- Aufbau des Dramas und Theater als Medium
+- Gedichte untersuchen (Reim, Strophe, Sprachbilder)
