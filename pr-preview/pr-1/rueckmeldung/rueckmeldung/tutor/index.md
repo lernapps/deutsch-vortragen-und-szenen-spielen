@@ -47,7 +47,7 @@ Zuerst sagen, was gelungen ist, dann einen konkreten Tipp geben, freundlich und 
 
 Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
 
-„Du hast total genuschelt!“ oder „Ich habe hinten das Wort „Winterschlaf“ nicht verstanden. Sprich es nächstes
+„Du hast total genuschelt!“ oder „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sprich es nächstes
 Mal langsamer.“ Welches würdest du lieber hören?
 
 ### Erst gelungen, dann ein Tipp
@@ -59,6 +59,7 @@ Erst das Gelungene, dann der Tipp:
 - 1. Gelungen | „Mir hat gefallen, dass du …“
 - Dazwischen, wenn nötig | „Bei … habe ich …“ (was dir auffiel)
 - 2. Tipp | „Beim nächsten Mal wünsche ich mir, dass du …“
+- Am Ende, wenn du magst | etwas Freundliches
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
@@ -100,10 +101,10 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Deine Frage am Anfang war gut, aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
-  - ✗ „Deine Frage am Anfang war gut, und du kannst das wirklich.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
-  - ✓ „Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
-- Lösung: „Deine Frage am Anfang war gut. Schau am Schluss bitte hoch.“
+  - ✗ „Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Mir hat deine Frage gefallen, und du kannst das wirklich.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
+- Lösung: „Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“
 - Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
 - Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
 
@@ -126,9 +127,9 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Ich finde, du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
-  - ✓ „Ich habe die Namen nicht verstanden. Sprich sie deutlich.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
-  - ✗ „Ich habe manchmal etwas nicht ganz so gut verstanden.“ – Freundlich, aber Tom weiß weder die Stelle noch, was er tun soll.
-- Lösung: „Ich habe die Namen nicht verstanden. Sprich sie deutlich.“
+  - ✓ „Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
+  - ✗ „Ich habe manchmal etwas nicht ganz so gut verstanden.“ – Freundlich, aber man erfährt weder die Stelle noch, was man tun soll.
+- Lösung: „Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“
 - Erklärung: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
 - Link: [../?via=tutor#rm-umformen](../?via=tutor#rm-umformen)
 

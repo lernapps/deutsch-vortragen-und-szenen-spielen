@@ -48,7 +48,7 @@ Eine Rolle mit passender Stimme, Mimik, Gestik und Haltung spielen.
 Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
 
 Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
-Szene „Berta will fliegen“: Gleich spielst du sie.
+Szene „Berta will fliegen“: Gleich spielst du diese oder eine andere kurze Szene.
 
 > BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
 > GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
@@ -100,7 +100,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Aufgabe: In einer neuen Szene sagt Berta: „Mir ist gar nicht kalt.“ Sie friert, will es aber vor der Gans verbergen. Wie spielst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Laut und kräftig, mit festem Stand und hohem Kinn – So spielt man jemanden, der sich durchsetzen will. Vom Frieren bleibt nichts zu sehen.
+  - ✗ Laut und munter, und dabei reibt sie sich beide Arme – Die Stimme tut fröhlich, aber das Reiben verrät das Frieren ganz offen.
   - ✓ Leise, mit festem Lächeln und hochgezogenen Schultern – Das Lächeln soll verbergen, die Schultern und die leise Stimme verraten das Frieren.
   - ✗ Leise, mit den Armen um den Bauch und klappernden Zähnen – Damit zeigt sie offen, dass sie friert. Sie will es aber verbergen.
 - Lösung: Leise, mit festem Lächeln und hochgezogenen Schultern
@@ -139,7 +139,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Link zu Nummer n: `../?sp-stellen=n&via=tutor#sp-stellen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BAUER: (ruft) Gib mir den Hut! - GANS: (schaut sich um) Welchen Hut meinst du? - BAUER: (seufzt, sehr müde) Den auf deinem Kopf. - GANS: (flüstert) Oh. Den habe ich ganz vergessen. → Lösung: So passt es - BAUER: (ruft) Gib mir den Hut!: lauter - GANS: (schaut sich um) Welchen Hut meinst du?: wie sonst - BAUER: (seufzt, sehr müde) Den auf deinem Kopf.: langsamer oder leiser - GANS: (flüstert) Oh. Den habe ich ganz vergessen.: leiser
-  - Nr. 2: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - MIA: (liest den Fahrplan) Der Bus kommt um acht. - TOM: (springt auf, erschrocken) Es ist schon acht! - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich. - TOM: (ruft, rennt los) Da hinten fährt er! → Lösung: So passt es - MIA: (liest den Fahrplan) Der Bus kommt um acht.: wie sonst - TOM: (springt auf, erschrocken) Es ist schon acht!: lauter oder schneller - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.: langsamer - TOM: (ruft, rennt los) Da hinten fährt er!: lauter oder schneller
+  - Nr. 2: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - MIA: (liest den Fahrplan) Der Bus kommt um acht. - TOM: (springt auf, erschrocken) Es ist schon acht! - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich. - TOM: (ruft, rennt los) Da hinten fährt er! → Lösung: So passt es - MIA: (liest den Fahrplan) Der Bus kommt um acht.: wie sonst - TOM: (springt auf, erschrocken) Es ist schon acht!: lauter oder schneller - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.: langsamer oder leiser - TOM: (ruft, rennt los) Da hinten fährt er!: lauter oder schneller
   - Nr. 3: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt? - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache! - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin! - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie. → Lösung: So passt es - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.: langsamer oder leiser
 
 ### Aufgabe sp-spiel

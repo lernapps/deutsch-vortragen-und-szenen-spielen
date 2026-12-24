@@ -170,8 +170,8 @@ Als Nächstes machst du aus deinem Plan einen Stichwortzettel und ein Plakat.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Heute rede ich über etwas, das ihr alle jeden Tag seht. – Neugierig macht das vielleicht, aber das Thema fehlt. Man rätselt, statt zuzuhören.
   - ✗ Mein Thema ist das Fahrrad. Ein Fahrrad hat zwei Räder. – Das Thema ist genannt, aber neugierig macht es nicht: Das weiß jeder.
-  - ✓ Wer ist heute geradelt? Ich zeige euch, wie das sicher geht. – Die Frage holt alle ab, und der zweite Satz sagt, worum es geht.
-- Lösung: Wer ist heute geradelt? Ich zeige euch, wie das sicher geht.
+  - ✓ Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt. – Die Frage holt alle ab, und der zweite Satz sagt, worum es geht.
+- Lösung: Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt.
 - Erklärung: Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema.
 - Link: [../?via=tutor#pl-einleitung](../?via=tutor#pl-einleitung)
 

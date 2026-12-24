@@ -60,7 +60,7 @@ Die vier Teile:
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
-**So klappt es:** „In „Das Licht im Keller“ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
+**So klappt es:** „In ‚Das Licht im Keller‘ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
 
 **So nicht:** „Nora findet das Licht, geht runter, und am Ende hatte nur ihr Opa die Lampe vergessen.“
 
@@ -108,7 +108,7 @@ jemandem vor, der das Buch nicht kennt.
 
 - Aufgabe: Bring Miras Buchvorstellung in eine gute Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Mein Buch heißt „Das Licht im Keller“ und ist eine Gruselgeschichte von Jon Reh.“, 2. „Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“, 3. „Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“, 4. „Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“
+- Lösung: 1. „Mein Buch heißt ‚Das Licht im Keller‘ und ist eine Gruselgeschichte von Jon Reh.“, 2. „Nora hört nachts Geräusche, obwohl niemand im Keller sein dürfte.“, 3. „Hört euch die Stelle an, wo Nora die Treppe hinuntergeht.“, 4. „Ich empfehle das Buch, weil es bis zur letzten Seite spannend bleibt.“
 - Erklärung: Erst das Buch, dann die Handlung, dann die Probe, dann deine Meinung.
 - Link: [../?via=tutor#bu-reihe](../?via=tutor#bu-reihe)
 
@@ -126,7 +126,7 @@ jemandem vor, der das Buch nicht kennt.
 
 ### Aufgabe bu-eigenes
 
-- Aufgabe: Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche Stelle du vorliest (Seite und erster Satz) und warum gerade diese.
+- Aufgabe: Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche Stelle du vorliest (Seite und erster Satz) und warum gerade diese. Streich in der Stelle an, wo du Pausen machst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe Figur und Problem genannt, aber nicht das Ende. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)

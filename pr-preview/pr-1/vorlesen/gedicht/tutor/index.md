@@ -49,8 +49,8 @@ Nach dieser Seite kannst du ein Gedicht **auswendig** vortragen.
 
 Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
 
-„Hats niemand nicht“ heißt: Niemand hat es so warm wie Hans. So redet man in manchen Gegenden, mit zweimal
-„nein“. „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen.
+„Hats niemand nicht“ heißt: Niemand hat es so warm wie Hans. So redet man in manchen Gegenden, mit zwei
+Verneinungen, „niemand“ und „nicht“. „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen.
 
 > In einem leeren Haselstrauch\
 > da sitzen drei Spatzen, Bauch an Bauch.

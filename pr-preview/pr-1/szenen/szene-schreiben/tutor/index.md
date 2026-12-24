@@ -192,9 +192,9 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - ✗ HUND: (bellt) Da ist jemand an der Tür! – Name, Regie in Klammern, Rede. Hier stimmt alles.
   - ✓ KATZE: Ich schaue nach, sagt sie leise. – „sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit.
   - ✗ HUND: (versteckt sich) Geh du zuerst. – Auch eine Handlung darf in der Regieanweisung stehen.
-  - ✓ Die Katze öffnet die Tür. – Ohne Rollenname und Klammern weiß man nicht, dass es eine Regieanweisung ist.
+  - ✓ Die Katze öffnet die Tür. – Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
 - Lösung: KATZE: Ich schaue nach, sagt sie leise.; Die Katze öffnet die Tür.
-- Erklärung: Jede Zeile braucht den Namen, alles nicht Gesprochene steht in Klammern.
+- Erklärung: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
 - Link: [../?via=tutor#ss-fehler](../?via=tutor#ss-fehler)
 
 ### Aufgabe ss-schreiben

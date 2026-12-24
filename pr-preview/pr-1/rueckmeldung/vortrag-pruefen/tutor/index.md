@@ -197,7 +197,7 @@ Als Nächstes machst du aus deinen Notizen eine Rückmeldung, die man gern hört
 
 ### Aufgabe vp-echt
 
-- Aufgabe: Hör jemandem zwei Minuten beim Erzählen oder Vorlesen zu (jemand zu Hause oder ein Video). Schreib zu den Fragen 1 bis 3 des Feedback-Bogens je eine Beobachtung auf, mit der Stelle.
+- Aufgabe: Hör jemandem zwei Minuten beim Erzählen oder Vorlesen zu (jemand zu Hause oder ein Video). Schreib zu den Fragen 1 bis 3 des Feedback-Bogens (Stimme und Blick, Betonung und Pausen, Stichwortzettel und Plakat) je eine Beobachtung auf, mit der Stelle.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zu jeder Frage habe ich etwas notiert, das ich gesehen oder gehört habe. Quelle: [/rueckmeldung/vortrag-pruefen/#regel](../../../rueckmeldung/vortrag-pruefen/#regel)

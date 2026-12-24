@@ -92,7 +92,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langs
 
 ### Aufgabe zp-stichwort
 
-- Aufgabe: Welches Stichwort erinnert dich an welchen Satz?
+- Aufgabe: Dein Vortrag ist über den Igel. Welches Stichwort erinnert dich an welchen Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen. – Winterschlaf; Sobald es dunkel ist, geht er los und sucht etwas zu fressen. – nachts: Futtersuche; Kein Fuchs beißt gern in so ein Fell hinein. – Stacheln: Schutz; Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball. – Gefahr: einrollen
 - Erklärung: Ein Stichwort trägt den Kern. Den Satz bildest du beim Sprechen selbst.
@@ -193,7 +193,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langs
   - ✓ Sie steht neben dem Plakat und schaut zur Klasse. – So sehen alle das Plakat, und sie spricht mit den Zuhörern.
   - ✓ Sie zeigt auf das Bild, wenn sie davon spricht. – Die Zuhörer wissen, was sie meint. Das Plakat hilft beim Zuhören.
   - ✗ Sie dreht sich um und liest das Plakat vor. – Dann spricht sie zur Wand, und die Zuhörer können selbst lesen.
-  - ✗ Sie hält die Karte bei den Zahlen vor ihr Gesicht. – Genau ist gut, aber so sieht und hört man sie schlechter.
+  - ✗ Sie hält die Karte bei den Zahlen vor ihr Gesicht. – Zahlen darfst du ablesen, aber nicht mit der Karte vor dem Gesicht.
   - ✓ Sie blickt kurz auf die Karte und dann wieder hoch. – Genau dafür ist der Zettel da.
 - Lösung: Sie steht neben dem Plakat und schaut zur Klasse.; Sie zeigt auf das Bild, wenn sie davon spricht.; Sie blickt kurz auf die Karte und dann wieder hoch.
 - Erklärung: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
