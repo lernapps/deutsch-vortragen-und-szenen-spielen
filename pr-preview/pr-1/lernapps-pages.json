@@ -30,6 +30,20 @@
       "competencies": [
         "vorlesen-und-vortragen"
       ]
+    },
+    {
+      "path": "kurzvortrag/planen/",
+      "title": "Kurzvortrag planen",
+      "competencies": [
+        "kurzvortrag"
+      ]
+    },
+    {
+      "path": "kurzvortrag/zettel-und-plakat/",
+      "title": "Stichwortzettel und Plakat",
+      "competencies": [
+        "kurzvortrag"
+      ]
     }
   ]
 }
