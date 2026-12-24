@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Szenen spielen
+summary: Eine Spielszene lesen, mit Stimme und Körper spielen und selbst schreiben.
+pages: [wiederholung, szene-untersuchen, szene-spielen, szene-schreiben]

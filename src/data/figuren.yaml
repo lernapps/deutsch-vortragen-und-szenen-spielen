@@ -1,0 +1,53 @@
+# Figuren der Spielszene „Berta will fliegen“ (Komponente Figurenkarte, K-05, Modus absicht). Für diese App geschrieben
+# (CC BY 4.0). Die Absicht ist, was die Figur mit ihrer Replik erreichen will.
+- id: berta
+  name: die Kuh Berta
+  rolle: haupt
+  absichten:
+    - id: be-bitte
+      text: "BERTA: (leise) „Gans, zeigst du mir, wie man vorwärts fliegt?“"
+      passend: [Berta will Hilfe bekommen.]
+      falsch:
+        [
+          Berta will zeigen,
+          was sie schon kann.,
+          Berta will sich von der Gans verabschieden.,
+          Berta will die Gans zum Fest einladen.,
+        ]
+      grund: "Sie fragt, ob die Gans ihr etwas zeigt, und spricht leise. Sie braucht Hilfe."
+    - id: be-trotz
+      text: "BERTA: (stampft) „Ich fliege trotzdem zum Fest, so wie ich eben bin!“"
+      passend: [Berta will sich nicht aufhalten lassen.]
+      falsch:
+        [
+          Berta will die Gans um Hilfe bitten.,
+          Berta will die Gans um Verzeihung bitten.,
+          Berta will sich von der Gans trösten lassen.,
+        ]
+      grund: "„Trotzdem“ und das Stampfen zeigen: Sie lässt sich nicht abhalten."
+    - id: be-mut
+      text: "BERTA: (schaut nach unten, zittert) „So hoch war ich noch nie.“"
+      passend: [Berta will zeigen, dass sie Angst hat.]
+      falsch:
+        [Berta will die Gans beeindrucken., Berta will ihre Freude zeigen., Berta will sich bei der Gans bedanken.]
+      grund: "Zittern und der Blick nach unten verraten Angst."
+- id: gans
+  name: die Gans
+  rolle: neben
+  absichten:
+    - id: ga-spott
+      text: "GANS: (lacht) „Eine Kuh mit Flügeln? Dass ich nicht lache!“"
+      passend: [Die Gans will Berta verspotten.]
+      falsch:
+        [Die Gans will Berta Mut machen., Die Gans will Berta um Rat fragen., Die Gans will Berta vor Gefahr warnen.]
+      grund: "Das Lachen und die Frage zeigen Spott."
+    - id: ga-warnung
+      text: "GANS: (flüstert) „Pass auf, der Bauer kommt, versteck dich!“"
+      passend: [Die Gans will Berta warnen.]
+      falsch: [Die Gans will Berta verscheuchen., Die Gans will Berta erschrecken., Die Gans will den Bauern rufen.]
+      grund: "Sie flüstert und sagt „Pass auf“. Sie will, dass Berta nicht erwischt wird."
+    - id: ga-stolz
+      text: "GANS: (breitet die Flügel aus) „Schau her, so macht das eine Meisterin.“"
+      passend: [Die Gans will angeben.]
+      falsch: [Die Gans will Berta trösten., Die Gans will Berta um Hilfe bitten., Die Gans will Berta verabschieden.]
+      grund: "Sie nennt sich Meisterin und zeigt die Flügel. Sie will bewundert werden."

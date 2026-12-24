@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 6 }
+failedChecks: { checks-pass: 8 }
 ---
 
 # Plan: deutsch-vortragen-und-szenen-spielen, first version
@@ -217,7 +217,7 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
 - [x] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
 - [x] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
 - [x] Kapitel 5: aufbau-und-leseprobe und empfehlung (Argumentbaukasten kopiert).
-- [ ] Kapitel 6: recap, szene-untersuchen (Figurenkarte), szene-spielen, szene-schreiben (Szenenzeile).
+- [x] Kapitel 6: recap, szene-untersuchen (Figurenkarte), szene-spielen, szene-schreiben (Szenenzeile).
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

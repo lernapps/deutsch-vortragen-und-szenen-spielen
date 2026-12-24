@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine eigene Szene
+description: Aus einer Erzählung eine Spielszene machen und selbst eine schreiben.
+competencies: [szene-schreiben]
+scope: |
+  Aus Erzählsätzen Spieltext machen: Rollenname vor der Rede (ohne Anführungszeichen), Art zu sprechen und Handlung in
+  Klammern, „sagte“ und „fragte“ fallen weg. Eine eigene kurze Spielszene planen (Schreibfahrplan), schreiben und prüfen.
+  Typische Fehler: Begleitsätze stehen lassen, Regie vergessen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Von der Geschichte zur Bühne
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du eine eigene **Spielszene** schreiben.
+
+          In einer Geschichte steht: „Die Gans lachte: ‚Eine Kuh mit Flügeln?‘“ Auf der Bühne gibt es keine Erzählerin,
+          die sagt, wer lacht. Wie weiß dann jeder, wer spricht?
+  - type: section
+    id: regel
+    title: So wird aus Erzählen Spielen
+    blocks:
+      - type: table
+        caption: Was aus den Teilen wird
+        header: [In der Geschichte, Im Spieltext]
+        rows:
+          - ["die Gans lachte", "GANS: (lacht)"]
+          - ["„Eine Kuh mit Flügeln?“", "Eine Kuh mit Flügeln?"]
+          - ["sagte, fragte, antwortete", "fällt weg"]
+          - ["traurig, mit gesenktem Kopf", "(traurig, senkt den Kopf)"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              Aus „‚Ich fliege heim‘, sagte die Gans und schüttelte die Flügel.“ wird:
+
+              **So klappt es:** GANS: (schüttelt die Flügel) Ich fliege heim.
+
+              **So nicht:** Die Gans sagte: „Ich fliege heim.“ Das ist immer noch Erzählung.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Sagt die Geschichte, wie jemand spricht („ängstlich“, „wütend“), dann gehört das in die Regieanweisung.
+              Sonst geht es verloren.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: ss-zeile
+        component: Szenenzeile
+        props:
+          zeilen: { data: szenen-zeilen }
+          texte:
+            aufgabe: "Aus diesem Satz soll eine Zeile im Spieltext werden. Was wird aus jedem Teil?"
+            teil: Teil
+            name: Rollenname
+            regie: Regieanweisung
+            rede: Rede
+            weg: fällt weg
+            falschName: "„{teil}“ nennt, wer spricht. Das kommt nach vorn, in Großbuchstaben mit Doppelpunkt."
+            falschRegie: "„{teil}“ sagt, wie oder was die Figur tut. Das gehört in Klammern."
+            falschRede: "„{teil}“ wird laut gesprochen. Das ist die Rede."
+            falschWeg: "„{teil}“ sagt nur, dass jemand spricht. Das sieht man im Spieltext schon am Rollennamen."
+            loesung: "{zeile}"
+            unbeantwortet: Wähle für jeden Teil ein Ziel.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["rede", "weg", "name", "regie"] }
+          rejected:
+            - { seed: 1, answer: ["name", "weg", "name", "regie"] }
+      - type: single-choice
+        id: ss-zeichen
+        text: "Aus „‚Gib mir den Hut!‘, rief der Bauer.“ wird welche Spielzeile?"
+        options:
+          - text: "BAUER: „Gib mir den Hut!“"
+            correct: false
+            info: Im Spieltext stehen keine Anführungszeichen. Der Name zeigt, wer spricht.
+          - text: "BAUER: (ruft) Gib mir den Hut!"
+            correct: true
+            info: Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
+          - text: "Der Bauer rief: Gib mir den Hut!"
+            correct: false
+            info: Das ist immer noch erzählt, mit Begleitsatz.
+        explanation: Name, Regie, Rede.
+      - type: vue-component
+        id: ss-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          auswahl: spielszene
+          anzahl: 5
+          texte:
+            aufgabe: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Art
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Aufschreiben oder danach beim Prüfen?"
+            unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer: { sz-k2: 2, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+          rejected:
+            - seed: 1
+              answer: { sz-k2: 1, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+  - type: section
+    id: jetzt-du
+    title: Schreib deine Szene
+    blocks:
+      - type: open-task
+        id: ss-schreiben
+        task: |
+          Schreib eine kurze Spielszene für zwei Figuren, sechs bis zehn Zeilen. Eine Figur will etwas, die andere will
+          etwas anderes. Spiel sie danach einmal zur Probe.
+        points:
+          - text: Vor jeder Rede steht ein Rollenname.
+            source: /szenen/szene-schreiben/#regel
+          - text: Regieanweisungen stehen in Klammern und sagen, wie jemand spricht oder was er tut.
+            source: /szenen/szene-schreiben/#regel
+          - text: Man versteht, was jede Figur will.
+            source: /szenen/szene-untersuchen/#regel
+          - text: Die Rede steht ohne Anführungszeichen.
+            kind: form
+        solution: |
+          HUND: (zieht an der Leine) Komm, wir gehen in den Park!\
+          KATZE: (gähnt) Ich schlafe gerade so schön.\
+          HUND: (bettelt) Dort gibt es Eichhörnchen!\
+          KATZE: (öffnet ein Auge) Wie viele?\
+          HUND: Mindestens drei.\
+          KATZE: (steht langsam auf) Na gut. Aber du trägst mich.

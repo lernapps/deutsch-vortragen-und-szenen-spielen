@@ -83,12 +83,12 @@ blocks:
           - text: "„Zum Beispiel steigt sie allein in den dunklen Keller.“"
             correct: true
             info: Man sieht an der Stelle genau das, was behauptet wird, nämlich Mut.
-          - text: "„Zum Beispiel ist das Buch 120 Seiten dick.“"
+          - text: "„Zum Beispiel ist der Keller im Buch sehr dunkel.“"
             correct: false
-            info: Die Länge zeigt nichts über den Mut der Figur.
-          - text: "„Zum Beispiel habe ich es gestern gelesen.“"
+            info: Das beschreibt den Ort, nicht was die Figur tut.
+          - text: "„Zum Beispiel hat sie zwei beste Freunde im Dorf.“"
             correct: false
-            info: Das zeigt nur, dass Ben es gelesen hat, nicht dass die Figur mutig ist.
+            info: Freunde haben zeigt nichts darüber, ob sie mutig ist.
         explanation: Das Beispiel zeigt genau die Begründung.
   - type: section
     id: jetzt-du

@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spielen mit Stimme und Körper
+description: Eine Rolle mit passender Stimme, Mimik, Gestik und Haltung spielen.
+competencies: [szenisch-spielen]
+scope: |
+  Eine Rolle spielen: Stimme, Mimik, Gestik und Körperhaltung passen zu dem, was die Figur will. Ein Standbild zeigt
+  Gefühle und Beziehungen ohne Worte. Typische Fehler: nur den Text aufsagen, immer gleich laut, mit dem Rücken zum
+  Publikum spielen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Dieselben Wörter, andere Figur
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
+
+          Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei?
+  - type: section
+    id: regel
+    title: So spielst du eine Rolle
+    blocks:
+      - type: table
+        caption: Vom Wunsch zum Spiel
+        header: [Die Figur will, So klingt und sieht das aus]
+        rows:
+          - ["Hilfe haben", "leiser, zum anderen gedreht, offene Hände"]
+          - ["Jemanden verspotten", "lauter, Kinn hoch, Lachen"]
+          - ["Sich durchsetzen", "kräftig, fester Stand, stampfen oder zeigen"]
+          - ["Angst verbergen", "langsam, leise, Schultern hoch"]
+      - type: definition
+        term: Standbild
+        explanation: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Spiel zum Publikum: Auch wenn du mit der Gans sprichst, soll man dein Gesicht sehen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: sp-stimme
+        text: "Berta sagt „So hoch war ich noch nie“ und will ihre Angst verbergen. Wie spielst du das am besten?"
+        options:
+          - text: Laut und kräftig, mit festem Stand und hohem Kinn
+            correct: false
+            info: So spielt man jemanden, der sich durchsetzen will. Von der Angst bleibt nichts zu sehen.
+          - text: Leise, mit festem Lächeln und hochgezogenen Schultern
+            correct: true
+            info: Das Lächeln verbirgt, die Schultern und die leise Stimme verraten die Angst.
+          - text: Leise, mit gesenktem Kopf und zitternden Händen
+            correct: false
+            info: Damit zeigt sie ihre Angst offen. Sie will sie aber verbergen.
+        explanation: Stimme, Gesicht und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
+      - type: matching
+        id: sp-standbild
+        text: Welches Standbild zeigt welche Beziehung?
+        pairs:
+          - {
+              left: "Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg.",
+              right: "Sie bittet, er will nicht helfen.",
+            }
+          - {
+              left: "Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung.",
+              right: "Sie halten zusammen.",
+            }
+          - {
+              left: "Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht.",
+              right: "Er beschuldigt, sie schämt sich.",
+            }
+          - {
+              left: "Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt.",
+              right: "Sie haben sich vermisst.",
+            }
+        explanation: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
+      - type: vue-component
+        id: sp-stellen
+        component: Sprechpartitur
+        props:
+          modus: stellen
+          stellentexte: { data: szenen-stellen }
+          stellenTexte:
+            aufgabeStellen: "Du sprichst die Zeilen aus „Berta will fliegen“. Wähle für jede eine Sprechweise."
+            abschnitt: Zeile
+            normal: wie sonst
+            lauter: lauter
+            leiser: leiser
+            schneller: schneller
+            langsamer: langsamer
+            falschStelle: "„{satz}“ {grund} Lies die Zeile halblaut und probiere es anders."
+            loesungStellen: So passt es
+            unbeantwortetStellen: Wähle für jede Zeile eine Sprechweise.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["leiser", "lauter", "lauter", "langsamer"] }
+          rejected:
+            - { seed: 1, answer: ["lauter", "normal", "normal", "normal"] }
+  - type: section
+    id: jetzt-du
+    title: Jetzt spielst du
+    blocks:
+      - type: open-task
+        id: sp-spiel
+        task: |
+          Sprich die Szene mit jemandem, oder sprich beide Rollen nacheinander vor dem Spiegel. Baut zuerst ein Standbild
+          zum Anfang. Schreib danach auf, was du mit Stimme und Körper gemacht hast und warum.
+        points:
+          - text: Meine Stimme passte zu dem, was die Figur will.
+            source: /szenen/szene-spielen/#regel
+          - text: Gesicht und Körper haben mitgespielt.
+            source: /szenen/szene-spielen/#regel
+          - text: Ich habe zum Publikum gespielt.
+            source: /szenen/szene-spielen/#regel
+          - text: Ich habe mein Spiel begründet.
+            kind: form
+        solution: |
+          Berta bat leise und drehte sich zur Gans. Beim Stampfen stand sie fest. Die Gans lachte laut mit hohem Kinn.
+          Im Standbild kniete Berta, die Gans stand mit verschränkten Flügeln daneben, so sieht man, wer etwas will.
+      - type: vue-component
+        id: sp-bogen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 6
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: "Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passen Stimme, Mimik und Gestik zu meiner Rolle und zu dem, was die Figur will?"

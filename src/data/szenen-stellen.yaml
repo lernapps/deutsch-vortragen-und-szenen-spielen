@@ -1,0 +1,24 @@
+# Stellen für die Sprechpartitur in der Spielszene, Modus stellen. Für diese App geschrieben (CC BY 4.0).
+- id: berta
+  titel: Berta will fliegen
+  abschnitte:
+    - {
+        text: "Gans, zeigst du mir, wie man vorwärts fliegt?",
+        richtig: [leiser],
+        grund: "In der Klammer steht „leise“. Berta bittet vorsichtig.",
+      }
+    - {
+        text: "Eine Kuh mit Flügeln? Dass ich nicht lache!",
+        richtig: [lauter],
+        grund: "Die Gans lacht und spottet. Spott kommt kräftig.",
+      }
+    - {
+        text: "Ich fliege trotzdem zum Fest!",
+        richtig: [lauter],
+        grund: "Sie stampft und lässt sich nicht abhalten. Das klingt kräftig.",
+      }
+    - {
+        text: "So hoch … war ich noch nie.",
+        richtig: [langsamer, leiser],
+        grund: "Sie zittert und schaut nach unten. Die Angst bremst die Stimme.",
+      }

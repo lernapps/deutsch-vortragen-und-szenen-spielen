@@ -72,9 +72,9 @@ blocks:
           - text: "Sprungturm: 5 m, nur Mutige"
             correct: true
             info: Zahl und Stichwörter erinnern dich, den Satz machst du selbst.
-          - text: "Turm, Sachen, so was halt"
+          - text: "Sprungturm, Leute, Springen"
             correct: false
-            info: Zu ungenau. Am Vortragstag weißt du nicht mehr, was gemeint war.
+            info: Zu ungenau. Wie hoch und wer springt, hast du dann vergessen.
         explanation: Kurz, aber so genau, dass du dich erinnerst.
       - type: vue-component
         id: zp-plakat

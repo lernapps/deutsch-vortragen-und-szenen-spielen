@@ -82,6 +82,7 @@ blocks:
         component: Schreibfahrplan
         props:
           schreibformen: { data: schreibformen }
+          auswahl: kurzvortrag
           anzahl: 5
           texte:
             aufgabe: An welche Station des Schreibfahrplans gehört jede Karte?
