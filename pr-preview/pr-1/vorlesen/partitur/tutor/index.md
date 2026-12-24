@@ -110,10 +110,10 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Aufgabe: Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lina öffnete die Schublade \| und fand einen \| Schlüssel, der golden glänzte. \|\| – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
-  - ✓ Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\| – Die kurzen Pausen trennen Wörter, die zusammengehören, von den nächsten, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
-  - ✗ Lina öffnete die Schublade \| und fand einen Schlüssel, der \| golden glänzte. \|\| – „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
-- Lösung: Lina öffnete die Schublade \| und fand einen Schlüssel, \| der golden glänzte. \|\|
+  - ✗ Lina öffnete die Schublade | und fand einen | Schlüssel, der golden glänzte. || – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
+  - ✓ Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. || – Die kurzen Pausen trennen Wörter, die zusammengehören, von den nächsten, die lange steht am Satzende. Kein Wort wird von seinem Partner getrennt.
+  - ✗ Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. || – „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
+- Lösung: Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. ||
 - Erklärung: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
 - Link: [../?via=tutor#pa-pause](../?via=tutor#pa-pause)
 
