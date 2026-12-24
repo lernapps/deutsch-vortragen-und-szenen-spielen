@@ -58,6 +58,20 @@
       "competencies": [
         "feedback-geben"
       ]
+    },
+    {
+      "path": "buch/aufbau-und-leseprobe/",
+      "title": "Aufbau und Leseprobe",
+      "competencies": [
+        "buch-vorstellen"
+      ]
+    },
+    {
+      "path": "buch/empfehlung/",
+      "title": "Begründet empfehlen",
+      "competencies": [
+        "buch-vorstellen"
+      ]
     }
   ]
 }

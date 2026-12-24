@@ -59,6 +59,19 @@ Rückmeldung nach einem Vortrag: zuerst etwas Gelungenes mit Beispiel, dann ein 
 Ich-Sätzen („Ich habe …“, „Ich wünsche mir …“), freundlich und über den Vortrag, nicht über die Person. Typische
 Fehler: Du-Vorwürfe, nur Lob oder nur Kritik, Tipps ohne Stelle.
 
+## Ein Buch vorstellen
+
+### Aufbau und Leseprobe
+
+Eine Buchvorstellung in vier Teilen: Titel und Autorin oder Autor, worum es geht (ohne Ende), eine kurze Leseprobe,
+die eigene Meinung mit Begründung. Eine gute Leseprobe ist kurz, spannend, verständlich und verrät das Ende nicht.
+Typische Fehler: die ganze Handlung samt Ende erzählen, eine Leseprobe, die ohne Vorwissen nicht zu verstehen ist.
+
+### Begründet empfehlen
+
+Eine Buchempfehlung mit These, Begründung und Beispiel aus dem Buch; Pro und Contra abwägen. Werbesprüche, Drohungen,
+Versprechen und „alle lesen das“ sind keine Gründe.
+
 ## Gehört nicht dazu
 
 - Gespräche führen und in der Diskussion überzeugen
