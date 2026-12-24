@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-vortragen-und-szenen-spielen, first version
@@ -214,7 +214,7 @@ Je Seite (Einstieg · Wechsel · Ertrag · Geschichte: keine durchgehende, jede 
       Creator: Orchestrator: Ja, die übrigen Seiten folgen diesem Muster. Falsche Optionen sind Fehler, die Kinder wirklich machen, gleich lang und gleich ernst.
 - [x] Kapitel 1 koerper: Haltungen als SVG, Sprechauftrag, ChecklisteAnzeige (Kopie) mit Frage 1.
 - [x] Kapitel 2: partitur (Sprechpartitur pausen und stellen) und gedicht (Gedichtluecken).
-- [ ] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
+- [x] Kapitel 3: planen (Schreibfahrplan kopiert) und zettel-und-plakat (Plakat).
 - [ ] Kapitel 4: vortrag-pruefen (Checkliste mit Notizen) und rueckmeldung.
 - [ ] Kapitel 5: aufbau-und-leseprobe und empfehlung (Argumentbaukasten kopiert).
 - [ ] Kapitel 6: recap, szene-untersuchen (Figurenkarte), szene-spielen, szene-schreiben (Szenenzeile).

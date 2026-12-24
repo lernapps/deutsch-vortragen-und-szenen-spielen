@@ -1,0 +1,34 @@
+# Themen der Plakate (Komponente Plakat). Für diese App geschrieben (CC BY 4.0). Je Thema Überschrift, drei Stichwörter,
+# derselbe Inhalt als langer Text, ein passendes und ein unpassendes Bild (Zeichen mit Unterschrift).
+- id: igel
+  titel: Der Igel
+  stichwoerter: ["5000 Stacheln", "Winterschlaf", "Käfer und Würmer"]
+  saetze: Der Igel hat ungefähr fünftausend Stacheln, die ihn vor Feinden schützen. Im Winter hält er einen langen Winterschlaf, und im Sommer sucht er nachts Käfer und Würmer.
+  bild: "🦔"
+  bildBeschreibung: ein Igel
+  fremdbild: "🚗"
+  fremdBeschreibung: ein Rennauto
+- id: fahrrad
+  titel: Sicher mit dem Rad
+  stichwoerter: ["Helm aufsetzen", "Licht prüfen", "Handzeichen geben"]
+  saetze: Wer mit dem Fahrrad unterwegs ist, sollte immer einen Helm aufsetzen, vor der Fahrt das Licht prüfen und beim Abbiegen rechtzeitig ein Handzeichen geben, damit alle Bescheid wissen.
+  bild: "🚲"
+  bildBeschreibung: ein Fahrrad
+  fremdbild: "🍕"
+  fremdBeschreibung: eine Pizza
+- id: vulkan
+  titel: Wie ein Vulkan ausbricht
+  stichwoerter: ["Magma unter der Erde", "Druck steigt", "Lava fließt"]
+  saetze: Tief unter der Erde sammelt sich heißes, flüssiges Gestein, das man Magma nennt. Wenn der Druck immer weiter steigt, bricht es nach oben durch und fließt als Lava den Hang hinunter.
+  bild: "🌋"
+  bildBeschreibung: ein Vulkan
+  fremdbild: "🐧"
+  fremdBeschreibung: ein Pinguin
+- id: schwimmbad
+  titel: Unser Schwimmbad
+  stichwoerter: ["1960 gebaut", "drei Becken", "Sprungturm"]
+  saetze: Unser Schwimmbad wurde schon im Jahr 1960 gebaut. Es hat heute drei Becken für Kleine und Große und außerdem einen hohen Sprungturm, von dem sich nur die Mutigen trauen.
+  bild: "🏊"
+  bildBeschreibung: eine Schwimmerin
+  fremdbild: "🎸"
+  fremdBeschreibung: eine Gitarre
