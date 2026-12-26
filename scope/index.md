@@ -74,7 +74,7 @@ Versprechen und „alle lesen das“ sind keine Gründe.
 
 ## Szenen spielen
 
-### Kurz wiederholt, Figuren verstehen
+### Kurz wiederholt, Figuren untersuchen
 
 Kurze Wiederholung: An dem, was eine Figur tut und sagt, erkennt man, wie sie ist und was sie will. Vorbereitung auf das
 Spielen einer Rolle.

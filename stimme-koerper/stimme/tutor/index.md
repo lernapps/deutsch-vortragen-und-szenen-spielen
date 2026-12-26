@@ -41,52 +41,40 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Deine Stimme“
 
-Lautstärke, Tempo und Betonung so wählen, dass die Zuhörer dich verstehen.
+Mit Betonung, Lautstärke und Tempo dafür sorgen, dass das Wichtige bei den Zuhörern ankommt.
 
-### Ein Satz, drei Bedeutungen
+Der Treffpunkt für den Ausflug hat sich geändert, und du sollst es der Klasse sagen. Du rufst es schnell in den
+Lärm, und hinten fragt jemand: „Wo?“ Die Wörter waren richtig, angekommen sind sie nicht. Deine **Stimme**
+entscheidet, ob bei den anderen das Wichtige ankommt.
 
-Nach dieser Seite kannst du beim Sprechen **Lautstärke**, **Tempo** und **Betonung** bewusst wählen.
+### Ein Satz, dreimal anders
 
-Sprich diesen Satz dreimal halblaut vor dich hin und betone jedes Mal das fett gedruckte Wort:
+Sprich jeden der drei Sätze halblaut. Das Wort in GROSSBUCHSTABEN sprichst du kräftiger als die anderen.
 
-Derselbe Satz, drei Betonungen:
-- So sprichst du | Das hört man
-- **Jonas** hat heute gekocht. | Nicht jemand anderes, sondern Jonas.
-- Jonas hat **heute** gekocht. | Heute, nicht gestern.
-- Jonas hat heute **gekocht**. | Er hat gekocht, nicht den Tisch gedeckt.
+- Aufgabe `st-fragen` (unten)
 
-Die Wörter bleiben gleich. Deine Betonung sagt, worauf es ankommt.
-
-### So setzt du deine Stimme ein
+### Warum die Stimme den Sinn ändert
 
 - **Betonung**: Ein Wort im Satz etwas lauter und deutlicher sprechen als die anderen, damit die Zuhörer merken, dass es darauf ankommt.
 
-Welche Stimme passt?:
-- Frag dich | Dann sprichst du so
-- Wie weit weg sitzt die letzte Zuhörerin? | Großer Raum: lauter, damit sie dich hört. Zwei Kinder am Tisch: leiser.
-- Müssen die Zuhörer etwas mitschreiben oder sich merken? | Langsamer, mit einer kleinen Pause danach.
-- Ist die Stelle unheimlich oder geheim? | Langsamer und leiser, aber jedes Wort deutlich.
-- Geht es wild zu, rennt oder streitet jemand? | Schneller und lauter, aber trotzdem deutlich.
-- Welche Frage beantwortet dein Satz? | Betone das Wort, das die Antwort gibt.
+Dreimal stand da derselbe Satz, und trotzdem hat er dreimal etwas anderes geantwortet. Deine Zuhörer nehmen
+das betonte Wort als die neue Auskunft. Darum betonst du nicht aus Gewohnheit das letzte Wort, sondern das,
+wonach jemand fragt oder was jemand falsch verstanden hat.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+Auch Lautstärke und Tempo richten sich nach den Menschen, die zuhören. Sitzt jemand weit weg, sprichst du
+lauter, an einem Tisch zu zweit leiser. Sollen sie sich etwas merken, etwa eine Uhrzeit, sprichst du langsamer
+und wartest danach kurz. In einem großen
+Raum hilft außerdem, langsamer und mit deutlichen Endungen zu sprechen. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
+schneller und lauter. Lauter und schneller ist also nicht einfach besser: Wer schreit, klingt leicht wütend,
+und wer rast, verschluckt die Endungen.
 
-Mira sagt vor der Klasse, wann der Ausflug ist. **So klappt es:** Sie spricht laut bis zur letzten Reihe,
-sagt „Am **Donnerstag**!“ langsam und macht danach eine Pause.
+**Merke: Frag zuerst, wer zuhört und was ankommen soll. Danach wählst du Lautstärke, Tempo und Betonung.**
 
-**So nicht:** Sie ruft alles in einem Rutsch, so schnell sie kann. Laut ist es schon, aber den Tag hat
-sich niemand gemerkt.
-
-**Merke: Typischer Fehler**
-
-„Lauter und schneller ist besser“ stimmt nicht. Wer schreit, klingt leicht wütend. Wer rast, wird
-undeutlich. Deutlich heißt: Du sprichst auch die Endungen aus.
-
-### Übungen
-
-- Aufgabe `st-raum` (unten)
+### Wähle und begründe
 
 - Aufgabe `st-grusel` (unten)
+
+- Aufgabe `st-raum` (unten)
 
 - Aufgabe `st-betonen` (unten)
 
@@ -94,23 +82,17 @@ undeutlich. Deutlich heißt: Du sprichst auch die Endungen aus.
 
 - Aufgabe `st-rueckwaerts` (unten)
 
-### Jetzt du mit deiner Stimme
+### Deine Durchsage
 
 - Aufgabe `st-sprechen` (unten)
 
-Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
+### Aufgabe st-fragen
 
-### Aufgabe st-raum
-
-- Aufgabe: Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Noch lauter lesen, aber im selben Tempo wie vorher – Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
-  - ✓ Langsamer lesen, mit Pausen und deutlichen Endungen – In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
-  - ✗ Langsamer, aber leiser lesen, damit es ruhig wirkt – Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
-- Lösung: Langsamer lesen, mit Pausen und deutlichen Endungen
-- Erklärung: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
-- Link: [../?via=tutor#st-raum](../?via=tutor#st-raum)
+- Aufgabe: Welche Frage beantwortet jeder Satz?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: JONAS hat heute gekocht. – Wer hat heute gekocht?; Jonas hat HEUTE gekocht. – Wann hat Jonas gekocht?; Jonas hat heute GEKOCHT. – Was hat Jonas heute gemacht?
+- Erklärung: Die Wörter bleiben gleich. Allein die Betonung sagt, auf welche Frage der Satz antwortet.
+- Link: [../?via=tutor#st-fragen](../?via=tutor#st-fragen)
 
 ### Aufgabe st-grusel
 
@@ -124,6 +106,18 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 - Erklärung: Frag bei jeder Stelle, was gerade passiert. Spannend kann leise oder wild sein.
 - Link: [../?via=tutor#st-grusel](../?via=tutor#st-grusel)
 
+### Aufgabe st-raum
+
+- Aufgabe: Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Noch lauter lesen, aber im selben Tempo wie vorher – Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
+  - ✓ Langsamer lesen, mit Pausen und deutlichen Endungen – In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
+  - ✗ Langsamer, aber leiser lesen, damit es ruhig wirkt – Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
+- Lösung: Langsamer lesen, mit Pausen und deutlichen Endungen
+- Erklärung: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
+- Link: [../?via=tutor#st-raum](../?via=tutor#st-raum)
+
 ### Aufgabe st-betonen
 
 - Was zu tun ist: Sprechpartitur: Das Kind bereitet das laute Sprechen vor. Je nach Aufgabe tippt es das betonte Wort an, setzt Pausen (| kurz, || lang) zwischen die Wörter oder wählt je Abschnitt, ob man lauter, leiser, schneller, langsamer oder wie sonst liest. Dann „Prüfen“.
@@ -136,32 +130,41 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 - Link zu Nummer n: `../?st-betonen=n&via=tutor#st-betonen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Jemand fragt dich: „Wer hat gestern den Apfelbaum gegossen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Gärtner“: Der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 2: Jemand fragt dich: „Wer hat heute die Lehrerin überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Klasse“: Die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 3: Jemand fragt dich: „Wer hat heute die Socken gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Pinguin“: Der Pinguin hat heute die Socken gebügelt.
-  - Nr. 4: Jemand fragt dich: „Wen hat die Klasse heute überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Lehrerin“: Die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 5: Jemand fragt dich: „Wer hat heute den Hund gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Oma“: Die Oma hat heute den Hund gefüttert.
-  - Nr. 6: Jemand fragt dich: „Wer hat gestern den Ball geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Junge“: Der Junge hat gestern den Ball geholt.
-  - Nr. 7: Jemand fragt dich: „Wann hat die Tante den Kuchen gebacken?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „heute“: Die Tante hat heute den Kuchen gebacken.
+  - Nr. 2: Jemand fragt dich: „Wann hat die Klasse die Lehrerin überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „heute“: Die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 3: Jemand fragt dich: „Wer hat heute die Lehrerin überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Klasse“: Die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 4: Jemand fragt dich: „Wann hat der Pinguin die Socken gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „heute“: Der Pinguin hat heute die Socken gebügelt.
+  - Nr. 5: Jemand fragt dich: „Was hat die Klasse heute mit der Lehrerin gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „überrascht“: Die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 6: Jemand fragt dich: „Wer hat heute den Hund gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Oma“: Die Oma hat heute den Hund gefüttert.
+  - Nr. 7: Jemand fragt dich: „Wer hat gestern den Ball geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Junge“: Der Junge hat gestern den Ball geholt.
   - Nr. 8: Jemand fragt dich: „Was hat die Tante heute gebacken?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Kuchen“: Die Tante hat heute den Kuchen gebacken.
-  - Nr. 9: Jemand fragt dich: „Wen hat die Oma heute gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Hund“: Die Oma hat heute den Hund gefüttert.
-  - Nr. 10: Jemand fragt dich: „Wann hat die Oma den Hund gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „heute“: Die Oma hat heute den Hund gefüttert.
-  - Nr. 11: Jemand fragt dich: „Wer hat vorhin den Brief gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Schülerin“: Die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 12: Jemand fragt dich: „Wann hat der Gärtner den Apfelbaum gegossen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gestern“: Der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 13: Jemand fragt dich: „Wann hat die Schülerin den Brief gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „vorhin“: Die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 14: Jemand fragt dich: „Wann hat der Onkel das Fahrrad geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „vorhin“: Der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 15: Jemand fragt dich: „Wann hat die Klasse die Lehrerin überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „heute“: Die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 16: Jemand fragt dich: „Was hat die Schülerin vorhin gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Brief“: Die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 17: Jemand fragt dich: „Was hat der Gärtner gestern gegossen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Apfelbaum“: Der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 18: Jemand fragt dich: „Wer hat vorhin das Fahrrad geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Onkel“: Der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 19: Jemand fragt dich: „Was hat der Onkel vorhin geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Fahrrad“: Der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 20: Jemand fragt dich: „Wer hat heute den Kuchen gebacken?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Tante“: Die Tante hat heute den Kuchen gebacken.
-  - Nr. 21: Jemand fragt dich: „Was hat die Giraffe gestern gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Kühlschrank“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 22: Jemand fragt dich: „Wann hat der Junge den Ball geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „gestern“: Der Junge hat gestern den Ball geholt.
-  - Nr. 23: Jemand fragt dich: „Was hat der Pinguin heute gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Socken“: Der Pinguin hat heute die Socken gebügelt.
-  - Nr. 24: Jemand fragt dich: „Was hat der Junge gestern geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Ball“: Der Junge hat gestern den Ball geholt.
-  - Nr. 25: Jemand fragt dich: „Wann hat die Giraffe den Kühlschrank gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestern“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 26: Jemand fragt dich: „Wer hat gestern den Kühlschrank gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Giraffe“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 27: Jemand fragt dich: „Wann hat der Pinguin die Socken gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „heute“: Der Pinguin hat heute die Socken gebügelt.
+  - Nr. 9: Jemand fragt dich: „Was hat die Tante heute mit dem Kuchen gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „gebacken“: Die Tante hat heute den Kuchen gebacken.
+  - Nr. 10: Jemand fragt dich: „Was hat die Oma heute mit dem Hund gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „gefüttert“: Die Oma hat heute den Hund gefüttert.
+  - Nr. 11: Jemand fragt dich: „Wen hat die Oma heute gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Hund“: Die Oma hat heute den Hund gefüttert.
+  - Nr. 12: Jemand fragt dich: „Wer hat vorhin den Brief gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Schülerin“: Die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 13: Jemand fragt dich: „Wann hat der Gärtner den Apfelbaum gegossen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gestern“: Der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 14: Jemand fragt dich: „Wann hat die Oma den Hund gefüttert?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „heute“: Die Oma hat heute den Hund gefüttert.
+  - Nr. 15: Jemand fragt dich: „Wann hat die Schülerin den Brief gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „vorhin“: Die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 16: Jemand fragt dich: „Was hat der Onkel vorhin geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Fahrrad“: Der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 17: Jemand fragt dich: „Wann hat der Junge den Ball geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „gestern“: Der Junge hat gestern den Ball geholt.
+  - Nr. 18: Jemand fragt dich: „Wann hat der Onkel das Fahrrad geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „vorhin“: Der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 19: Jemand fragt dich: „Was hat die Schülerin vorhin mit dem Brief gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „gelesen“: Die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 20: Jemand fragt dich: „Was hat der Gärtner gestern mit dem Apfelbaum gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gegossen“: Der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 21: Jemand fragt dich: „Wer hat vorhin das Fahrrad geputzt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Onkel“: Der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 22: Jemand fragt dich: „Wer hat heute den Kuchen gebacken?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Tante“: Die Tante hat heute den Kuchen gebacken.
+  - Nr. 23: Jemand fragt dich: „Was hat die Giraffe gestern mit dem Kühlschrank gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestreichelt“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 24: Jemand fragt dich: „Was hat der Onkel vorhin mit dem Fahrrad gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „geputzt“: Der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 25: Jemand fragt dich: „Was hat der Junge gestern geholt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Ball“: Der Junge hat gestern den Ball geholt.
+  - Nr. 26: Jemand fragt dich: „Was hat der Pinguin heute mit den Socken gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „gebügelt“: Der Pinguin hat heute die Socken gebügelt.
+  - Nr. 27: Jemand fragt dich: „Was hat der Junge gestern mit dem Ball gemacht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Junge hat gestern den Ball geholt. → Lösung: Du betonst „geholt“: Der Junge hat gestern den Ball geholt.
+  - Nr. 28: Jemand fragt dich: „Was hat die Giraffe gestern gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Kühlschrank“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 29: Jemand fragt dich: „Wer hat gestern den Kühlschrank gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Giraffe“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 30: Jemand fragt dich: „Was hat die Schülerin vorhin gelesen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Brief“: Die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 31: Jemand fragt dich: „Wann hat die Tante den Kuchen gebacken?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „heute“: Die Tante hat heute den Kuchen gebacken.
+  - Nr. 32: Jemand fragt dich: „Wann hat die Giraffe den Kühlschrank gestreichelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestern“: Die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 33: Jemand fragt dich: „Wer hat heute die Socken gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Pinguin“: Der Pinguin hat heute die Socken gebügelt.
+  - Nr. 34: Jemand fragt dich: „Was hat der Gärtner gestern gegossen?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Apfelbaum“: Der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 35: Jemand fragt dich: „Wen hat die Klasse heute überrascht?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Lehrerin“: Die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 36: Jemand fragt dich: „Was hat der Pinguin heute gebügelt?“ Unten steht deine Antwort. Tippe das Wort an, das du betonst. Der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Socken“: Der Pinguin hat heute die Socken gebügelt.
 
 ### Aufgabe st-richtigstellen
 
@@ -175,32 +178,41 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 - Link zu Nummer n: `../?st-richtigstellen=n&via=tutor#st-richtigstellen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Jemand behauptet: „Der Hausmeister hat gestern den Apfelbaum gegossen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Gärtner“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 2: Jemand behauptet: „Die Band hat heute die Lehrerin überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Klasse“: Nein, die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 3: Jemand behauptet: „Der Dachs hat heute die Socken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Pinguin“: Nein, der Pinguin hat heute die Socken gebügelt.
-  - Nr. 4: Jemand behauptet: „Die Klasse hat heute den Trainer überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Lehrerin“: Nein, die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 5: Jemand behauptet: „Der Opa hat heute den Hund gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Oma“: Nein, die Oma hat heute den Hund gefüttert.
-  - Nr. 6: Jemand behauptet: „Der Lehrer hat gestern den Ball geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Junge“: Nein, der Junge hat gestern den Ball geholt.
-  - Nr. 7: Jemand behauptet: „Die Tante hat gestern den Kuchen gebacken.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „heute“: Nein, die Tante hat heute den Kuchen gebacken.
+  - Nr. 2: Jemand behauptet: „Die Klasse hat gestern die Lehrerin überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „heute“: Nein, die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 3: Jemand behauptet: „Die Band hat heute die Lehrerin überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Klasse“: Nein, die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 4: Jemand behauptet: „Der Pinguin hat gestern die Socken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „heute“: Nein, der Pinguin hat heute die Socken gebügelt.
+  - Nr. 5: Jemand behauptet: „Die Klasse hat heute die Lehrerin gefilmt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „überrascht“: Nein, die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 6: Jemand behauptet: „Der Opa hat heute den Hund gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Oma“: Nein, die Oma hat heute den Hund gefüttert.
+  - Nr. 7: Jemand behauptet: „Der Lehrer hat gestern den Ball geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Junge“: Nein, der Junge hat gestern den Ball geholt.
   - Nr. 8: Jemand behauptet: „Die Tante hat heute den Zopf gebacken.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Kuchen“: Nein, die Tante hat heute den Kuchen gebacken.
-  - Nr. 9: Jemand behauptet: „Die Oma hat heute die Katze gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Hund“: Nein, die Oma hat heute den Hund gefüttert.
-  - Nr. 10: Jemand behauptet: „Die Oma hat gestern den Hund gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „heute“: Nein, die Oma hat heute den Hund gefüttert.
-  - Nr. 11: Jemand behauptet: „Die Direktorin hat vorhin den Brief gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Schülerin“: Nein, die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 12: Jemand behauptet: „Der Gärtner hat heute den Apfelbaum gegossen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gestern“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 13: Jemand behauptet: „Die Schülerin hat gestern den Brief gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „vorhin“: Nein, die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 14: Jemand behauptet: „Der Onkel hat gestern das Fahrrad geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „vorhin“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 15: Jemand behauptet: „Die Klasse hat gestern die Lehrerin überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „heute“: Nein, die Klasse hat heute die Lehrerin überrascht.
-  - Nr. 16: Jemand behauptet: „Die Schülerin hat vorhin den Zettel gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Brief“: Nein, die Schülerin hat vorhin den Brief gelesen.
-  - Nr. 17: Jemand behauptet: „Der Gärtner hat gestern den Rosenstrauch gegossen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Apfelbaum“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
-  - Nr. 18: Jemand behauptet: „Der Bruder hat vorhin das Fahrrad geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Onkel“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 19: Jemand behauptet: „Der Onkel hat vorhin das Auto geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Fahrrad“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
-  - Nr. 20: Jemand behauptet: „Die Nachbarin hat heute den Kuchen gebacken.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Tante“: Nein, die Tante hat heute den Kuchen gebacken.
-  - Nr. 21: Jemand behauptet: „Die Giraffe hat gestern den Staubsauger gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Kühlschrank“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 22: Jemand behauptet: „Der Junge hat heute den Ball geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „gestern“: Nein, der Junge hat gestern den Ball geholt.
-  - Nr. 23: Jemand behauptet: „Der Pinguin hat heute die Gurken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Socken“: Nein, der Pinguin hat heute die Socken gebügelt.
-  - Nr. 24: Jemand behauptet: „Der Junge hat gestern den Schlüssel geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Ball“: Nein, der Junge hat gestern den Ball geholt.
-  - Nr. 25: Jemand behauptet: „Die Giraffe hat heute den Kühlschrank gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestern“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 26: Jemand behauptet: „Das Zebra hat gestern den Kühlschrank gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Giraffe“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
-  - Nr. 27: Jemand behauptet: „Der Pinguin hat gestern die Socken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „heute“: Nein, der Pinguin hat heute die Socken gebügelt.
+  - Nr. 9: Jemand behauptet: „Die Tante hat heute den Kuchen gegessen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „gebacken“: Nein, die Tante hat heute den Kuchen gebacken.
+  - Nr. 10: Jemand behauptet: „Die Oma hat heute den Hund gebadet.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „gefüttert“: Nein, die Oma hat heute den Hund gefüttert.
+  - Nr. 11: Jemand behauptet: „Die Oma hat heute die Katze gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „Hund“: Nein, die Oma hat heute den Hund gefüttert.
+  - Nr. 12: Jemand behauptet: „Die Direktorin hat vorhin den Brief gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Schülerin“: Nein, die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 13: Jemand behauptet: „Der Gärtner hat heute den Apfelbaum gegossen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gestern“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 14: Jemand behauptet: „Die Oma hat gestern den Hund gefüttert.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Oma hat heute den Hund gefüttert. → Lösung: Du betonst „heute“: Nein, die Oma hat heute den Hund gefüttert.
+  - Nr. 15: Jemand behauptet: „Die Schülerin hat gestern den Brief gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „vorhin“: Nein, die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 16: Jemand behauptet: „Der Onkel hat vorhin das Auto geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Fahrrad“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 17: Jemand behauptet: „Der Junge hat heute den Ball geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „gestern“: Nein, der Junge hat gestern den Ball geholt.
+  - Nr. 18: Jemand behauptet: „Der Onkel hat gestern das Fahrrad geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „vorhin“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 19: Jemand behauptet: „Die Schülerin hat vorhin den Brief zerrissen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „gelesen“: Nein, die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 20: Jemand behauptet: „Der Gärtner hat gestern den Apfelbaum gefällt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „gegossen“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 21: Jemand behauptet: „Der Bruder hat vorhin das Fahrrad geputzt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „Onkel“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 22: Jemand behauptet: „Die Nachbarin hat heute den Kuchen gebacken.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „Tante“: Nein, die Tante hat heute den Kuchen gebacken.
+  - Nr. 23: Jemand behauptet: „Die Giraffe hat gestern den Kühlschrank angemalt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestreichelt“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 24: Jemand behauptet: „Der Onkel hat vorhin das Fahrrad verliehen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Onkel hat vorhin das Fahrrad geputzt. → Lösung: Du betonst „geputzt“: Nein, der Onkel hat vorhin das Fahrrad geputzt.
+  - Nr. 25: Jemand behauptet: „Der Junge hat gestern den Schlüssel geholt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „Ball“: Nein, der Junge hat gestern den Ball geholt.
+  - Nr. 26: Jemand behauptet: „Der Pinguin hat heute die Socken gefressen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „gebügelt“: Nein, der Pinguin hat heute die Socken gebügelt.
+  - Nr. 27: Jemand behauptet: „Der Junge hat gestern den Ball versteckt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Junge hat gestern den Ball geholt. → Lösung: Du betonst „geholt“: Nein, der Junge hat gestern den Ball geholt.
+  - Nr. 28: Jemand behauptet: „Die Giraffe hat gestern den Staubsauger gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Kühlschrank“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 29: Jemand behauptet: „Das Zebra hat gestern den Kühlschrank gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „Giraffe“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 30: Jemand behauptet: „Die Schülerin hat vorhin den Zettel gelesen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Schülerin hat vorhin den Brief gelesen. → Lösung: Du betonst „Brief“: Nein, die Schülerin hat vorhin den Brief gelesen.
+  - Nr. 31: Jemand behauptet: „Die Tante hat gestern den Kuchen gebacken.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Tante hat heute den Kuchen gebacken. → Lösung: Du betonst „heute“: Nein, die Tante hat heute den Kuchen gebacken.
+  - Nr. 32: Jemand behauptet: „Die Giraffe hat heute den Kühlschrank gestreichelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Giraffe hat gestern den Kühlschrank gestreichelt. → Lösung: Du betonst „gestern“: Nein, die Giraffe hat gestern den Kühlschrank gestreichelt.
+  - Nr. 33: Jemand behauptet: „Der Dachs hat heute die Socken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Pinguin“: Nein, der Pinguin hat heute die Socken gebügelt.
+  - Nr. 34: Jemand behauptet: „Der Gärtner hat gestern den Rosenstrauch gegossen.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Gärtner hat gestern den Apfelbaum gegossen. → Lösung: Du betonst „Apfelbaum“: Nein, der Gärtner hat gestern den Apfelbaum gegossen.
+  - Nr. 35: Jemand behauptet: „Die Klasse hat heute den Trainer überrascht.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, die Klasse hat heute die Lehrerin überrascht. → Lösung: Du betonst „Lehrerin“: Nein, die Klasse hat heute die Lehrerin überrascht.
+  - Nr. 36: Jemand behauptet: „Der Pinguin hat heute die Gurken gebügelt.“ Das stimmt so nicht. Unten steht deine Antwort. Tippe das Wort an, das du betonst, um es richtigzustellen. Nein, der Pinguin hat heute die Socken gebügelt. → Lösung: Du betonst „Socken“: Nein, der Pinguin hat heute die Socken gebügelt.
 
 ### Aufgabe st-rueckwaerts
 
@@ -216,13 +228,17 @@ Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
 
 ### Aufgabe st-sprechen
 
-- Aufgabe: Such dir jemanden, der zuhört, und stellt euch drei Meter auseinander. Kein Partner da? Dann stell dich vor einen Spiegel und tu so, als stünde dein Zuhörer in der anderen Zimmerecke. Sag den Satz „Morgen fällt der Sportunterricht aus“ zuerst als wichtige Durchsage, dann als Geheimnis. Beim dritten Mal behauptet jemand: „Morgen fällt Mathe aus!“ Antworte: „Nein, morgen fällt der Sportunterricht aus.“ Schreib danach auf, was du jedes Mal anders gemacht hast.
+- Aufgabe: Du machst für deine Klasse die Durchsage zum Ausflug. Ein paar reden noch, und Timo sitzt ganz hinten. Schreib deine Durchsage in drei bis vier Sätzen auf. Schreib die Wörter, die du betonst, in GROSSBUCHSTABEN und dazu, wo du langsamer sprichst und warum. Sprich sie dann laut.
+- Material:
+  - > Ausflug morgen. Gestern hieß es: Treffpunkt am Haupttor. Jetzt gilt: Treffpunkt am Seiteneingang. Abfahrt 8.15 Uhr. Regenjacke mitbringen.
+  - >
+  - > – Zettel für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Als Durchsage war ich lauter und langsamer als beim normalen Reden. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P2 (Inhalt) Als Geheimnis war ich leiser, aber jedes Wort war noch zu verstehen. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P3 (Inhalt) Beim dritten Mal habe ich das Wort betont, das den Irrtum richtigstellt. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P4 (Form) Ich habe zu jeder Fassung aufgeschrieben, was ich an Lautstärke, Tempo oder Betonung geändert habe.
-- Musterantwort: So kann es aussehen: **Durchsage:** laut, langsam, „**Morgen** fällt der **Sportunterricht** aus“, danach eine Pause. **Geheimnis:** leise und langsam, jedes Wort deutlich. **Antwort wegen Mathe:** normal laut, „**Sport**unterricht“ deutlich kräftiger als der Rest.
+  - P1 (Inhalt) Ich betone „Seiteneingang“, weil viele noch das Haupttor im Kopf haben. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+  - P2 (Inhalt) Bei „8.15 Uhr“ spreche ich langsamer und warte danach kurz, weil sich alle die Zeit merken müssen. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+  - P3 (Inhalt) Ich habe mir vorgenommen oder dazugeschrieben: so laut, dass Timo ganz hinten mich versteht, ohne zu schreien. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+  - P4 (Form) Treffpunkt, Uhrzeit und Regenjacke stehen alle in meiner Durchsage.
+- Musterantwort: „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“ „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. Bei der Uhrzeit spreche ich langsam und warte, damit man sie sich merkt. Ich spreche laut genug für Timo, aber ich schreie nicht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#st-sprechen](../?via=tutor#st-sprechen)

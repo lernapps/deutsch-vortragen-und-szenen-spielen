@@ -71,7 +71,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Szenen spielen“
 
 - Selbsteinschätzung des Kapitels
-- „Kurz wiederholt, Figuren verstehen“
+- „Kurz wiederholt, Figuren untersuchen“
 - „Eine Spielszene untersuchen“ · Aufgaben A1, A2
 - „Spielen mit Stimme und Körper“ · Aufgaben A3, A4
 - „Deine eigene Szene“ · Aufgaben A5, A6

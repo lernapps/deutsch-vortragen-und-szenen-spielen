@@ -41,51 +41,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Sprechpartitur“
 
-Pausen und Tempo planen, bevor du laut vorliest.
+Mit Zeichen für Pausen und Stimme planen, wie ein Text klingen soll, damit man seinen Sinn hört.
 
-### Lesen wie erzählt
+Stimme und Körper hast du jetzt geübt. Beim Vorlesen vergisst man sie leicht, weil die
+Augen am Text kleben: Du liest deiner kleinen Schwester eine Geschichte vor, alles klingt gleich, und sie fragt:
+„Wer hat das jetzt gesagt?“ Darum planst du das Vorlesen, bevor du den Mund aufmachst.
 
-Nach dieser Seite kannst du einen Text so vorbereiten, dass du ihn **sinngestaltend** vorliest, also so, dass
-man den Sinn hört.
+### Wer hat das Fernglas?
 
-Du kennst schon Lautstärke, Tempo und Betonung. Jetzt schreibst du sie in den Text, wie die Noten für ein
-Lied. So eine beschriftete Fassung heißt **Sprechpartitur**.
+Der Strich \| heißt: Hier hältst du kurz an. Lies beide Fassungen halblaut.
+
+- Aufgabe `pa-fernglas` (unten)
+
+### Pausen ordnen den Sinn
+
+- **Sprechpartitur**: Ein Text mit Zeichen dafür, wo du Pausen machst, was du betonst und wo du lauter, leiser, schneller oder langsamer liest.
+
+Beim Fernglas hat die Pause entschieden, welche Wörter zusammengehören. Was du ohne Halt sprichst, hört man als
+eine Gruppe. Deshalb setzt du Pausen dort, wo eine Gruppe endet: am Satzende eine lange, an Komma und
+Doppelpunkt eine kurze. Wo eine Zeile auf dem Blatt endet, ist dabei egal. Eine kurze Pause
+darf auch vor etwas Wichtigem stehen, etwa vor einer Zahl. Falsch ist eine Pause, wenn sie Wörter trennt, die
+zusammengehören, wie „im | Winter“.
+
+Wie laut und wie schnell du liest, verrät dir der Text selbst. Wer „flüstert“ oder „schleicht“, klingt leise
+und oft langsam, wer „brüllt“ oder „ruft“, laut, und wer „rennt“, schnell. Alles das schreibst du vorher in
+den Text, wie Noten in ein Lied. So eine beschriftete Fassung heißt **Sprechpartitur**.
+
+**Merke: Pausen und Stimme richten sich nach Sinn und Satzzeichen, nicht nach dem Zeilenende.**
 
 Die Zeichen der Sprechpartitur:
 - Zeichen | Das bedeutet
-- \| | kurze Pause, meist am Komma
-- \|\| | lange Pause, am Satzende
+- \| | kurze Pause
+- \|\| | lange Pause
 - **fett** | dieses Wort betonen
 - leiser / lauter | so liest du diesen Abschnitt
 - langsamer / schneller | so schnell liest du diesen Abschnitt
 
-### So planst du Pausen und Stimme
+### Setz die Zeichen
 
-- **Sprechpartitur**: Ein Text mit Zeichen dafür, wo du Pausen machst, was du betonst und wo du lauter, leiser, schneller oder langsamer liest.
-
-Vom Text zum Zeichen:
-- Im Text steht | Du planst
-- Punkt, Fragezeichen, Ausrufezeichen | lange Pause
-- Komma, Doppelpunkt | kurze Pause
-- „flüsterte“, „ganz leise“, „schlich“ | leiser, oft auch langsamer
-- „brüllte“, „rief“, „schrie“ | lauter
-- „rannte“, „so schnell sie konnten“ | schneller
-- „langsam“, „blieb stehen“, „müde“ | langsamer
-- „lief, lief, lief“ (Wiederholung) | schneller oder langsamer
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**So klappt es:** „Als Mio die Tür öffnete, \| erschrak er. \|\| Im Flur stand **ein Pony**!“
-
-**So nicht:** „Als Mio \| die \| Tür öffnete, erschrak \| er. Im Flur stand ein Pony.“ Die Pausen zerreißen
-Wörter, die zusammengehören, und am Satzende fehlt die Pause.
-
-**Merke: Typischer Fehler**
-
-Am Ende einer Zeile ist nicht automatisch Pause. Schau auf die Satzzeichen und darauf, was zusammengehört,
-nicht darauf, wo die Zeile endet.
-
-### Übungen
+- Aufgabe `pa-leise` (unten)
 
 - Aufgabe `pa-pause` (unten)
 
@@ -95,17 +89,33 @@ nicht darauf, wo die Zeile endet.
 
 - Aufgabe `pa-stellen` (unten)
 
-### Jetzt liest du vor
-
-Du brauchst jemanden, der zuhört, oder einen Spiegel. Stell dir vor, du sitzt am Vorlesetisch, vor dir sitzen sechs Kinder im Halbkreis.
-
-> Nachts hörte Toni ein Geräusch. Ganz langsam schlich er die Treppe hinunter. In der Küche brannte Licht! „Wer ist da?“, flüsterte er. Da sprang der Hund aus dem Schrank, bellte laut und rannte mit der Wurst davon.
->
-> – Text für diese App
+### Lucas Partitur
 
 - Aufgabe `pa-vorlesen` (unten)
 
-Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächstes lernst du ein Gedicht auswendig.
+### Aufgabe pa-fernglas
+
+- Aufgabe: In welcher Fassung hat der Mann das Fernglas?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In Fassung A – Die Pause trennt „mit dem Fernglas“ vom Mann. Dann klingt es, als schaue Tom hindurch.
+  - ✓ In Fassung B – „den Mann mit dem Fernglas“ kommt in einem Zug, also gehört das Fernglas zum Mann.
+  - ✗ In beiden Fassungen – Sprich beide noch einmal und achte darauf, welche Wörter du ohne Halt verbindest.
+- Lösung: In Fassung B
+- Erklärung: Dieselben Wörter, eine Pause an anderer Stelle, und jemand anderes hält das Fernglas.
+- Link: [../?via=tutor#pa-fernglas](../?via=tutor#pa-fernglas)
+
+### Aufgabe pa-leise
+
+- Aufgabe: „Psst“, flüsterte Mia, „das Baby schläft.“ Wie liest du, was Mia sagt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ leiser – „flüsterte“ sagt es dir direkt.
+  - ✗ lauter – Such das Wort, das sagt, wie Mia spricht.
+  - ✗ schneller – Von Eile steht hier nichts. Such das Wort, das sagt, wie Mia spricht.
+- Lösung: leiser
+- Erklärung: Oft verrät ein einziges Wort im Text, wie die Stelle klingt.
+- Link: [../?via=tutor#pa-leise](../?via=tutor#pa-leise)
 
 ### Aufgabe pa-pause
 
@@ -114,7 +124,7 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Lina öffnete die Schublade | und fand einen | Schlüssel, der golden glänzte. || – Die zweite Pause trennt „einen“ von „Schlüssel“. Das gehört zusammen.
   - ✓ Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. || – Die kurzen Pausen stehen zwischen Wortgruppen, die lange am Satzende. Kein Wort wird von seinem Partner getrennt.
-  - ✗ Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. || – „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
+  - ✗ Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. || – „der“ gehört zu dem, was folgt. Sprich die Stelle und achte darauf, wo das Komma steht.
 - Lösung: Lina öffnete die Schublade | und fand einen Schlüssel, | der golden glänzte. ||
 - Erklärung: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
 - Link: [../?via=tutor#pa-pause](../?via=tutor#pa-pause)
@@ -124,10 +134,10 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
 - Aufgabe: Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil jeder Satz mit Ausrufezeichen schnell gelesen wird. – Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-  - ✗ Weil man eine spannende Stelle immer schneller liest als den Rest. – Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
-  - ✓ Weil die Figuren rennen und die Stimme die Eile zeigen soll. – Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
-- Lösung: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
+  - ✗ Weil am Ende des Satzes ein Ausrufezeichen steht. – Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
+  - ✗ Weil der Satz durch Kommas in kurze Stücke geteilt ist. – Kommas zeigen Pausen an. Über das Tempo sagen sie nichts.
+  - ✓ Weil die Figuren rennen und man die Eile hören soll. – Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
+- Lösung: Weil die Figuren rennen und man die Eile hören soll.
 - Erklärung: Begründe jedes Zeichen mit etwas, das im Text steht.
 - Link: [../?via=tutor#pa-grund](../?via=tutor#pa-grund)
 
@@ -142,7 +152,7 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?pa-pausen=n&via=tutor#pa-pausen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Liebe Klasse, morgen gibt es einen Ausflug. Bringt Trinken mit, Regenjacken und gute Laune. Wer zu spät kommt, muss rennen. → Lösung: So passen die Pausen: Liebe Klasse, | morgen gibt es einen Ausflug. || Bringt Trinken mit, | Regenjacken und gute Laune. || Wer zu spät kommt, | muss rennen.
+  - Nr. 1: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Liebe Klasse, morgen gibt es einen Ausflug. Bringt Trinken, Regenjacken und gute Laune mit. Wer zu spät kommt, muss rennen. → Lösung: So passen die Pausen: Liebe Klasse, | morgen gibt es einen Ausflug. || Bringt Trinken, | Regenjacken und gute Laune mit. || Wer zu spät kommt, | muss rennen.
   - Nr. 2: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Unter der alten Eiche wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei Pantoffeln. → Lösung: So passen die Pausen: Unter der alten Eiche wohnt ein Dachs. || Er schläft am Tag. || Sobald es dunkel ist, | geht er spazieren. || Manchmal trägt er dabei Pantoffeln.
   - Nr. 3: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Der See war glatt wie ein Spiegel. Kein Vogel sang, kein Blatt bewegte sich. Plötzlich sprang ein Fisch aus dem Wasser! → Lösung: So passen die Pausen: Der See war glatt wie ein Spiegel. || Kein Vogel sang, | kein Blatt bewegte sich. || Plötzlich sprang ein Fisch aus dem Wasser!
   - Nr. 4: Tippe in die Lücken zwischen den Wörtern, wo du Pausen machst. Einmal tippen für die kurze Pause, noch einmal für die lange. Am Morgen lag Schnee auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das wirklich Schnee? → Lösung: So passen die Pausen: Am Morgen lag Schnee auf dem Dach. || Mika rieb sich die Augen, | denn er traute ihnen nicht. || War das wirklich Schnee?
@@ -159,20 +169,24 @@ Der Feedback-Bogen bekommt am Ende des Kapitels seine zweite Frage. Als Nächste
   - F3: Das Signalwort im Text übersehen, etwa „flüsterte“ oder „so schnell sie konnten“.
 - Link zu Nummer n: `../?pa-stellen=n&via=tutor#pa-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Sein Freund Ali sah ihm vom Rand aus zu. - Dann blieb er stehen und holte tief Luft. - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller oder langsamer - Sein Freund Ali sah ihm vom Rand aus zu.: wie sonst - Dann blieb er stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“: leiser oder langsamer
+  - Nr. 1: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Am Nachmittag traf sich die Mannschaft in der Turnhalle. - „Los, los, los!“, rief die Trainerin. - Ben lief, lief, lief und lief. - Sein Freund Ali sah ihm vom Rand aus zu. - Dann blieb Ben stehen und holte tief Luft. - „Ich glaube“, flüsterte Ben, „ich habe meinen Schuh verloren.“ → Lösung: So passt die Partitur - Am Nachmittag traf sich die Mannschaft in der Turnhalle.: wie sonst - „Los, los, los!“, rief die Trainerin.: lauter oder schneller - Ben lief, lief, lief und lief.: schneller oder langsamer - Sein Freund Ali sah ihm vom Rand aus zu.: wie sonst - Dann blieb Ben stehen und holte tief Luft.: langsamer - „Ich glaube“, flüsterte Ben, „ich habe meinen Schuh verloren.“: leiser oder langsamer
   - Nr. 2: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Oma stellte den Kuchen auf den Tisch. - „Wer hat meine Sahne gegessen?“, schrie Opa. - Unter dem Tisch hörte man es ganz leise schmatzen. - Langsam, ganz langsam hob Oma die Tischdecke an. - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg! → Lösung: So passt die Partitur - Oma stellte den Kuchen auf den Tisch.: wie sonst - „Wer hat meine Sahne gegessen?“, schrie Opa.: lauter - Unter dem Tisch hörte man es ganz leise schmatzen.: leiser oder langsamer - Langsam, ganz langsam hob Oma die Tischdecke an.: langsamer oder leiser - Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!: schneller
-  - Nr. 3: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Die Kinder liefen fröhlich den Waldweg entlang. - Dann sagte Jule ganz leise: „Hört ihr das?“ - Sie schlichen Schritt für Schritt in die dunkle Höhle. - Plötzlich brüllte jemand: „Raus hier!“ - Alle rannten, so schnell sie konnten, davon! → Lösung: So passt die Partitur - Die Kinder liefen fröhlich den Waldweg entlang.: wie sonst - Dann sagte Jule ganz leise: „Hört ihr das?“: leiser oder langsamer - Sie schlichen Schritt für Schritt in die dunkle Höhle.: langsamer oder leiser - Plötzlich brüllte jemand: „Raus hier!“: lauter - Alle rannten, so schnell sie konnten, davon!: schneller
+  - Nr. 3: Wie liest du jeden Abschnitt? Wähle für jeden eine Sprechweise. Achte auf Wörter wie „leise“ oder „brüllte“, die zeigen, wie es klingen soll. - Die Kinder gingen fröhlich den Waldweg entlang. - Dann sagte Jule ganz leise: „Hört ihr das?“ - Sie schlichen Schritt für Schritt in die dunkle Höhle. - Plötzlich brüllte jemand: „Raus hier!“ - Alle rannten, so schnell sie konnten, davon! → Lösung: So passt die Partitur - Die Kinder gingen fröhlich den Waldweg entlang.: wie sonst - Dann sagte Jule ganz leise: „Hört ihr das?“: leiser oder langsamer - Sie schlichen Schritt für Schritt in die dunkle Höhle.: langsamer oder leiser - Plötzlich brüllte jemand: „Raus hier!“: lauter - Alle rannten, so schnell sie konnten, davon!: schneller
 
 ### Aufgabe pa-vorlesen
 
-- Aufgabe: Schreib den Text ab und setze Zeichen hinein: Pausen (| und ||), Wörter in GROSSBUCHSTABEN für die Betonung und am Rand „leiser“, „lauter“, „langsamer“ oder „schneller“. Lies ihn dann nach deiner Partitur vor. Schreib hier deine Partitur auf.
+- Aufgabe: Luca liest morgen sechs Kindern vor und zeigt dir die Partitur. Einiges passt nicht zum Text. Schreib auf, was du änderst und warum. Lies den Text dann so vor, als säßen die sechs Kinder vor dir.
+- Material:
+  - > Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit **der** Wurst davon. ||
+  - >
+  - > – Text für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Am Ende jedes Satzes habe ich eine lange Pause eingezeichnet. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
-  - P2 (Inhalt) Beim Treppe-Hinunterschleichen habe ich leiser oder langsamer geplant. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
-  - P3 (Inhalt) Beim Hund, der davonrennt, habe ich schneller oder lauter geplant. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
-  - P4 (Inhalt) Ich habe mindestens ein Wort zum Betonen ausgewählt und beim Vorlesen wirklich betont. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P5 (Form) Ich habe den Text laut gelesen und in der Partitur Zeichen notiert.
-- Musterantwort: Nachts hörte Toni ein GERÄUSCH. || *langsamer, leiser:* Ganz langsam schlich er die Treppe hinunter. || *normal:* In der Küche brannte LICHT! || *leiser:* „Wer ist da?“, | flüsterte er. || *lauter, schneller:* Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der WURST davon. ||
+  - P1 (Inhalt) Beim Schleichen ändere ich „schneller“ in „langsamer“ oder „leiser“, weil dort „langsam“ und „schlich“ steht. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
+  - P2 (Inhalt) Die Pause zwischen „die“ und „Treppe“ streiche ich, weil die Wörter zusammengehören. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
+  - P3 (Inhalt) „Wer ist da?“ lese ich leise statt laut, weil Toni flüstert. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
+  - P4 (Inhalt) Beim Hund ändere ich „leiser“ in „lauter“ oder „schneller“, weil er springt, bellt und rennt. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
+  - P5 (Inhalt) Ich betone nicht „der“, sondern „Wurst“: „der“ sagt nichts Neues, die Wurst ist die Überraschung. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+- Musterantwort: Vor „Ganz langsam“ schreibe ich „leiser, langsamer“: Toni schleicht. Die Pause nach „die“ fällt weg, „die Treppe“ gehört zusammen. „Wer ist da?“ wird leise, weil er flüstert. Fett wird „Wurst“ statt „der“. Beim Hund schreibe ich „lauter, schneller“: Er springt, bellt laut und rennt davon.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pa-vorlesen](../?via=tutor#pa-vorlesen)

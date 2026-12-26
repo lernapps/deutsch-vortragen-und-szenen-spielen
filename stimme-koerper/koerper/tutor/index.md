@@ -41,72 +41,75 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Dein Körper spricht mit“
 
-Haltung, Blickkontakt, Mimik und Gestik beim Sprechen bewusst einsetzen.
+Haltung, Blickkontakt, Mimik und Gestik so einsetzen, dass sie zu den Worten passen.
 
-### Was sagt der Körper?
+Deine Stimme kann jetzt das Wichtige hervorheben. Trotzdem kann ein Vortrag danebengehen: Du stellst dein Tier
+vor, sagst „Ich freue mich“, und schaust dabei auf den Boden. Was glaubt deine Klasse nun? Vor der Klasse spricht
+dein **Körper** immer mit, ob du willst oder nicht.
 
-Nach dieser Seite kannst du Haltung, **Blickkontakt**, **Mimik** und **Gestik** bewusst einsetzen.
+### Was denken diese vier?
 
-Du hast eben geübt, was deine Stimme sagt. Jetzt kommt das dazu, was man sieht. Stell dich einmal so hin wie
-auf einem der vier Bilder und merke dir, wie sich das anfühlt.
+- Aufgabe `ko-haltungen` (unten)
 
-Bild: Vier Strichfiguren. A steht mit verschränkten Armen und geradem Mund. B hat den Kopf gesenkt und schaut auf den Boden. C hält die Arme geöffnet, die Handflächen nach vorn, und lächelt. D steht locker und dreht den Kopf lächelnd in die Runde. Bildunterschrift: Vier Haltungen vor der Klasse. Welche würdest du wählen?
-
-### So setzt du deinen Körper ein
+### Warum der Körper mitredet
 
 - **Mimik**: Was dein Gesicht zeigt, zum Beispiel ein Lächeln oder hochgezogene Augenbrauen.
 
 - **Gestik**: Was deine Hände und Arme tun, zum Beispiel zeigen oder mit den Händen eine Größe andeuten.
 
-Was die Zuhörer aus deinem Körper lesen:
-- Du zeigst | Die Zuhörer denken
-- Blick in die Runde, immer wieder zu anderen | Die spricht mit mir.
-- Nur auf das Blatt oder den Boden schauen | Der liest ab und ist unsicher.
-- Arme vor der Brust verschränkt | Die wirkt, als wolle sie nichts hören.
-- Offene Hände, lockere Haltung | Der erklärt gern etwas.
-- Mimik passt zum Inhalt | Das meint die ernst.
+Du hast den vier Figuren Gedanken gegeben, obwohl sie nichts gesagt haben. Genauso lesen deine Zuhörer dich.
+Am Blick erkennen sie, mit wem du sprichst: Schaust du nur auf das Blatt, sprichst du mit dem Blatt. Schaust
+du nacheinander zu verschiedenen Menschen (**Blickkontakt**), fühlt sich jeder gemeint. Arme, Hände und
+Gesicht zeigen, wie du zu dem stehst, was du sagst. Passen sie zu deinen Worten, helfen sie beim Verstehen.
+Passen sie nicht, etwa ein Lächeln bei „Ich bin wütend“, achten die Zuhörer auf den Widerspruch statt auf
+deine Worte.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+Auch der Anfang gehört dazu: Stell dich hin, schau in die Runde, bis es ruhig ist, sprich dann und lass
+nach dem ersten Satz kurz Zeit.
 
-Paul erzählt von seinem Ferienerlebnis. **So klappt es:** Er steht auf beiden Füßen, schaut nacheinander
-zu verschiedenen Kindern und zeigt mit den Händen, wie groß der Fisch war.
+**Merke: Dein Körper soll dasselbe sagen wie deine Worte, und dein Blick gehört den Menschen.**
 
-**So nicht:** Er dreht sich zur Tafel, hält das Blatt vor das Gesicht und wippt von einem Bein aufs andere.
+### Hilft es oder stört es?
 
-**Merke: Typischer Fehler**
-
-„Ich bin jetzt wütend“ sagen und dabei lächeln: Dann glaubt dir niemand. Zeig das Gefühl mit Stimme,
-Gesicht und Körper. Oft glauben die Zuhörer eher dem, was sie sehen.
-
-### Übungen
-
-- Aufgabe `ko-haltungen` (unten)
+- Aufgabe `ko-gesicht` (unten)
 
 - Aufgabe `ko-lage` (unten)
 
-- Aufgabe `ko-fehler` (unten)
-
 - Aufgabe `ko-start` (unten)
 
-### Jetzt du vor dem Spiegel
+- Aufgabe `ko-fehler` (unten)
+
+### Neles Frage
 
 - Aufgabe `ko-spiegel` (unten)
 
-Der Feedback-Bogen beginnt hier mit seiner ersten Frage. In jedem Kapitel kommt eine dazu.
-
 Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? Diese Frage ist neu.
+
+Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine Vorträge. In jedem Kapitel kommt eine Frage dazu.
 
 ### Aufgabe ko-haltungen
 
-- Aufgabe: Wie wirkt jede Haltung auf die Zuhörer?
+- Aufgabe: Niemand sagt ein Wort. Welcher Gedanke passt zu welcher Figur?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Bild A – verschlossen, als wolle er nichts hören; Bild B – unsicher, als wolle er am liebsten verschwinden; Bild C – offen und freundlich, er erklärt gern; Bild D – aufmerksam, er spricht mit allen
-- Erklärung: Arme und Blick wirken auf die Zuhörer, noch bevor du das erste Wort sagst.
+- Lösung: Bild A – „Lasst mich damit in Ruhe.“; Bild B – „Hoffentlich sieht mich keiner.“; Bild C – „Schaut her, so ist das.“; Bild D – „Seid ihr noch alle dabei?“
+- Erklärung: Arme und Blick erzählen schon etwas, bevor das erste Wort fällt.
 - Link: [../?via=tutor#ko-haltungen](../?via=tutor#ko-haltungen)
+
+### Aufgabe ko-gesicht
+
+- Aufgabe: Du erzählst vom Hamster: „Und dann war er plötzlich weg!“ Welches Gesicht passt dazu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Große Augen und hochgezogene Augenbrauen – So sieht man den Schreck, von dem du erzählst.
+  - ✗ Ein breites, zufriedenes Lächeln – Das sieht nach guter Nachricht aus. Lies, was passiert ist.
+  - ✗ Halb geschlossene Augen und ein Gähnen – Das sieht müde aus. Lies, was passiert ist.
+- Lösung: Große Augen und hochgezogene Augenbrauen
+- Erklärung: Das Gesicht zeigt, wie das gemeint ist, was du sagst.
+- Link: [../?via=tutor#ko-gesicht](../?via=tutor#ko-gesicht)
 
 ### Aufgabe ko-lage
 
-- Aufgabe: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was tut sie mit ihrem Körper?
+- Aufgabe: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was sollte sie mit ihrem Körper tun?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie schaut in die erste Reihe und antwortet laut. – Die Frage kam von hinten. So spricht sie am Fragenden vorbei.
@@ -115,6 +118,14 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
 - Lösung: Sie schaut das Kind an und dreht sich ihm zu.
 - Erklärung: Blickkontakt heißt nicht starren. Schau nacheinander zu verschiedenen Zuhörern.
 - Link: [../?via=tutor#ko-lage](../?via=tutor#ko-lage)
+
+### Aufgabe ko-start
+
+- Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach eine kurze Pause und schau wieder in die Runde.
+- Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
+- Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
 
 ### Aufgabe ko-fehler
 
@@ -130,24 +141,19 @@ Interaktiv: Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und 
 - Erklärung: Gestik und Mimik sind gut, wenn sie zum Inhalt passen. Sie stören, wenn sie von ihm ablenken.
 - Link: [../?via=tutor#ko-fehler](../?via=tutor#ko-fehler)
 
-### Aufgabe ko-start
-
-- Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach danach eine kurze Pause und schau wieder in die Runde.
-- Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
-- Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
-
 ### Aufgabe ko-spiegel
 
-- Aufgabe: Stell dich vor einen Spiegel, als stündest du vor deiner Klasse (etwa 25 Kinder). Sag den Satz „Heute gibt es Nachtisch“ dreimal: **froh**, **wütend** und **müde**. Zeig das Gefühl mit Stimme, Gesicht und Körper, ohne es zu nennen. Beschreib danach, was sich verändert hat.
+- Aufgabe: Nele hat ihren Hamster vorgestellt und fragt dich: „Was soll ich anders machen?“ Schreib Nele zwei Tipps mit Begründung und eine Sache, die schon passt. Mach danach vor einem Spiegel vor, wie es besser geht.
+- Material:
+  - > Nele sagt: „Ich freue mich so, euch Krümel zu zeigen!“ Dabei hat sie die Arme verschränkt und schaut ernst. Beim Erzählen zeigt sie mit beiden Händen, wie klein sein Häuschen ist. Einmal schaut sie kurz auf ihre Karte und dann wieder in die Klasse. Als Cem etwas fragt, antwortet sie und schaut dabei auf den Boden.
+  - >
+  - > – Beschreibung für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Bei jedem Gefühl habe ich meine Stimme anders klingen lassen. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P2 (Inhalt) Mein Gesicht zeigte jedes Gefühl anders. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
-  - P3 (Inhalt) Auch Haltung oder Hände haben mitgemacht. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
-  - P4 (Inhalt) Ich habe bei jedem Durchgang in den Spiegel geschaut, als wäre er eine Zuhörerin. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
-  - P5 (Form) Ich habe in eigenen Sätzen beschrieben, was sich verändert hat.
-- Musterantwort: **Froh:** helle, schnellere Stimme, Lächeln, offene Hände. **Wütend:** kräftige, abgehackte Stimme, Augenbrauen zusammengezogen, Körper nach vorn. **Müde:** leise, langsam, mit Pausen, hängende Schultern, halb geschlossene Augen.
+  - P1 (Inhalt) Verschränkte Arme und ernstes Gesicht passen nicht zu „Ich freue mich“: lieber lächeln und die Arme lösen. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
+  - P2 (Inhalt) Beim Antworten soll Nele Cem ansehen, sonst fühlt Cem sich nicht gemeint. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
+  - P3 (Inhalt) Als gelungen nenne ich die Hände beim Häuschen oder den Blick zurück in die Klasse. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
+  - P4 (Inhalt) Den kurzen Blick auf die Karte zähle ich nicht als Fehler. Quelle: [/stimme-koerper/koerper/#uebung](../../../stimme-koerper/koerper/#uebung)
+- Musterantwort: „Nele, deine Hände beim Häuschen waren super, da konnte ich es mir vorstellen. Wenn du sagst, dass du dich freust, lächle und nimm die Arme auseinander, sonst glaubt man es dir nicht. Und schau Cem an, wenn du ihm antwortest, dann weiß er, dass du ihn meinst. Dass du kurz auf deine Karte geschaut hast, ist in Ordnung.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ko-spiegel](../?via=tutor#ko-spiegel)

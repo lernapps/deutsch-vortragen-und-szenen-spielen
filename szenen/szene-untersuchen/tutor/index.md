@@ -41,14 +41,16 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Eine Spielszene untersuchen“
 
-Rede und Regieanweisung unterscheiden und erschließen, was die Figuren wollen.
+Aus Rede und Regieanweisungen erschließen, was die Figuren wollen.
+
+Figuren verstehen kannst du. Auf der Bühne erklärt dir aber keine Erzählerin, was jemand fühlt. Du hast nur das,
+was im Text steht. Wenn deine Gruppe beim Schulfest eine Szene spielt, musst du daraus lesen, was deine Figur
+will.
 
 ### Berta will fliegen
 
-Nach dieser Seite kannst du eine **Spielszene** lesen und verstehen, was die Figuren wollen.
-
-Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“. Sie
-will zum Fest im Dorf und bittet eine Gans um Hilfe. Lies die Szene. Überleg dabei: Was will Berta? Was will die Gans?
+Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“.
+Sie will zum Fest im Dorf. Lies die Szene.
 
 > BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
 > GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
@@ -58,29 +60,21 @@ will zum Fest im Dorf und bittet eine Gans um Hilfe. Lies die Szene. Überleg da
 >
 > – Szene für diese App
 
-### So ist eine Spielszene geschrieben
+- Aufgabe `su-fund` (unten)
+
+### Rede und Klammer zusammen lesen
 
 - **Regieanweisung**: Der Teil in Klammern. Er sagt, wie jemand spricht oder was er tut, und wird nicht vorgelesen.
 
-Die drei Bausteine:
-- Baustein | Woran du ihn erkennst | Sprichst du ihn?
-- Rollenname | in Großbuchstaben mit Doppelpunkt | nein
-- Regieanweisung | in Klammern | nein, du tust es
-- Rede | alles andere | ja
+Bertas Angst stand nicht in dem, was sie sagt, sondern in dem, was sie tut. Eine Spielszene hat drei Teile. Der
+Rollenname in Großbuchstaben zeigt, wer dran ist. Die **Regieanweisung** in Klammern spielst du, ohne sie
+auszusprechen. Alles andere ist die Rede, und nur die sprichst du. Was eine Figur will, ergibt sich aus Rede
+und Klammer zusammen: „(lacht) Eine Kuh mit Flügeln?“ ist Spott. Ein einzelnes Wort reicht dafür nicht.
+Manchmal sagt eine Figur sogar das Gegenteil von dem, was sie tut.
 
-**Merke: Typischer Fehler**
+**Merke: Was eine Figur will, liest du aus Rede und Klammer zusammen.**
 
-Regieanweisungen liest man nicht laut vor. „(lacht)“ heißt: Du lachst, du sagst nicht „lacht“.
-
-**Beispiel: Absicht erschließen**
-
-„GANS: (lacht) Eine Kuh mit Flügeln?“ Aus dem Lachen und der Frage schließt du: Die Gans will Berta
-**verspotten**. Ohne die Regieanweisung wäre das schwerer zu erkennen.
-
-**So nicht:** „Flügel“ kommt vor, also will die Gans vom Fliegen erzählen. Ein einzelnes Wort reicht nicht:
-Lies die ganze Zeile mit Klammer.
-
-### Übungen
+### Die Szene entschlüsseln
 
 - Aufgabe `su-bausteine` (unten)
 
@@ -90,9 +84,21 @@ Lies die ganze Zeile mit Klammer.
 
 - Aufgabe `su-fehlt` (unten)
 
-### Jetzt du
+### Will Sam mit?
 
 - Aufgabe `su-erklaeren` (unten)
+
+### Aufgabe su-fund
+
+- Aufgabe: Berta zittert bei „So hoch war ich noch nie.“ Welche Klammer würde aus denselben Wörtern Stolz machen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ (reckt den Hals und strahlt) – Wer sich groß macht und strahlt, freut sich über die Höhe.
+  - ✗ (hält sich mit aller Kraft fest) – Wer sich festklammert, fürchtet zu fallen.
+  - ✗ (kneift beide Augen fest zu) – Wer die Augen zukneift, will die Höhe nicht sehen.
+- Lösung: (reckt den Hals und strahlt)
+- Erklärung: Dieselben Wörter bekommen erst durch die Klammer ihren Sinn.
+- Link: [../?via=tutor#su-fund](../?via=tutor#su-fund)
 
 ### Aufgabe su-bausteine
 
@@ -198,21 +204,30 @@ Lies die ganze Zeile mit Klammer.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein längerer Satz, damit die Gans mehr sagen kann – Mehr Wörter helfen nicht, solange man nicht weiß, wie sie klingen.
-  - ✓ Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“ – Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
-  - ✗ Ein zweiter Rollenname vor derselben Rede – Wer spricht, steht schon da. Offen ist, wie die Gans es meint.
-- Lösung: Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“
+  - ✓ Eine Klammer wie „(seufzt)“ oder „(strahlt)“ – Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
+  - ✗ Ein Ausrufezeichen am Ende der Rede – Das macht die Rede nur lauter. Ob die Gans sich freut oder ärgert, bleibt offen.
+- Lösung: Eine Klammer wie „(seufzt)“ oder „(strahlt)“
 - Erklärung: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
 - Link: [../?via=tutor#su-fehlt](../?via=tutor#su-fehlt)
 
 ### Aufgabe su-erklaeren
 
-- Aufgabe: Wähle Berta oder die Gans. Schreib auf, was diese Figur in der Szene will, und belege es mit zwei Zeilen aus der Szene, einmal mit der Rede, einmal mit der Regieanweisung.
+- Aufgabe: Mira soll Sam spielen und sagt: „Sam hat doch gar keine Lust. Ich spiele Sam die ganze Zeit gelangweilt.“ Schreib Mira, was Sam in Wirklichkeit will. Belege es mit zwei Stellen aus der Szene.
+- Material:
+  - > OLE: (wickelt die Schnur auf) Ich gehe jetzt auf die Wiese und lasse den Drachen steigen.\
+  - > SAM: (schaut nicht vom Buch auf) Mach doch. Ist mir egal.\
+  - > OLE: (zögert) Allein reißt er mir bestimmt wieder ab.\
+  - > SAM: (klappt das Buch zu, bleibt aber sitzen) Drachen sind was für Kleine.\
+  - > OLE: (geht langsam zur Tür) Na dann.\
+  - > SAM: (springt auf, greift nach der Jacke) Warte! Ohne mich stürzt er ja doch ab.
+  - >
+  - > – Szene für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe gesagt, was die Figur will. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
-  - P2 (Inhalt) Ich habe eine Stelle aus der Rede genannt. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
-  - P3 (Inhalt) Ich habe eine Regieanweisung genannt und erklärt, was sie zeigt. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
-  - P4 (Form) Ich habe ganze Sätze geschrieben.
-- Musterantwort: Berta will trotz allem zum Fest. Das zeigt ihre Rede „Ich fliege trotzdem zum Fest“. Auch „(stampft)“ zeigt, dass sie sich nicht abhalten lässt.
+  - P1 (Inhalt) Sam will mit auf die Wiese, auch wenn Sam so tut, als wäre es egal. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
+  - P2 (Inhalt) Ein Beleg ist „klappt das Buch zu“: Sam liest nicht weiter, weil Ole wichtiger ist. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
+  - P3 (Inhalt) Ein Beleg ist „springt auf, greift nach der Jacke“ mit „Warte!“: Sam will nicht zurückbleiben. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
+  - P4 (Inhalt) „Ist mir egal“ ist nicht wörtlich gemeint: Die Klammern und das Ende zeigen etwas anderes. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
+- Musterantwort: „Mira, Sam will mit, gibt es aber erst nicht zu. Als Ole sagt, allein reiße ihm der Drachen ab, klappt Sam das Buch zu und liest nicht mehr. Und als Ole zur Tür geht, springt Sam auf, greift nach der Jacke und ruft ‚Warte!‘. Darum ist ‚Ist mir egal‘ nur so gesagt. Spiel also nicht die ganze Zeit gelangweilt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#su-erklaeren](../?via=tutor#su-erklaeren)

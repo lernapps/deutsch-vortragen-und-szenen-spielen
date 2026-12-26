@@ -43,75 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Rolle mit passender Stimme, Mimik, Gestik und Haltung spielen.
 
-### Dieselben Wörter, andere Figur
+Du hast herausgefunden, was eine Figur will. Deine Zuschauer können aber keine Klammern lesen. Sie sehen und hören
+nur dich. Damit sie beim Schulfest verstehen, was los ist, müssen Stimme und Körper den Wunsch deiner Figur
+zeigen.
 
-Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
+### Bilder ohne Worte
 
-Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
-Szene „Berta will fliegen“: Gleich spielst du diese oder eine andere kurze Szene.
+- Aufgabe `sp-standbild` (unten)
 
-> BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
-> GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
-> BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!\
-> GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin.\
-> BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.
->
-> – Szene für diese App
-
-### So spielst du eine Rolle
-
-Vom Wunsch zum Spiel:
-- Die Figur will | So klingt und sieht das aus
-- Hilfe haben | leiser, zum anderen gedreht, offene Hände
-- Jemanden verspotten | lauter, Kinn hoch, Lachen
-- Sich durchsetzen | kräftig, fester Stand, stampfen oder zeigen
-- Angst verbergen | leise, Schultern hoch, ein festes Lächeln
+### Den Wunsch sichtbar machen
 
 - **Standbild**: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+Du hast vier Beziehungen erkannt, ohne ein Wort zu hören. So viel erzählen Höhe, Abstand, Blick und Hände. Ein
+solches **Standbild** hilft dir auch beim Proben. Beim Spielen fragst du zuerst, was deine Figur will. Wer Hilfe
+will, dreht sich dem anderen zu und spricht eher leise, wer sich durchsetzen will, steht fest und spricht
+kräftig. Will eine Figur ein Gefühl verbergen, dürfen Gesicht und Körper sich widersprechen: ein festes
+Lächeln und hochgezogene Schultern. Und spiel zum Publikum: Auch wenn du mit jemandem auf der Bühne sprichst,
+soll man dein Gesicht sehen.
 
-**So klappt es:** Berta will Hilfe. Sie dreht sich zur Gans, öffnet die Hände und bittet leise.
+**Merke: Gib dem Wunsch deiner Figur Stimme, Gesicht und Körper, so dass das Publikum es mitbekommt.**
 
-**So nicht:** Sie sagt die Bitte auf wie ein Gedicht, die Arme hängen, der Blick geht zum Boden.
-
-**Merke: Typischer Fehler**
-
-Spiel zum Publikum: Auch wenn du mit der Gans sprichst, soll man dein Gesicht sehen.
-
-### Übungen
-
-- Aufgabe `sp-stimme` (unten)
-
-- Aufgabe `sp-standbild` (unten)
+### Spiel wählen und begründen
 
 - Aufgabe `sp-publikum` (unten)
 
 - Aufgabe `sp-stellen` (unten)
 
-### Jetzt spielst du
+- Aufgabe `sp-stimme` (unten)
+
+### Du führst Regie
 
 - Aufgabe `sp-spiel` (unten)
 
 Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passen Stimme, Mimik und Gestik zu meiner Rolle und zu dem, was die Figur will?
 
-### Aufgabe sp-stimme
-
-- Aufgabe: In einer neuen Szene sagt Berta: „Mir ist gar nicht kalt.“ Sie friert, will es aber vor der Gans verbergen. Wie spielst du das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Laut und munter, und dabei reibt sie sich beide Arme – Die Stimme tut fröhlich, aber das Reiben verrät das Frieren ganz offen.
-  - ✓ Leise, mit festem Lächeln und hochgezogenen Schultern – Das Lächeln soll verbergen, die Schultern und die leise Stimme verraten das Frieren.
-  - ✗ Leise, mit den Armen um den Bauch und klappernden Zähnen – Damit zeigt sie offen, dass sie friert. Sie will es aber verbergen.
-- Lösung: Leise, mit festem Lächeln und hochgezogenen Schultern
-- Erklärung: Stimme, Gesicht und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
-- Link: [../?via=tutor#sp-stimme](../?via=tutor#sp-stimme)
-
 ### Aufgabe sp-standbild
 
-- Aufgabe: Welches Standbild zeigt welche Beziehung?
+- Aufgabe: Niemand sagt ein Wort. Welche Beschreibung eines eingefrorenen Bildes passt zu welcher Beziehung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg. – Sie bittet, er will nicht helfen.; Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung. – Sie halten zusammen.; Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht. – Er beschuldigt, sie schämt sich.; Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt. – Sie haben sich vermisst.
+- Lösung: Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg. – Eine bittet, eine will nicht.; Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung. – Beide halten zusammen.; Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht. – Eine klagt an, eine schämt sich.; Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt. – Beide haben sich vermisst.
 - Erklärung: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
 - Link: [../?via=tutor#sp-standbild](../?via=tutor#sp-standbild)
 
@@ -121,7 +92,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sich so drehen, dass man sein Gesicht sieht – Lachen und Flügel wirken nur, wenn die Zuschauer sie sehen.
-  - ✗ Leiser lachen, damit Berta zu Wort kommt – Das laute Lachen passt zum Spott. Das Problem ist, dass man ihn von hinten sieht.
+  - ✗ Leiser lachen, damit Berta zu Wort kommt – Das laute Lachen passt zum Spott. Stell dir vor, wo das Publikum sitzt und was es sieht.
   - ✗ Die Arme hängen lassen, damit nichts ablenkt – Die Flügel passen zur Gans. Sie helfen beim Verstehen.
 - Lösung: Sich so drehen, dass man sein Gesicht sieht
 - Erklärung: Spiel zum Publikum, auch wenn du mit einer Figur sprichst.
@@ -140,17 +111,38 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BAUER: (ruft) Gib mir den Hut! - GANS: (schaut sich um) Welchen Hut meinst du? - BAUER: (seufzt, sehr müde) Den auf deinem Kopf. - GANS: (flüstert) Oh. Den habe ich ganz vergessen. → Lösung: So passt es - BAUER: (ruft) Gib mir den Hut!: lauter - GANS: (schaut sich um) Welchen Hut meinst du?: wie sonst - BAUER: (seufzt, sehr müde) Den auf deinem Kopf.: langsamer oder leiser - GANS: (flüstert) Oh. Den habe ich ganz vergessen.: leiser
   - Nr. 2: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - MIA: (liest den Fahrplan) Der Bus kommt um acht. - TOM: (springt auf, erschrocken) Es ist schon acht! - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich. - TOM: (ruft, rennt los) Da hinten fährt er! → Lösung: So passt es - MIA: (liest den Fahrplan) Der Bus kommt um acht.: wie sonst - TOM: (springt auf, erschrocken) Es ist schon acht!: lauter oder schneller - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.: langsamer oder leiser - TOM: (ruft, rennt los) Da hinten fährt er!: lauter oder schneller
-  - Nr. 3: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt? - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache! - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin! - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie. → Lösung: So passt es - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.: langsamer oder leiser
+  - Nr. 3: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt? - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache! - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin! - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie. → Lösung: So passt es - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter oder wie sonst - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.: langsamer oder leiser
+
+### Aufgabe sp-stimme
+
+- Aufgabe: In einer neuen Szene steht Berta auf einem Dach und sagt: „Das ist doch gar nicht hoch.“ Sie hat Angst, will aber mutig wirken. Wie spielst du das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Laut, Kinn hoch, die Hand fest am Schornstein – Stimme und Kinn sollen mutig wirken, die Hand verrät die Angst.
+  - ✗ Leise, Knie weich, die Hand fest am Schornstein – So zeigt Berta die Angst ganz offen. Sie will sie aber verbergen.
+  - ✗ Laut, Kinn hoch, die Arme locker und weit offen – So wirkt Berta wirklich mutig. Von der Angst merkt niemand etwas.
+- Lösung: Laut, Kinn hoch, die Hand fest am Schornstein
+- Erklärung: Stimme und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
+- Link: [../?via=tutor#sp-stimme](../?via=tutor#sp-stimme)
 
 ### Aufgabe sp-spiel
 
-- Aufgabe: Sprich die Szene mit jemandem, oder sprich beide Rollen nacheinander vor dem Spiegel. Baut zuerst ein Standbild zum Anfang. Schreib danach auf, was du mit Stimme und Körper gemacht hast und warum.
+- Aufgabe: Mira spielt Sam, und du führst Regie, das heißt: Du sagst Mira, wie sie spielen soll. Schreib für Sams drei Zeilen auf, wie Mira spricht und was ihr Körper dabei tut. Beschreib danach ein Standbild für den letzten Augenblick. Probiert es dann aus oder spiel es vor einem Spiegel.
+- Material:
+  - > OLE: (wickelt die Schnur auf) Ich gehe jetzt auf die Wiese und lasse den Drachen steigen.\
+  - > SAM: (schaut nicht vom Buch auf) Mach doch. Ist mir egal.\
+  - > OLE: (zögert) Allein reißt er mir bestimmt wieder ab.\
+  - > SAM: (klappt das Buch zu, bleibt aber sitzen) Drachen sind was für Kleine.\
+  - > OLE: (geht langsam zur Tür) Na dann.\
+  - > SAM: (springt auf, greift nach der Jacke) Warte! Ohne mich stürzt er ja doch ab.
+  - >
+  - > – Szene für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Stimme passte zu dem, was die Figur will. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
-  - P2 (Inhalt) Gesicht und Körper haben mitgespielt. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
-  - P3 (Inhalt) Ich habe zum Publikum gespielt. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
-  - P4 (Form) Ich habe mein Spiel begründet.
-- Musterantwort: Berta bat leise und drehte sich zur Gans. Beim Stampfen stand sie fest. Die Gans lachte laut mit hohem Kinn. Im Standbild kniete Berta, die Gans stand mit verschränkten Flügeln daneben, so sieht man, wer etwas will.
+  - P1 (Inhalt) Zeile 1 („Ist mir egal“): beiläufig und ohne Ole anzusehen, weil Sam gleichgültig wirken will. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
+  - P2 (Inhalt) Zeile 2 („Drachen sind was für Kleine“): Buch zu, aber sitzen bleiben. Ein Blick zu Ole oder betontes Wegschauen verrät das Interesse. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
+  - P3 (Inhalt) Zeile 3 („Warte!“): lauter und schneller, beim Aufspringen, das Gesicht zum Publikum sichtbar. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
+  - P4 (Inhalt) Im Standbild streckt Sam sich zu Ole oder zur Tür, mit der Jacke in der Hand: Man sieht, dass Sam mitwill. Quelle: [/szenen/szene-spielen/#regel](../../../szenen/szene-spielen/#regel)
+- Musterantwort: Zeile 1: leise dahingesagt, Augen im Buch, denn Sam will gleichgültig wirken. Zeile 2: Buch laut zuklappen, sitzen bleiben, kurz zu Ole schielen. Zeile 3: aufspringen, laut und schnell „Warte!“, Gesicht halb zum Publikum. Standbild: Ole an der Tür, die Hand an der Klinke, schaut zurück. Sam mitten im Schritt, die Jacke erst an einem Arm, die freie Hand nach Ole ausgestreckt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sp-spiel](../?via=tutor#sp-spiel)

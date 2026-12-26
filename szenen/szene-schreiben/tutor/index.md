@@ -43,40 +43,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus einer Erzählung eine Spielszene machen und selbst eine schreiben.
 
-### Von der Geschichte zur Bühne
+Bisher hast du Szenen gespielt, die schon fertig waren. Nun hast du selbst eine Geschichte im Kopf und willst sie
+mit anderen aufführen. In einer Geschichte erzählt jemand, wer was sagt. Auf der Bühne gibt es diese Stimme nicht,
+also musst du die Geschichte umschreiben.
 
-Nach dieser Seite kannst du eine eigene **Spielszene** schreiben.
+### Wo ist die Erzählerin?
 
-In einer Geschichte steht: „Die Gans lachte: ‚Eine Kuh mit Flügeln?‘“ Auf der Bühne gibt es keine Erzählerin,
-die sagt, wer lacht. Wie weiß dann jeder, wer spricht?
+- Aufgabe `ss-fund` (unten)
 
-### So wird aus Erzählen Spielen
+### Aus Erzählen wird Spielen
 
-Für deine Szene gehst du wieder den Schreibfahrplan ab: Ziel, Plan,
-Schreiben, Überarbeiten.
+Die Erzählerin ist nicht verschwunden, ihre Auskünfte sind nur umgezogen. Wer spricht, steht als Rollenname vor
+der Zeile. Was jemand tut oder wie jemand klingt, kommt in die Klammer: aus „sagte sie ängstlich“ wird
+„(ängstlich)“, und „sagte“ fällt weg, weil man das Sprechen ja hört. Die Anführungszeichen braucht die Rede
+nicht mehr. In der Klammer steht, was gerade geschieht: „(lacht)“, nicht „lachte“. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
+hört: eine Handlung oder einen Satz. Beim Schreiben gehst du wieder den
+Schreibfahrplan ab.
 
-Was aus den Teilen wird:
-- In der Geschichte | Im Spieltext
-- die Gans lachte | GANS: (lacht)
-- „Eine Kuh mit Flügeln?“ | Eine Kuh mit Flügeln?
-- sagte, fragte, antwortete | fällt weg
-- rief, flüsterte | (ruft), (flüstert)
-- traurig, mit gesenktem Kopf | (traurig, senkt den Kopf)
+**Merke: Was die Figur sagt, ist Rede. Was sie tut und wie sie klingt, steht in der Klammer.**
 
-**Beispiel: Beispiel und Gegenbeispiel**
-
-Aus „‚Ich fliege heim‘, sagte die Gans und schüttelte die Flügel.“ wird:
-
-**So klappt es:** GANS: (schüttelt die Flügel) Ich fliege heim.
-
-**So nicht:** Die Gans sagte: „Ich fliege heim.“ Das ist immer noch Erzählung.
-
-**Merke: Typischer Fehler**
-
-Sagt die Geschichte, wie jemand spricht („ängstlich“, „wütend“), dann gehört das in die Regieanweisung.
-Sonst geht es verloren.
-
-### Übungen
+### Umbauen und prüfen
 
 - Aufgabe `ss-zeichen` (unten)
 
@@ -84,9 +70,11 @@ Sonst geht es verloren.
 
 - Aufgabe `ss-fahrplan` (unten)
 
+- Aufgabe `ss-gefuehl` (unten)
+
 - Aufgabe `ss-fehler` (unten)
 
-### Schreib deine Szene
+### Die Taschenlampe
 
 - Aufgabe `ss-schreiben` (unten)
 
@@ -94,6 +82,18 @@ Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und 
 Nimm deinen Feedback-Bogen mit zu deinem nächsten Auftritt.
 
 Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonung und Pausen. 3. Stichwortzettel und Plakat. 4. Erst Gelungenes, dann Tipp. 5. Beispiel aus dem Buch. 6. Stimme, Mimik und Gestik zur Rolle.
+
+### Aufgabe ss-fund
+
+- Aufgabe: Was ist in der Szene aus „Die Gans lachte“ geworden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aufgeteilt in Rollenname und Klammer – „Die Gans“ steht als Name vorn, „lachte“ als „(lacht)“ in der Klammer.
+  - ✗ Gestrichen, weil man es nicht braucht – Such in der Szene noch einmal nach der Gans und nach dem Lachen.
+  - ✗ In die Rede der Figur hineingezogen – Die Rede ist in beiden Fassungen gleich. Sieh dir an, was davor steht.
+- Lösung: Aufgeteilt in Rollenname und Klammer
+- Erklärung: Was die Erzählerin sagt, muss man auf der Bühne sehen oder am Namen erkennen.
+- Link: [../?via=tutor#ss-fund](../?via=tutor#ss-fund)
 
 ### Aufgabe ss-zeichen
 
@@ -104,7 +104,7 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - ✓ BAUER: (ruft) Gib mir den Hut! – Name, die Art in Klammern, dann die Rede ohne Anführungszeichen.
   - ✗ BAUER: ruft, gib mir den Hut! – „ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit.
 - Lösung: BAUER: (ruft) Gib mir den Hut!
-- Erklärung: Name, Regie, Rede.
+- Erklärung: Name, Klammer, Rede.
 - Link: [../?via=tutor#ss-zeichen](../?via=tutor#ss-zeichen)
 
 ### Aufgabe ss-zeile
@@ -179,10 +179,19 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - Nr. 44: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → Lösung: - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan
   - Nr. 45: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich setze Regieanweisungen in Klammern dazu.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben
   - Nr. 46: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → Lösung: - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan
-  - Nr. 47: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat
-  - Nr. 48: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ → Lösung: - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan
-  - Nr. 49: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → Lösung: - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten
-- Hier stehen die Nummern 1 bis 49 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe ss-gefuehl
+
+- Aufgabe: Die Geschichte sagt: „Die Gans schämte sich.“ Welche Spielzeile zeigt das auf der Bühne?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ GANS: (schaut zu Boden) Schon gut. – Den gesenkten Blick und die knappe Antwort kann das Publikum sehen und hören.
+  - ✗ GANS: (schämt sich sehr) Schon gut. – Die Klammer wiederholt nur das Gefühl. Wer spielt, weiß noch nicht, was zu tun ist.
+  - ✗ GANS: Ich schäme mich, denkt sie. – „denkt sie“ ist noch Erzählung und würde laut mitgesprochen.
+- Lösung: GANS: (schaut zu Boden) Schon gut.
+- Erklärung: Ein Gefühl wird zu etwas, das man sehen oder hören kann.
+- Link: [../?via=tutor#ss-gefuehl](../?via=tutor#ss-gefuehl)
 
 ### Aufgabe ss-fehler
 
@@ -192,20 +201,25 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - ✗ HUND: (bellt) Da ist jemand an der Tür! – Name, Regie in Klammern, Rede. Hier stimmt alles.
   - ✓ KATZE: Ich schaue nach, sagt sie leise. – „sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit.
   - ✗ HUND: (versteckt sich) Geh du zuerst. – Auch eine Handlung darf in der Regieanweisung stehen.
-  - ✓ Die Katze öffnet die Tür. – Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+  - ✓ Die Katze öffnet die Tür. – Das ist eine Handlung. Richtig wäre: KATZE: (öffnet die Tür)
 - Lösung: KATZE: Ich schaue nach, sagt sie leise.; Die Katze öffnet die Tür.
 - Erklärung: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
 - Link: [../?via=tutor#ss-fehler](../?via=tutor#ss-fehler)
 
 ### Aufgabe ss-schreiben
 
-- Aufgabe: Schreib eine kurze Spielszene für zwei Figuren, sechs bis zehn Zeilen. Eine Figur will etwas, die andere will etwas anderes. Spiel sie danach einmal zur Probe.
+- Aufgabe: Zwei aus deiner Klasse wollen diese Geschichte spielen. Schreib sie in eine Szene mit fünf bis acht Zeilen um. Die Zuschauer sollen merken, dass Nuri sich fürchtet, ohne dass es jemand erzählt.
+- Material:
+  - > Am Abend stand Nuri vor dem Zimmer seiner großen Schwester. „Leihst du mir deine Taschenlampe?“, fragte er leise. Elif schüttelte den Kopf. „Die brauche ich selbst“, brummte sie. Nuri traute sich nicht zu sagen, dass es im Flur dunkel war und er sich fürchtete. Er knetete seinen Schlafanzug und blieb einfach stehen.
+  - >
+  - > – Geschichte für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vor jeder Rede steht ein Rollenname. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
-  - P2 (Inhalt) Regieanweisungen stehen in Klammern und sagen, wie jemand spricht oder was er tut. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
-  - P3 (Inhalt) Man versteht, was jede Figur will. Quelle: [/szenen/szene-untersuchen/#regel](../../../szenen/szene-untersuchen/#regel)
-  - P4 (Form) Die Rede steht ohne Anführungszeichen.
-- Musterantwort: HUND: (zieht an der Leine) Komm, wir gehen in den Park!\ KATZE: (gähnt) Ich schlafe gerade so schön.\ HUND: (bettelt) Dort gibt es Eichhörnchen!\ KATZE: (öffnet ein Auge) Wie viele?\ HUND: Mindestens drei.\ KATZE: (steht langsam auf) Na gut. Aber du trägst mich.
+  - P1 (Inhalt) Vor jeder Rede steht NURI oder ELIF, und „fragte er“ und „brummte sie“ sind weg. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
+  - P2 (Inhalt) „leise“, das Brummen und das Kopfschütteln stehen in Klammern. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
+  - P3 (Inhalt) Nuris Angst sieht oder hört man, etwa an einem Blick in den dunklen Flur oder am Kneten. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
+  - P4 (Inhalt) Kein Satz erzählt „Nuri traute sich nicht“: Daraus ist eine Handlung oder Rede geworden. Quelle: [/szenen/szene-schreiben/#regel](../../../szenen/szene-schreiben/#regel)
+  - P5 (Form) Meine Szene hat fünf bis acht Zeilen.
+- Musterantwort: NURI: (leise) Leihst du mir deine Taschenlampe?\ ELIF: (schüttelt den Kopf, brummt) Die brauche ich selbst.\ NURI: (schaut in den dunklen Flur, knetet seinen Schlafanzug)\ ELIF: Ist noch was?\ NURI: (bleibt stehen) Der Flur ist heute so lang.\ ELIF: (seufzt, steht auf) Na komm. Ich leuchte dir.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ss-schreiben](../?via=tutor#ss-schreiben)

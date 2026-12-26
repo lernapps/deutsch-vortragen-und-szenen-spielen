@@ -43,38 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit Stichwörtern frei sprechen und ein Plakat machen, das beim Zuhören hilft.
 
-### Spickzettel für freies Sprechen
+Dein Plan steht. Was nimmst du nun mit nach vorn? Liest du alles von einem Blatt ab, schaust du kaum hoch, und
+deine Klasse merkt das sofort. Ein **Stichwortzettel** hilft dir, frei zu sprechen, und ein **Plakat** hilft den
+anderen beim Zuhören.
 
-Nach dieser Seite kannst du mit einem **Stichwortzettel** frei sprechen und ein **Plakat** machen, das beim
-Zuhören hilft.
+### Zwei Karten
 
-Stell dir vor, du liest einen ganzen Text ab: Du schaust nie auf, und wer die Zeile verliert, ist verloren.
-Mit Stichwörtern erzählst du in eigenen Sätzen.
+- Aufgabe `zp-fund` (unten)
 
-### So machst du Zettel und Plakat
+### Was auf den Zettel und was aufs Plakat gehört
 
 - **Stichwort**: Ein wichtiges Wort oder eine kurze Wortgruppe, die dich an einen ganzen Gedanken erinnert.
 
-Zettel und Plakat:
-- Stichwortzettel | Plakat
-- Für dich | Für die Zuhörer
-- Stichwörter und Zahlen, keine Sätze | wenige Wörter in großer Schrift
-- Karte nummeriert, in der Reihenfolge des Vortrags | Überschrift, ein passendes Bild, geordnet
+Karte B ist schneller, weil du sie mit einem Blick erfasst. Deshalb schreibst du auf deine Karten nur
+Stichwörter und Zahlen, groß, und nummerierst sie in der Reihenfolge des Vortrags. Das Plakat ist dagegen für
+die anderen da. Sie sollen dir zuhören, nicht lesen. Darum bekommt es eine Überschrift, wenige Wörter in großer
+Schrift und ein Bild, das zum Thema passt, alles geordnet. Beim Sprechen stehst du neben dem Plakat, zeigst
+darauf und schaust in die Klasse.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+**Merke: Auf den Zettel nur, was dich erinnert. Aufs Plakat nur, was man beim Zuhören erfasst.**
 
-Du willst sagen: „Der Igel hat etwa sechstausend Stacheln, die ihn vor Feinden schützen.“
-
-**So klappt es:** Auf der Karte steht „6000 Stacheln, Schutz“.
-
-**So nicht:** Auf der Karte steht der ganze Satz. Dann liest du ihn ab.
-
-**Merke: Typischer Fehler**
-
-Ein volles Plakat liest jeder, statt dir zuzuhören. Probier es aus drei Metern: Was du nicht erkennst,
-lass weg oder mach es größer.
-
-### Übungen
+### Kürzen und prüfen
 
 - Aufgabe `zp-stichwort` (unten)
 
@@ -84,17 +73,33 @@ lass weg oder mach es größer.
 
 - Aufgabe `zp-vortragen` (unten)
 
-### Jetzt hältst du den Vortrag
+- Aufgabe `zp-zahl` (unten)
+
+### Jannis braucht Hilfe
 
 - Aufgabe `zp-halten` (unten)
 
+Jetzt bist du dran. Mach Karten und Plakat für den Schulgarten-Vortrag oder ein eigenes Thema und halte ihn vor jemandem, im Stehen.
+
 Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? 3. Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? Frage 3 ist neu.
+
+### Aufgabe zp-fund
+
+- Aufgabe: Du schaust beim Vortrag in die Klasse und dann wieder auf deine Karte. Mit welcher Karte findest du schneller weiter?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Mit B, ein kurzer Blick reicht aus. – Zahl und Stichwort erinnern dich. Den Satz bildest du selbst und schaust dabei hoch.
+  - ✗ Mit A, dort steht jedes Wort schon da. – Du musst die Stelle im Satz erst wiederfinden, und dann liest du ihn ab.
+  - ✗ Mit beiden, es steht ja dasselbe drauf. – Der Inhalt ist gleich. Vergleiche, wie lange dein Auge auf jeder Karte braucht.
+- Lösung: Mit B, ein kurzer Blick reicht aus.
+- Erklärung: Ein Zettel soll dich erinnern, nicht für dich reden.
+- Link: [../?via=tutor#zp-fund](../?via=tutor#zp-fund)
 
 ### Aufgabe zp-stichwort
 
 - Aufgabe: Dein Vortrag ist über den Igel. Welches Stichwort erinnert dich an welchen Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen. – Winterschlaf; Sobald es dunkel ist, geht er los und sucht etwas zu fressen. – nachts: Futtersuche; Kein Fuchs beißt gern in so ein Fell hinein. – Stacheln: Schutz; Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball. – Gefahr: einrollen
+- Lösung: Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen. – Winterschlaf; Sobald es dunkel ist, geht er los und sucht etwas zu fressen. – nachts: Futtersuche; Kein Fuchs beißt gern in so ein Stachelkleid. – Stacheln: Schutz; Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball. – Gefahr: einrollen
 - Erklärung: Ein Stichwort trägt den Kern. Den Satz bildest du beim Sprechen selbst.
 - Link: [../?via=tutor#zp-stichwort](../?via=tutor#zp-stichwort)
 
@@ -199,15 +204,29 @@ Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langs
 - Erklärung: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
 - Link: [../?via=tutor#zp-vortragen](../?via=tutor#zp-vortragen)
 
+### Aufgabe zp-zahl
+
+- Aufgabe: Auf Mias Karte steht „Stacheln: Schutz“. Beim Proben fällt ihr die Zahl 6000 nie ein. Was ändert sie?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie schreibt „6000“ mit auf die Karte. – Zahlen, die man leicht vergisst, gehören auf den Zettel.
+  - ✗ Sie schreibt den ganzen Satz mit der Zahl auf. – Dann liest sie ab. Was genau fehlt ihr denn?
+  - ✗ Sie schreibt die Zahl klein aufs Plakat. – Dann muss sie sich umdrehen und suchen. Wem soll der Zettel helfen?
+- Lösung: Sie schreibt „6000“ mit auf die Karte.
+- Erklärung: Auf die Karte kommt genau das, woran du dich sonst nicht erinnerst.
+- Link: [../?via=tutor#zp-zahl](../?via=tutor#zp-zahl)
+
 ### Aufgabe zp-halten
 
-- Aufgabe: Schreib zu deinem Plan drei nummerierte Karten mit Stichwörtern. Mach ein Plakat auf einem Blatt. Halte dann den Vortrag vor jemandem, etwa drei Minuten lang, im Stehen. Schreib danach auf, was gut ging und was nicht.
+- Aufgabe: Jannis hält morgen einen Vortrag über sein Aquarium. Schreib ihm neue Karten und beschreib ein besseres Plakat. Erklär ihm bei jeder Änderung, warum.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Auf meinen Karten stehen nur Stichwörter und Zahlen, nummeriert. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
-  - P2 (Inhalt) Mein Plakat hat Überschrift, große Schrift, wenig Text und ein passendes Bild. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
-  - P3 (Inhalt) Ich habe beim Sprechen meine Zuhörer angeschaut und nicht vom Zettel abgelesen. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
-  - P4 (Form) Ich habe aufgeschrieben, was gut ging und was nicht.
-- Musterantwort: Karte 1: „Wer schläft bis April? Igel!“ Karte 2: „Speck, Nest, Winterschlaf“. Karte 3: „Kurz: Speck, Nest, Schlaf. Danke!“ Plakat: Überschrift „Der Igel im Winter“, großes Bild eines Igels, darunter „Speck, Nest, Schlaf“. Gut ging: Ich habe aufgeschaut. Nicht so gut: Am Anfang war ich zu schnell.
+  - P1 (Inhalt) Auf Jannis' Karten stehen nur Stichwörter und Zahlen, etwa „60 Liter“, „8 Fische“, „abends füttern“, damit Jannis hochschauen kann. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
+  - P2 (Inhalt) Das Plakat bekommt eine Überschrift, an der man das Aquarium erkennt. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
+  - P3 (Inhalt) Die kleinen Sätze kommen vom Plakat, dafür wenige Wörter in großer Schrift, weil die Klasse zuhören soll. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
+  - P4 (Inhalt) Das Strandfoto wird durch ein Bild vom Aquarium oder von Fischen ersetzt. Quelle: [/kurzvortrag/zettel-und-plakat/#regel](../../../kurzvortrag/zettel-und-plakat/#regel)
+- Musterantwort: Karte 1: „2 Jahre Aquarium, 60 Liter“. Karte 2: „8 Fische, abends füttern, vorsichtig“. Plakat: „Mein Aquarium“, ein großes Foto davon, darunter „60 Liter, 8 Fische“. So kannst du beim Sprechen hochschauen, und die Klasse hört dir zu, statt kleine Sätze zu lesen. Die Überschrift zeigt sofort, worum es geht. Das Strandfoto hat nichts mit den Fischen zu tun.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zp-halten](../?via=tutor#zp-halten)

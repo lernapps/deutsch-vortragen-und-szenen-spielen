@@ -41,16 +41,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ein Gedicht auswendig“
 
-„Die drei Spatzen“ Schritt für Schritt lernen und so vortragen, dass man sie vor sich sieht.
+„Die drei Spatzen“ an Bildern und Reimen lernen und so vortragen, dass man sie vor sich sieht.
+
+Mit einer Partitur liest du gut vor, aber das Blatt bleibt in deiner Hand. Kannst du einen Text auswendig, sind
+Augen und Hände frei: Du kannst deine Oma ansehen, wenn du ihr zum Geburtstag ein Gedicht sagst.
 
 ### Drei Spatzen im Winter
 
-Nach dieser Seite kannst du ein Gedicht **auswendig** vortragen.
-
 Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
-
-„Hats niemand nicht“ heißt: Niemand hat es so warm wie Hans. So redet man in manchen Gegenden, mit zwei
-Verneinungen, „niemand“ und „nicht“. „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen.
 
 > In einem leeren Haselstrauch\
 > da sitzen drei Spatzen, Bauch an Bauch.
@@ -69,29 +67,27 @@ Verneinungen, „niemand“ und „nicht“. „Ihrer Herzlein Gepoch“ ist das
 >
 > – Christian Morgenstern, Die drei Spatzen, in: Klein Irmchen, 1921
 
-### So lernst du auswendig
+- Aufgabe `ge-reim` (unten)
 
-In Stufen vom Lesen zum Aufsagen:
-- Stufe | Das tust du
-- 1. Bild | Stell dir jede Strophe wie ein Bild vor: Strauch, Sitzplätze, Schnee, Zusammenrücken, Herzklopfen.
-- 2. Reim | Merk dir die Reimpaare, zum Beispiel „Franz“ und „Hans“.
-- 3. Vers für Vers | Deck einen Vers zu und sag ihn. Dann vergleich.
-- 4. Ganz | Sag alles am Stück, am nächsten Tag noch einmal.
+„Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
+warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler: Früher sprach man so, und
+in manchen Gegenden hört man es noch heute. Zusammen verneinen sie nur einmal. Im Deutsch von heute genügt
+„niemand“ ([Duden: Die doppelte und die leere Negation](https://www.duden.de/sprachwissen/sprachratgeber/Doppelte-und-leere-Negation)).
 
-**Beispiel: Beispiel und Gegenbeispiel**
+### Lernen an Haken
 
-**So klappt es:** Du sprichst „Sie haben die Augen zu, \| ganz zu,“ leise und langsam, als wärst du selbst
+Du hast das Wort erraten, weil dein Gedächtnis einen Haken hatte, den Reim. Solche Haken nutzt du beim Lernen.
+Zuerst stellst du dir jede Strophe als Bild vor: Strauch, Sitzplätze, Schnee, Zusammenrücken, Herzklopfen.
+Dann merkst du dir die Reimpaare. Danach deckst du einen Vers zu, sagst ihn und vergleichst. Zum Schluss sagst
+du alles am Stück, und am nächsten Tag noch einmal.
+
+Beim Vortragen entscheidet nicht die Zeile, sondern der Satz, wo deine Stimme sinkt. Geht der Satz in der
+nächsten Zeile weiter, bleibt die Stimme oben. „Ganz zu“ sprichst du leise und langsam, als wärst du selbst
 müde.
 
-**So nicht:** Du leierst jede Zeile im gleichen Ton herunter und gehst am Ende jeder Zeile mit der Stimme
-nach unten, auch wenn der Satz weitergeht.
+**Merke: Lern nicht Wort für Wort, sondern an Bildern, Reimen und der Reihenfolge.**
 
-**Merke: Typischer Fehler**
-
-Ein Wort, das „auch passen würde“, ist nicht das Wort des Gedichts. Der Dichter hat jedes Wort gewählt,
-wegen Klang und Rhythmus.
-
-### Übungen
+### Lücken, Reihenfolge, Stimme
 
 - Aufgabe `ge-luecken1` (unten)
 
@@ -103,11 +99,23 @@ wegen Klang und Rhythmus.
 
 - Aufgabe `ge-sprechen` (unten)
 
-### Jetzt trägst du vor
+### Ein Vortrag mit Nachfrage
 
 - Aufgabe `ge-vortrag` (unten)
 
 Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? Frage 2 ist neu.
+
+### Aufgabe ge-reim
+
+- Aufgabe: „Der Erich rechts und links der Franz / und mitten drin der freche …“ Deck das Gedicht ab. Warum fällt dir das fehlende Wort fast von allein ein?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es muss sich auf das Ende der Zeile davor reimen. – „Franz“ zieht „Hans“ nach sich. Der Reim ist ein Haken für dein Gedächtnis.
+  - ✗ Jede Strophe des Gedichts endet mit einem Namen. – Sieh dir die anderen Strophen an. Dort stehen am Ende ganz andere Wörter.
+  - ✗ Das Wort kam schon in der ersten Strophe einmal vor. – In der ersten Strophe geht es um den Strauch und die Spatzen, noch ohne Namen.
+- Lösung: Es muss sich auf das Ende der Zeile davor reimen.
+- Erklärung: Reime, Bilder und die Reihenfolge der Ereignisse helfen beim Behalten.
+- Link: [../?via=tutor#ge-reim](../?via=tutor#ge-reim)
 
 ### Aufgabe ge-luecken1
 
@@ -164,8 +172,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langs
   - Nr. 43: Strophe 5: Was fehlt am Versende? Wähle für jede Lücke eines. „Sie hör’n alle drei ihrer Herzlein ____ (1).“ „Und wenn sie nicht weg sind, so sitzen sie ____ (2).“ - 1: Pochen / Gepoch / Gepiep / Klopfen - 2: da / stumm / dort / noch → Lösung: Im Gedicht steht: 1: Gepoch; 2: noch
   - Nr. 44: Strophe 5: Was fehlt am Versende? Wähle für jede Lücke eines. „Sie hör’n alle drei ihrer Herzlein ____ (1).“ „Und wenn sie nicht weg sind, so sitzen sie ____ (2).“ - 1: Pochen / Klopfen / Gepiep / Gepoch - 2: noch / stumm / da / dort → Lösung: Im Gedicht steht: 1: Gepoch; 2: noch
   - Nr. 45: Strophe 1: Was fehlt am Versende? Wähle für jede Lücke eines. „In einem leeren ____ (1)“ „da sitzen drei Spatzen, ____ (2).“ - 1: Rosenstrauch / Haselstrauch / Fliederstrauch / Himbeerstrauch - 2: Bein an Bein / Bauch an Bauch / Flügel an Flügel / Kopf an Kopf → Lösung: Im Gedicht steht: 1: Haselstrauch; 2: Bauch an Bauch
-  - Nr. 46: Strophe 1: Was fehlt am Versende? Wähle für jede Lücke eines. „In einem leeren ____ (1)“ „da sitzen drei Spatzen, ____ (2).“ - 1: Haselstrauch / Fliederstrauch / Rosenstrauch / Himbeerstrauch - 2: Bein an Bein / Kopf an Kopf / Flügel an Flügel / Bauch an Bauch → Lösung: Im Gedicht steht: 1: Haselstrauch; 2: Bauch an Bauch
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ge-luecken2
 
@@ -222,8 +229,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langs
   - Nr. 43: Strophe 5: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf. „Sie hör’n alle drei ihrer ____ (1) Gepoch.“ „Und wenn sie nicht weg sind, so ____ (2) sie noch.“ - 1: Füßchen / Herzlein / Stimmchen / Flügel - 2: hocken / warten / schlafen / sitzen → Lösung: Im Gedicht steht: 1: Herzlein; 2: sitzen
   - Nr. 44: Strophe 5: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf. „Sie hör’n alle drei ihrer ____ (1) Gepoch.“ „Und wenn sie nicht weg sind, so ____ (2) sie noch.“ - 1: Füßchen / Flügel / Stimmchen / Herzlein - 2: sitzen / warten / hocken / schlafen → Lösung: Im Gedicht steht: 1: Herzlein; 2: sitzen
   - Nr. 45: Strophe 1: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf. „In einem ____ (1) Haselstrauch“ „da sitzen drei ____ (2), Bauch an Bauch.“ - 1: kahlen / leeren / grünen / alten - 2: Raben / Spatzen / Finken / Meisen → Lösung: Im Gedicht steht: 1: leeren; 2: Spatzen
-  - Nr. 46: Strophe 1: Jetzt fehlen Wörter mitten im Vers. Sag die Strophe zuerst leise auf. „In einem ____ (1) Haselstrauch“ „da sitzen drei ____ (2), Bauch an Bauch.“ - 1: leeren / grünen / kahlen / alten - 2: Raben / Meisen / Finken / Spatzen → Lösung: Im Gedicht steht: 1: leeren; 2: Spatzen
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ge-luecken3
 
@@ -280,8 +286,7 @@ Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langs
   - Nr. 43: Strophe 5: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle. „____ (1)“ „Und wenn sie nicht weg sind, so sitzen sie noch.“ - 1: Sie hör’n alle drei ihrer Stimmchen Gepoch. / Sie hör’n alle drei ihrer Füßchen Gepoch. / Sie hör’n alle drei das Gepoch ihrer Herzlein. / Sie hör’n alle drei ihrer Herzlein Gepoch. → Lösung: Im Gedicht steht: 1: Sie hör’n alle drei ihrer Herzlein Gepoch.
   - Nr. 44: Strophe 5: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle. „____ (1)“ „Und wenn sie nicht weg sind, so sitzen sie noch.“ - 1: Sie hör’n alle drei ihrer Füßchen Gepoch. / Sie hör’n alle drei ihrer Herzlein Gepoch. / Sie hör’n alle drei ihrer Flügel Gepoch. / Sie hör’n alle drei das Gepoch ihrer Herzlein. → Lösung: Im Gedicht steht: 1: Sie hör’n alle drei ihrer Herzlein Gepoch.
   - Nr. 45: Strophe 1: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle. „In einem leeren Haselstrauch“ „____ (1)“ - 1: da sitzen drei Meisen, Bauch an Bauch. / da sitzen drei Spatzen, Bauch an Bauch. / da sitzen drei Spatzen, Bauch bei Bauch. / da sitzen drei Finken, Bauch an Bauch. → Lösung: Im Gedicht steht: 1: da sitzen drei Spatzen, Bauch an Bauch.
-  - Nr. 46: Strophe 1: Jetzt fehlt ein ganzer Vers. Sag ihn zuerst aus dem Kopf, dann wähle. „In einem leeren Haselstrauch“ „____ (1)“ - 1: da sitzen drei Raben, Bauch an Bauch. / da sitzen drei Finken, Bauch an Bauch. / da sitzen drei Spatzen, Bauch an Bauch. / da sitzen drei Spatzen, Bauch bei Bauch. → Lösung: Im Gedicht steht: 1: da sitzen drei Spatzen, Bauch an Bauch.
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ge-reihe
 
@@ -305,14 +310,13 @@ Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langs
 
 ### Aufgabe ge-vortrag
 
-- Aufgabe: Lern das Gedicht in den vier Stufen. Trag es dann jemandem vor, ohne Blatt, so dass man die Spatzen vor sich sieht. Schreib danach auf: Wo hast du leiser, langsamer oder lauter gesprochen, und warum?
+- Aufgabe: Deine Cousine Ida ist sieben und kennt das Gedicht nicht. Lern es und trag es ihr ohne Blatt vor. Danach fragt sie: „Warum heißt es ‚niemand nicht‘? Ist das nicht falsch?“ Schreib auf, was du ihr antwortest und wo du beim Vortrag leiser, langsamer oder mit der Stimme oben gesprochen hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe alle zehn Verse ohne Blatt gesagt, mit höchstens zweimal Nachschauen. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
-  - P2 (Inhalt) Bei „zu, ganz zu“ war ich leiser oder langsamer. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
-  - P3 (Inhalt) Meine Stimme ging nicht am Ende jeder Zeile nach unten. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
-  - P4 (Inhalt) Beim letzten Vers habe ich vorher eine kurze Pause gemacht oder ein Schmunzeln gezeigt. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
-  - P5 (Form) Ich habe meine Wahl mit einer Stelle aus dem Gedicht begründet.
-- Musterantwort: So kann es klingen: Die erste Strophe ruhig erzählend, wie der Anfang einer Geschichte. „Der freche Hans“ mit einem Grinsen. „Ganz zu“ leise und langsam, „hu!“ wie ein Frösteln. „So warm wie der Hans“ gemütlich. Vor „so sitzen sie noch“ eine kleine Pause, dann freundlich und ruhig zu Ende.
+  - P1 (Inhalt) „niemand nicht“: Das ist kein Fehler, sondern alte oder regionale Sprache. Gemeint ist: Niemand hat es so warm wie Hans. Quelle: [/vorlesen/gedicht/#einstieg](../../../vorlesen/gedicht/#einstieg)
+  - P2 (Inhalt) Bei „zu, ganz zu“ war ich leiser oder langsamer, weil die Spatzen die Augen schließen. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
+  - P3 (Inhalt) Nach „links der Franz“ blieb meine Stimme oben, weil der Satz in der nächsten Zeile weitergeht. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
+  - P4 (Form) Ich habe alle zehn Verse auswendig gesagt.
+- Musterantwort: „Das ist nicht falsch, Ida. So hat man früher gesprochen, und in manchen Gegenden spricht man noch heute so. Beide Wörter zusammen verneinen nur einmal: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag: „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ge-vortrag](../?via=tutor#ge-vortrag)

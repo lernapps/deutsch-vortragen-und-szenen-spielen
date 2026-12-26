@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=rm-reihe`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=rm-fund`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/rueckmeldung/rueckmeldung/?via=tutor#rm-reihe`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/rueckmeldung/rueckmeldung/?via=tutor#rm-fund`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,70 +43,57 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zuerst sagen, was gelungen ist, dann einen konkreten Tipp geben, freundlich und in der Ich-Form.
 
-### Wie hättest du es gern gehört?
+Deine Beobachtungen stehen. Jetzt musst du sie Ali sagen. Sagst du es ungeschickt, ärgert sich Ali oder ist
+gekränkt, und deine gute Beobachtung nützt nichts. Eine **Rückmeldung** soll so klingen, dass man sie annehmen
+kann.
 
-Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
+### Zweimal dieselbe Kritik
 
-„Du hast total genuschelt!“ oder „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sprich es nächstes
-Mal langsamer.“ Welches würdest du lieber hören?
+- Aufgabe `rm-fund` (unten)
 
-### Erst gelungen, dann ein Tipp
+### So kommt Kritik an
 
 - **Ich-Botschaft**: Ein Satz, der sagt, was du wahrgenommen hast oder dir wünschst, ohne die andere Person anzugreifen.
 
-Erst das Gelungene, dann der Tipp:
-- Schritt | So fängst du an
-- 1. Gelungen | „Mir hat gefallen, dass du …“
-- Dazwischen, wenn nötig | „Bei … habe ich …“ (was dir auffiel)
-- 2. Tipp | „Beim nächsten Mal wünsche ich mir, dass du …“
-- Am Ende, wenn du magst | etwas Freundliches
+Der zweite Satz spricht von dem, was du gehört hast, und nicht davon, wie Ali ist. Das ist eine
+**Ich-Botschaft**. Du fängst mit etwas Gelungenem an, zum Beispiel „Mir hat gefallen, dass du bei den Zahlen
+Pausen gemacht hast“. So weiß Ali, was bleiben soll, und hört danach eher zu. Dann kommt der Tipp: an welcher
+Stelle und was genau, etwa „Beim nächsten Mal wünsche ich mir, dass du beim Schluss öfter hochschaust“.
+„Sei besser vorbereitet“ hilft nicht, weil niemand weiß, was er dafür tun soll.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+**Merke: Sag, was du wahrgenommen hast, wo, und was du dir beim nächsten Mal wünschst.**
 
-**So klappt es:** „Mir hat gefallen, dass du bei den Zahlen Pausen gemacht hast. Beim nächsten Mal wünsche
-ich mir, dass du beim Schluss öfter hochschaust.“
-
-**So nicht:** „Du schaust nie hoch, und das Ganze war irgendwie komisch.“
-
-**Merke: Typischer Fehler**
-
-Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle und was genau anders sein kann.
-
-### Übungen
-
-- Aufgabe `rm-reihe` (unten)
-
-- Aufgabe `rm-botschaft` (unten)
+### Aus Kritik wird ein Tipp
 
 - Aufgabe `rm-tipps` (unten)
 
+- Aufgabe `rm-reihe` (unten)
+
 - Aufgabe `rm-umformen` (unten)
 
-### Jetzt gibst du Rückmeldung
+- Aufgabe `rm-botschaft` (unten)
+
+- Aufgabe `rm-super` (unten)
+
+### Pia fragt dich
 
 - Aufgabe `rm-geben` (unten)
 
+Mit dem Bogen prüfst du auch andere. Darum steht hier „sie oder er“ statt „ich“.
+
 Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie oder er laut, langsam und deutlich genug, und schaut die Zuhörer an? 2. Betont sie oder er so, dass man den Sinn hört? 3. Spricht sie oder er frei mit Stichwortzettel, und hilft das Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? Frage 4 ist neu.
 
-### Aufgabe rm-reihe
+### Aufgabe rm-fund
 
-- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Deine Frage am Anfang hat mich sofort gepackt.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
-- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
-- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
-
-### Aufgabe rm-botschaft
-
-- Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
+- Aufgabe: Beide meinen dasselbe. Was bekommt Ali nur aus dem zweiten Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
-  - ✗ „Mir hat deine Frage gefallen, und du kannst das wirklich.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
-  - ✓ „Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
-- Lösung: „Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“
-- Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
-- Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
+  - ✓ Die Stelle und was Ali tun kann – „Winterschlaf“ ist die Stelle, „langsamer“ ist die Handlung. Damit kann Ali üben.
+  - ✗ Dass Ali undeutlich gesprochen hat – Das steht schon im ersten Satz. Gesucht ist, was nur der zweite verrät.
+  - ✗ Dass jemand beim Vortrag zugehört hat – Zugehört haben wohl beide. Vergleiche, was Ali nach jedem Satz tun könnte.
+- Lösung: Die Stelle und was Ali tun kann
+- Erklärung: Ein Vorwurf sagt nur, dass etwas schlecht war. Eine Rückmeldung zeigt den nächsten Schritt.
+- Link: [../?via=tutor#rm-fund](../?via=tutor#rm-fund)
 
 ### Aufgabe rm-tipps
 
@@ -121,27 +108,61 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Erklärung: Ein Tipp nennt eine Handlung und oft eine Stelle.
 - Link: [../?via=tutor#rm-tipps](../?via=tutor#rm-tipps)
 
+### Aufgabe rm-reihe
+
+- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. „Deine Frage am Anfang hat mich sofort gepackt.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
+- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
+- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
+
 ### Aufgabe rm-umformen
 
 - Aufgabe: „Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich finde, du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
-  - ✓ „Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
+  - ✗ „Ich finde, du nuschelst. Du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
+  - ✓ „Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
   - ✗ „Ich habe manchmal etwas nicht ganz so gut verstanden.“ – Freundlich, aber man erfährt weder die Stelle noch, was man tun soll.
-- Lösung: „Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“
+- Lösung: „Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“
 - Erklärung: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
 - Link: [../?via=tutor#rm-umformen](../?via=tutor#rm-umformen)
 
+### Aufgabe rm-botschaft
+
+- Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Mir hat deine Frage gefallen. Du kannst das wirklich gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
+- Lösung: „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“
+- Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
+- Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
+
+### Aufgabe rm-super
+
+- Aufgabe: „Ich finde, du warst super.“ Der Satz beginnt mit „Ich“. Hilft er Ali beim nächsten Vortrag?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja, denn jeder Satz mit „Ich“ ist eine gute Rückmeldung. – Prüf, ob darin etwas steht, das man sehen oder hören konnte.
+  - ✗ Nein, denn man darf in einer Rückmeldung nicht loben. – Loben gehört dazu. Frag, was Ali aus diesem Lob erfährt.
+  - ✓ Kaum: Er sagt nicht, was und an welcher Stelle gut war. – „Ich“ allein reicht nicht. Es braucht eine Beobachtung.
+- Lösung: Kaum: Er sagt nicht, was und an welcher Stelle gut war.
+- Erklärung: Die Ich-Form hilft erst zusammen mit einer Beobachtung.
+- Link: [../?via=tutor#rm-super](../?via=tutor#rm-super)
+
 ### Aufgabe rm-geben
 
-- Aufgabe: Nimm deine Notizen von der letzten Seite oder hör jemandem zu. Formuliere eine Rückmeldung in zwei bis vier Sätzen: zuerst etwas Gelungenes mit Beispiel, dann ein Tipp. Sag sie der Person laut und freundlich.
+- Aufgabe: Nach ihrem Vortrag schreibt dir Pia: „Und, wie war ich? Sag ehrlich!“ Antworte ihr in drei bis vier Sätzen. Nimm dafür deine Notizen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe zuerst etwas Gelungenes mit einer Stelle genannt. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
-  - P2 (Inhalt) Ich habe einen Tipp gegeben, der eine Handlung nennt. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
-  - P3 (Inhalt) Ich habe in Ich-Sätzen gesprochen und niemanden angegriffen. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
-  - P4 (Form) Ich habe zwei bis vier Sätze geschrieben.
-- Musterantwort: „Mir hat gefallen, dass du beim Nest die Hände benutzt hast, um zu zeigen, wie groß es ist. Beim nächsten Mal wünsche ich mir, dass du die Zahlen langsamer sagst, ich kam dort nicht mit.“
+  - P1 (Inhalt) Ich lobe zuerst eine Stelle: die Frage am Anfang oder die deutlich gesprochenen Zahlen. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
+  - P2 (Inhalt) Mein Tipp betrifft das Plakat und nennt eine Handlung, etwa daneben stehen und zur Klasse sprechen. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
+  - P3 (Inhalt) Ich schreibe in Ich-Sätzen, was ich gesehen und gehört habe. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
+  - P4 (Inhalt) „Nervös“ schreibe ich Pia nicht als Urteil über sie: Damit kann sie nichts tun. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
+- Musterantwort: „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die Zahlen habe ich gut verstanden. Beim Plakat habe ich gesehen, dass du dich umgedreht und abgelesen hast. Ich wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#rm-geben](../?via=tutor#rm-geben)

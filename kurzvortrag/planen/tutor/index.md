@@ -43,52 +43,60 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit dem Schreibfahrplan planen, was du sagst, und den Vortrag in Einleitung, Hauptteil und Schluss gliedern.
 
-### Vom Thema zum Vortrag
+Beim Gedicht standen die Wörter schon fest. Stellst du aber in der Tierwoche dein Lieblingstier vor, musst du sie
+selbst finden. Wer einfach losredet, erzählt durcheinander, und die Klasse hört bald weg. Deshalb **planst** du
+einen Kurzvortrag, bevor du ihn hältst.
 
-Nach dieser Seite kannst du einen **Kurzvortrag** planen, sodass man dir gern zuhört.
+### Worum ging es eigentlich?
 
-Ein Kurzvortrag ist ein paar Minuten lang und hat ein Thema. Bevor du irgendetwas aufschreibst, gehst du vier
-Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft auch beim Schreiben. Dein **Adressat** sind die
-Menschen, für die du etwas machst.
+- Aufgabe `pl-raetsel` (unten)
+
+### Vom Zuhörer aus planen
+
+- **Adressat**: Die Menschen, für die du etwas machst, zum Beispiel deine Klasse beim Vortrag.
+
+Yasin konnte dem Vortrag nicht folgen, weil er zu spät erfahren hat, worum es geht. Lesen kann man noch
+einmal, zuhören nicht. Darum fragst du zuerst, wer dein **Adressat** ist und was er am Ende wissen soll. Daraus
+ergibt sich der Aufbau: Die **Einleitung** macht neugierig und nennt das Thema. Der **Hauptteil** erzählt drei
+Unterpunkte nacheinander, und jeder hilft, das Thema zu verstehen. Der **Schluss** fasst kurz zusammen und
+dankt.
+
+Damit du nichts vergisst, gehst du vier Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft
+auch beim Schreiben. Die Grafik zeigt sie für deinen
+Auftrag in der Tierwoche. Station 1 ist erledigt: Du weißt, für wen und wozu du sprichst. Jetzt bist du bei
+Station 2, dem Plan.
+
+**Merke: Plane vom Zuhörer aus: Was soll am Ende hängen bleiben?**
 
 Interaktiv: Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse. Kurzvortrag, drei Minuten. 1. Ziel und Adressat. 2. Plan (du bist hier). 3. Schreiben. 4. Überarbeiten.
 
-### Drei Teile, immer in dieser Reihenfolge
-
-So ist ein Kurzvortrag gebaut:
-- Teil | Das passiert
-- Einleitung | Du machst neugierig und nennst dein Thema.
-- Hauptteil | Du erzählst drei Unterpunkte, also drei Teile deines Themas, einen nach dem anderen.
-- Schluss | Du fasst kurz zusammen und dankst fürs Zuhören.
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**So klappt es:** „Wisst ihr, wie viele Stacheln ein Igel hat? Heute erzähle ich euch vom Igel: wie er
-aussieht, was er frisst und wie er überwintert.“
-
-**So nicht:** „Also, äh, mein Thema. Ich fange jetzt an.“ Niemand weiß, worum es geht, und niemand ist
-gespannt.
-
-**Merke: Typischer Fehler**
-
-Ein Unterpunkt, der nicht zum Thema passt, verwirrt, auch wenn er interessant ist. Frag bei jedem: Hilft
-er, mein Thema zu verstehen?
-
-### Übungen
+### Ordnen und auswählen
 
 - Aufgabe `pl-ordnen` (unten)
 
 - Aufgabe `pl-zuordnen` (unten)
 
-- Aufgabe `pl-einleitung` (unten)
-
 - Aufgabe `pl-unterpunkt` (unten)
 
-### Jetzt planst du
+- Aufgabe `pl-einleitung` (unten)
+
+- Aufgabe `pl-stacheln` (unten)
+
+### Der Schulgarten
 
 - Aufgabe `pl-gliederung` (unten)
 
-Als Nächstes machst du aus deinem Plan einen Stichwortzettel und ein Plakat.
+### Aufgabe pl-raetsel
+
+- Aufgabe: Yasin hört diesen Vortrag und sagt: „Ich wusste die ganze Zeit nicht, worauf ich achten soll.“ Woran liegt das vor allem?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das Thema kommt erst ganz am Schluss. – Bis dahin weiß Yasin nicht, wer „er“ ist und wozu die Sätze gehören.
+  - ✗ Jeder einzelne Satz ist viel zu kurz. – Kurze Sätze versteht man gut. Lies den ersten Satz und frag dich, wer „er“ ist.
+  - ✗ Es fehlen genaue Zahlen zu dem Tier. – Zahlen wären schön. Aber auch mit Zahlen wüsste Yasin noch nicht, wovon die Rede ist.
+- Lösung: Das Thema kommt erst ganz am Schluss.
+- Erklärung: Zuhörer können nicht zurückblättern. Sie müssen am Anfang erfahren, worum es geht.
+- Link: [../?via=tutor#pl-raetsel](../?via=tutor#pl-raetsel)
 
 ### Aufgabe pl-ordnen
 
@@ -159,21 +167,7 @@ Als Nächstes machst du aus deinem Plan einen Stichwortzettel und ein Plakat.
   - Nr. 49: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Beim Elternabend zeigt die Klasse ihre Hobbys. Adressat: Eltern und Kinder Art: Kurzvortrag, zwei Minuten - „Ich gestalte mein Plakat mit Überschrift und Bild.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → Lösung: - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → 3 Schreiben - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten
   - Nr. 50: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich halte den Vortrag zur Probe vor einer Person.“ → Lösung: - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich halte den Vortrag zur Probe vor einer Person.“ → 4 Überarbeiten
   - Nr. 51: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich streiche, was für mein Thema nicht nötig ist.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → Lösung: - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich streiche, was für mein Thema nicht nötig ist.“ → 2 Plan oder 4 Überarbeiten - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat
-  - Nr. 52: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich gestalte mein Plakat mit Überschrift und Bild.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich schreibe Stichwörter auf meine Karteikarten.“ → Lösung: - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben
-  - Nr. 53: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Beim Elternabend zeigt die Klasse ihre Hobbys. Adressat: Eltern und Kinder Art: Kurzvortrag, zwei Minuten - „Ich halte den Vortrag zur Probe vor einer Person.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → Lösung: - „Ich halte den Vortrag zur Probe vor einer Person.“ → 4 Überarbeiten - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe pl-einleitung
-
-- Aufgabe: Du hältst einen Vortrag über das Fahrrad. Welche Einleitung macht neugierig und nennt das Thema?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Heute rede ich über etwas, das ihr alle jeden Tag seht. – Neugierig macht das vielleicht, aber das Thema fehlt. Man rätselt, statt zuzuhören.
-  - ✗ Mein Thema ist das Fahrrad. Ein Fahrrad hat zwei Räder. – Das Thema ist genannt, aber neugierig macht es nicht: Das weiß jeder.
-  - ✓ Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt. – Die Frage holt alle ab, und der zweite Satz sagt, worum es geht.
-- Lösung: Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt.
-- Erklärung: Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema.
-- Link: [../?via=tutor#pl-einleitung](../?via=tutor#pl-einleitung)
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe pl-unterpunkt
 
@@ -187,16 +181,41 @@ Als Nächstes machst du aus deinem Plan einen Stichwortzettel und ein Plakat.
 - Erklärung: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
 - Link: [../?via=tutor#pl-unterpunkt](../?via=tutor#pl-unterpunkt)
 
+### Aufgabe pl-einleitung
+
+- Aufgabe: Du hältst einen Vortrag über das Fahrrad. Welche Einleitung macht neugierig und nennt das Thema?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Heute rede ich über etwas, das ihr alle jeden Tag seht. – Neugierig macht das vielleicht, aber das Thema fehlt. Man rätselt, statt zuzuhören.
+  - ✗ Mein Thema ist das Fahrrad. Ein Fahrrad hat zwei Räder. – Das Thema ist genannt, aber neugierig macht es nicht: Das weiß jeder.
+  - ✓ Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt. – Die Frage holt alle ab, und der zweite Satz sagt, worum es geht.
+- Lösung: Wer ist heute geradelt? Ich zeige euch, wie man sicher radelt.
+- Erklärung: Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema.
+- Link: [../?via=tutor#pl-einleitung](../?via=tutor#pl-einleitung)
+
+### Aufgabe pl-stacheln
+
+- Aufgabe: Dein Thema bleibt „Wie der Igel den Winter übersteht“. Mia sagt: „Die Stacheln gehören auch hinein.“ Was antwortest du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja, denn Stacheln gehören zu jedem Igel. – Das stimmt für den Igel. Frag aber, welche Frage dein Thema stellt.
+  - ✓ Nur, wenn du erklärst, wie sie ihn im Winterschlaf schützen. – Dann beantworten auch die Stacheln die Frage aus dem Thema.
+  - ✗ Nein, über Stacheln darf man dabei gar nicht sprechen. – Verboten ist kein Wort. Es kommt darauf an, wozu du davon erzählst.
+- Lösung: Nur, wenn du erklärst, wie sie ihn im Winterschlaf schützen.
+- Erklärung: Ob etwas passt, entscheidet die Frage im Thema.
+- Link: [../?via=tutor#pl-stacheln](../?via=tutor#pl-stacheln)
+
 ### Aufgabe pl-gliederung
 
-- Aufgabe: Such dir ein Thema, das du gut kennst. Schreib auf: Wer hört zu, was sollen die Leute am Ende wissen, wie machst du sie neugierig, welche drei Unterpunkte erzählst du (in welcher Reihenfolge) und wie hörst du auf?
+- Aufgabe: Du stellst Kindern, die neu an deiner Schule sind, den Schulgarten vor. Am Ende sollen sie Lust haben mitzumachen. Wähle aus den Notizen, was du erzählst, und ordne es. Schreib außerdem deinen ersten und deinen letzten Satz auf.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe geschrieben, wer zuhört und was die Leute behalten sollen. Quelle: [/kurzvortrag/planen/#einstieg](../../../kurzvortrag/planen/#einstieg)
-  - P2 (Inhalt) Meine Einleitung macht neugierig und nennt das Thema. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
-  - P3 (Inhalt) Alle drei Unterpunkte beantworten eine Frage zu meinem Thema. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
-  - P4 (Inhalt) Am Ende fasse ich kurz zusammen und bedanke mich. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
-  - P5 (Form) Ich habe meinen Plan in Stichpunkten notiert, nicht als ganzen Text.
-- Musterantwort: **Zuhörer:** meine Klasse. **Ziel:** Alle wissen, wie der Igel den Winter übersteht. **Einleitung:** „Wer von euch schläft im Winter bis April? Ich erzähle vom Igel.“ **Hauptteil:** 1. Er frisst sich Speck an. 2. Er baut ein Nest. 3. Er schläft monatelang und lebt vom Speck. **Schluss:** „Speck, Nest, Schlaf: so kommt er durch den Winter. Danke!“
+  - P1 (Inhalt) Mein erster Satz nennt den Schulgarten und macht neugierig, etwa mit einer Frage an die Neuen. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
+  - P2 (Inhalt) Meine Punkte sagen, was man dort tut oder erntet und wann und wie man mitmachen kann. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
+  - P3 (Inhalt) Auto, Preis der Gießkannen und Farbe am Schuppen lasse ich weg: Sie helfen nicht beim Mitmachen. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
+  - P4 (Inhalt) Mein letzter Satz fasst kurz zusammen, lädt ein und dankt. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
+- Musterantwort: Anfang: „Habt ihr schon einmal eine Möhre gegessen, die ihr selbst gesät habt? Ich stelle euch unseren Schulgarten vor.“ Dann: 1. Wir säen, gießen und ernten. 2. Letztes Jahr gab es Tomaten, Möhren und Kräuter. 3. Mittwochs nach dem Mittagessen, auch ohne Erfahrung. Schluss: „Säen, ernten, mittwochs: Kommt vorbei! Danke fürs Zuhören.“ Auto, Preis der Gießkannen und Schuppenfarbe lasse ich weg.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pl-gliederung](../?via=tutor#pl-gliederung)
