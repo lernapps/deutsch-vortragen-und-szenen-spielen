@@ -40,7 +40,8 @@ deutsch-sprache-und-wirkung):
 3. `regel`: ein Fließtext, der genau diesen Fund erklärt, mit höchstens einem **Merke**-Satz. `definition` nur für ein
    neues Fachwort. Keine Kästen „Beispiel“ oder „Typischer Fehler“, keine Tabelle mit demselben Inhalt. Ausnahmen als
    Werkzeug: die Zeichentabelle der Sprechpartitur, die Grafik des Schreibfahrplans.
-4. `uebung`: begründen und anwenden, leicht → schwer, mindestens drei Übungen.
+4. `uebung`: begründen und anwenden, leicht → schwer, mindestens drei Übungen. Auswahlfragen in dieser Folge: erst
+   ein deutliches Signal, dann zwei ähnliche Angebote, zuletzt eine Begründung oder ein Grenzfall.
 5. `jetzt-du`: eine `open-task` mit Lage, Adressat und abgedrucktem Material, die mehr verlangt als die Übungen davor
    (Transfer, Unterscheiden, Urteil). 3 bis 4 Checklistenpunkte nennen den Inhalt, der an diesem Material drinstehen
    muss; die Musterlösung erfüllt genau diese. Am Kapitelende danach `ChecklisteAnzeige` bis zur Frage des Kapitels.
@@ -67,7 +68,8 @@ Rückmeldung, Figurenkarte, Regieanweisung, Replik (Figurenrede). Fachwörter be
 
 - Situation → Sprechweise (`single-choice`, drei bis vier Angebote, gleich viele je Aufgabe).
 - `Sprechpartitur` (`betonung`): generierte Sätze aus `src/data/betonung.yaml`; Stufe `frage` (W-Frage), Stufe
-  `widerspruch` (verbessern). Antwort: das betonte Wort.
+  `widerspruch` (verbessern). Antwort: das betonte Wort. Gefragt wird nach Subjekt, Zeit, Objekt oder Partizip, gleich
+  verteilt: Die Betonung liegt auch auf dem letzten Wort.
 - Hinweise nach falschen Antworten (auch `grund` in `partitur-stellen`, `szenen-stellen`, `figuren`, Meldungen der
   `Szenenzeile`) zeigen auf das Signal im Text und nennen die Lösung nicht.
 - Zuordnungen: rechte Seiten neutral und gleich gebaut, die Begründung steht in `explanation`.
@@ -86,8 +88,9 @@ Haltung, nie ihre Wirkung.
 
 Lernlandkarte Deutsch; Amtliches Regelwerk 2024 (rechtschreibrat.com). Gedicht: Christian Morgenstern, „Die drei
 Spatzen“ (gemeinfrei), Wortlaut an einer Ausgabe geprüft. Alle anderen Texte für diese App geschrieben (CC BY 4.0).
-Doppelte Verneinung im Gedicht („hats niemand nicht“: kein Fehler, alte oder mundartliche Sprache):
-https://de.wikipedia.org/wiki/Doppelte_Verneinung (nennt den Vers).
+Doppelte Verneinung im Gedicht („hats niemand nicht“: kein Fehler, früher und regional üblich): Duden-Sprachratgeber
+https://www.duden.de/sprachwissen/sprachratgeber/Doppelte-und-leere-Negation (nicht Wikipedia; den Vers selbst nennt
+die Seite nicht). Der Wortlaut des Gedichts: de.wikisource.org/wiki/Die_drei_Spatzen.
 
 ## Adding a chapter or round
 

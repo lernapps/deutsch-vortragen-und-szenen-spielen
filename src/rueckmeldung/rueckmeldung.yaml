@@ -56,29 +56,6 @@ blocks:
     id: uebung
     title: Aus Kritik wird ein Tipp
     blocks:
-      - type: ordering
-        id: rm-reihe
-        text: Bring die Rückmeldung in eine gute Reihenfolge.
-        items:
-          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
-          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
-          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
-          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
-        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
-      - type: single-choice
-        id: rm-botschaft
-        text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
-        options:
-          - text: "„Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“"
-            correct: false
-            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
-          - text: "„Mir hat deine Frage gefallen. Du kannst das wirklich gut.“"
-            correct: false
-            info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“"
-            correct: true
-            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
-        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
       - type: multiple-choice
         id: rm-tipps
         text: "Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?"
@@ -96,6 +73,15 @@ blocks:
             correct: false
             info: Wie das gehen soll und wo, bleibt offen.
         explanation: Ein Tipp nennt eine Handlung und oft eine Stelle.
+      - type: ordering
+        id: rm-reihe
+        text: Bring die Rückmeldung in eine gute Reihenfolge.
+        items:
+          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
+          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
+          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
+          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
+        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
       - type: single-choice
         id: rm-umformen
         text: "„Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?"
@@ -110,6 +96,34 @@ blocks:
             correct: false
             info: "Freundlich, aber man erfährt weder die Stelle noch, was man tun soll."
         explanation: "Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle."
+      - type: single-choice
+        id: rm-botschaft
+        text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
+        options:
+          - text: "„Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“"
+            correct: false
+            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
+          - text: "„Mir hat deine Frage gefallen. Du kannst das wirklich gut.“"
+            correct: false
+            info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
+          - text: "„Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“"
+            correct: true
+            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
+        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
+      - type: single-choice
+        id: rm-super
+        text: "„Ich finde, du warst super.“ Der Satz beginnt mit „Ich“. Hilft er Ali beim nächsten Vortrag?"
+        options:
+          - text: "Ja, denn jeder Satz mit „Ich“ ist eine gute Rückmeldung."
+            correct: false
+            info: "Prüf, ob darin etwas steht, das man sehen oder hören konnte."
+          - text: "Nein, denn man darf in einer Rückmeldung nicht loben."
+            correct: false
+            info: "Loben gehört dazu. Frag, was Ali aus diesem Lob erfährt."
+          - text: "Kaum: Er sagt nicht, was und an welcher Stelle gut war."
+            correct: true
+            info: "„Ich“ allein reicht nicht. Es braucht eine Beobachtung."
+        explanation: "Die Ich-Form hilft erst zusammen mit einer Beobachtung."
   - type: section
     id: jetzt-du
     title: Pia fragt dich

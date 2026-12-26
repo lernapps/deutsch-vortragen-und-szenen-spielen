@@ -52,20 +52,6 @@ blocks:
     title: Wähle und begründe
     blocks:
       - type: single-choice
-        id: st-raum
-        text: "Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?"
-        options:
-          - text: "Noch lauter lesen, aber im selben Tempo wie vorher"
-            correct: false
-            info: Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
-          - text: "Langsamer lesen, mit Pausen und deutlichen Endungen"
-            correct: true
-            info: In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
-          - text: "Langsamer, aber leiser lesen, damit es ruhig wirkt"
-            correct: false
-            info: Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
-        explanation: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
-      - type: single-choice
         id: st-grusel
         text: "Du liest drei Freunden im Zelt zwei spannende Stellen vor: „Die Tür ging ganz langsam auf.“ Und: „Alle rannten schreiend die Treppe hinunter!“ Wie liest du sie?"
         options:
@@ -79,6 +65,20 @@ blocks:
             correct: true
             info: Die Tür ist unheimlich, deshalb leise und langsam. Die Flucht ist wild, deshalb lauter und schneller.
         explanation: Frag bei jeder Stelle, was gerade passiert. Spannend kann leise oder wild sein.
+      - type: single-choice
+        id: st-raum
+        text: "Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?"
+        options:
+          - text: "Noch lauter lesen, aber im selben Tempo wie vorher"
+            correct: false
+            info: Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
+          - text: "Langsamer lesen, mit Pausen und deutlichen Endungen"
+            correct: true
+            info: In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
+          - text: "Langsamer, aber leiser lesen, damit es ruhig wirkt"
+            correct: false
+            info: Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
+        explanation: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
       - type: vue-component
         id: st-betonen
         component: Sprechpartitur

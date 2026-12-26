@@ -72,6 +72,20 @@ blocks:
     title: Setz die Zeichen
     blocks:
       - type: single-choice
+        id: pa-leise
+        text: "„Psst“, flüsterte Mia, „das Baby schläft.“ Wie liest du, was Mia sagt?"
+        options:
+          - text: "leiser"
+            correct: true
+            info: "„flüsterte“ sagt es dir direkt."
+          - text: "lauter"
+            correct: false
+            info: "Such das Wort, das sagt, wie Mia spricht."
+          - text: "schneller"
+            correct: false
+            info: "Von Eile steht hier nichts. Such das Wort, das sagt, wie Mia spricht."
+        explanation: "Oft verrät ein einziges Wort im Text, wie die Stelle klingt."
+      - type: single-choice
         id: pa-pause
         text: "Lies den Satz und wähle die beste Partitur: „Lina öffnete die Schublade und fand einen Schlüssel, der golden glänzte.“"
         options:
@@ -154,7 +168,7 @@ blocks:
           du änderst und warum. Lies den Text dann so vor, als säßen die sechs Kinder vor dir.
         material:
           - type: quote
-            text: "Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der Wurst davon. ||"
+            text: "Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit **der** Wurst davon. ||"
             origin: { author: Text für diese App }
             source: eigener Text
             licence: CC-BY-4.0
@@ -167,7 +181,9 @@ blocks:
             source: /vorlesen/partitur/#regel
           - text: "Beim Hund ändere ich „leiser“ in „lauter“ oder „schneller“, weil er springt, bellt und rennt."
             source: /vorlesen/partitur/#regel
+          - text: "Ich betone nicht „der“, sondern „Wurst“: „der“ sagt nichts Neues, die Wurst ist die Überraschung."
+            source: /stimme-koerper/stimme/#regel
         solution: |
           Vor „Ganz langsam“ schreibe ich „leiser, langsamer“: Toni schleicht. Die Pause nach „die“ fällt weg, „die
-          Treppe“ gehört zusammen. „Wer ist da?“ wird leise, weil er flüstert. Beim Hund schreibe ich „lauter,
+          Treppe“ gehört zusammen. „Wer ist da?“ wird leise, weil er flüstert. Fett wird „Wurst“ statt „der“. Beim Hund schreibe ich „lauter,
           schneller“: Er springt, bellt laut und rennt davon.

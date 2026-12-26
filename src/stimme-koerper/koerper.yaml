@@ -60,6 +60,20 @@ blocks:
     title: Hilft es oder stört es?
     blocks:
       - type: single-choice
+        id: ko-gesicht
+        text: "Du erzählst vom Hamster: „Und dann war er plötzlich weg!“ Welches Gesicht passt dazu?"
+        options:
+          - text: "Große Augen und hochgezogene Augenbrauen"
+            correct: true
+            info: "So sieht man den Schreck, von dem du erzählst."
+          - text: "Ein breites, zufriedenes Lächeln"
+            correct: false
+            info: "Das sieht nach guter Nachricht aus. Lies, was passiert ist."
+          - text: "Halb geschlossene Augen und ein Gähnen"
+            correct: false
+            info: "Das sieht müde aus. Lies, was passiert ist."
+        explanation: "Das Gesicht zeigt, wie das gemeint ist, was du sagst."
+      - type: single-choice
         id: ko-lage
         text: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was sollte sie mit ihrem Körper tun?
         options:
@@ -73,6 +87,15 @@ blocks:
             correct: false
             info: Zeigen darf sie es. Wer aber beim Antworten nur das Tier ansieht, meint nicht das Kind.
         explanation: Blickkontakt heißt nicht starren. Schau nacheinander zu verschiedenen Zuhörern.
+      - type: ordering
+        id: ko-start
+        text: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
+        items:
+          - Stell dich auf beide Füße, mit dem Gesicht zur Klasse.
+          - Schau in die Runde, bis es ruhig ist, und hol dabei Luft.
+          - Sag den ersten Satz langsam und schau dabei jemanden an.
+          - Mach eine kurze Pause und schau wieder in die Runde.
+        explanation: "Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern."
       - type: multiple-choice
         id: ko-fehler
         text: Jonas hält einen Vortrag über Eulen. Was stört die Zuhörer?
@@ -99,15 +122,6 @@ blocks:
             correct: true
             info: Der Körper sagt, dass ihn die Frage nervt.
         explanation: Gestik und Mimik sind gut, wenn sie zum Inhalt passen. Sie stören, wenn sie von ihm ablenken.
-      - type: ordering
-        id: ko-start
-        text: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
-        items:
-          - Stell dich auf beide Füße, mit dem Gesicht zur Klasse.
-          - Schau in die Runde, bis es ruhig ist, und hol dabei Luft.
-          - Sag den ersten Satz langsam und schau dabei jemanden an.
-          - Mach eine kurze Pause und schau wieder in die Runde.
-        explanation: "Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern."
   - type: section
     id: jetzt-du
     title: Neles Frage

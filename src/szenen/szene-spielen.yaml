@@ -59,20 +59,6 @@ blocks:
     title: Spiel wählen und begründen
     blocks:
       - type: single-choice
-        id: sp-stimme
-        text: "In einer neuen Szene steht Berta auf einem Dach und sagt: „Das ist doch gar nicht hoch.“ Sie hat Angst, will aber mutig wirken. Wie spielst du das?"
-        options:
-          - text: Laut, Kinn hoch, die Hand fest am Schornstein
-            correct: true
-            info: Stimme und Kinn sollen mutig wirken, die Hand verrät die Angst.
-          - text: Leise, Knie weich, die Hand fest am Schornstein
-            correct: false
-            info: So zeigt Berta die Angst ganz offen. Sie will sie aber verbergen.
-          - text: Laut, Kinn hoch, die Arme locker und weit offen
-            correct: false
-            info: So wirkt Berta wirklich mutig. Von der Angst merkt niemand etwas.
-        explanation: Stimme und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
-      - type: single-choice
         id: sp-publikum
         text: "Jonas spielt die Gans. Er lacht laut, hält die Arme wie Flügel und dreht sich dabei ganz zu Berta, mit dem Rücken zum Publikum. Was sollte er ändern?"
         options:
@@ -108,6 +94,20 @@ blocks:
             - { seed: 1, answer: ["lauter", "normal", "langsamer", "leiser"] }
           rejected:
             - { seed: 1, answer: ["normal", "lauter", "normal", "normal"] }
+      - type: single-choice
+        id: sp-stimme
+        text: "In einer neuen Szene steht Berta auf einem Dach und sagt: „Das ist doch gar nicht hoch.“ Sie hat Angst, will aber mutig wirken. Wie spielst du das?"
+        options:
+          - text: Laut, Kinn hoch, die Hand fest am Schornstein
+            correct: true
+            info: Stimme und Kinn sollen mutig wirken, die Hand verrät die Angst.
+          - text: Leise, Knie weich, die Hand fest am Schornstein
+            correct: false
+            info: So zeigt Berta die Angst ganz offen. Sie will sie aber verbergen.
+          - text: Laut, Kinn hoch, die Arme locker und weit offen
+            correct: false
+            info: So wirkt Berta wirklich mutig. Von der Angst merkt niemand etwas.
+        explanation: Stimme und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
   - type: section
     id: jetzt-du
     title: Du führst Regie

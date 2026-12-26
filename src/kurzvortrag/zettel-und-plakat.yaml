@@ -140,6 +140,20 @@ blocks:
             correct: true
             info: Genau dafür ist der Zettel da.
         explanation: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
+      - type: single-choice
+        id: zp-zahl
+        text: "Auf Mias Karte steht „Stacheln: Schutz“. Beim Proben fällt ihr die Zahl 6000 nie ein. Was ändert sie?"
+        options:
+          - text: "Sie schreibt „6000“ mit auf die Karte."
+            correct: true
+            info: "Zahlen, die man leicht vergisst, gehören auf den Zettel."
+          - text: "Sie schreibt den ganzen Satz mit der Zahl auf."
+            correct: false
+            info: "Dann liest sie ab. Was genau fehlt ihr denn?"
+          - text: "Sie schreibt die Zahl klein aufs Plakat."
+            correct: false
+            info: "Dann muss sie sich umdrehen und suchen. Wem soll der Zettel helfen?"
+        explanation: "Auf die Karte kommt genau das, woran du dich sonst nicht erinnerst."
   - type: section
     id: jetzt-du
     title: Jannis braucht Hilfe

@@ -70,23 +70,6 @@ blocks:
           - { left: "„Ich lese euch vor, wie Berta zum ersten Mal abhebt.“", right: "Leseprobe" }
           - { left: "„Ich empfehle es, weil man über Bertas Landungen laut lachen muss.“", right: "Meine Meinung" }
         explanation: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
-      - type: multiple-choice
-        id: bu-ende
-        text: "Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?"
-        options:
-          - text: "Berta will zum Fest, obwohl sie nur rückwärts fliegen kann."
-            correct: false
-            info: Das ist das Problem der Figur. Es macht neugierig.
-          - text: "Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh."
-            correct: true
-            info: Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
-          - text: "Berta trifft unterwegs eine Gans, die ihr nicht glaubt."
-            correct: false
-            info: Das gehört zur Handlung und verrät nicht, wie es ausgeht.
-          - text: "Die Gans ist in Wahrheit der verkleidete Bürgermeister."
-            correct: true
-            info: Die Überraschung am Schluss ist damit weg.
-        explanation: Erzähl Figur und Problem, aber nicht die Lösung.
       - type: ordering
         id: bu-reihe
         text: Bring Miras Buchvorstellung in eine gute Reihenfolge.
@@ -110,6 +93,37 @@ blocks:
             correct: false
             info: Ohne das ganze Buch versteht niemand, wer „er“ ist und was er gesagt hat.
         explanation: Eine gute Leseprobe ist kurz, spannend und verständlich.
+      - type: multiple-choice
+        id: bu-ende
+        text: "Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?"
+        options:
+          - text: "Berta will zum Fest, obwohl sie nur rückwärts fliegen kann."
+            correct: false
+            info: Das ist das Problem der Figur. Es macht neugierig.
+          - text: "Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh."
+            correct: true
+            info: Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+          - text: "Berta trifft unterwegs eine Gans, die ihr nicht glaubt."
+            correct: false
+            info: Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+          - text: "Die Gans ist in Wahrheit der verkleidete Bürgermeister."
+            correct: true
+            info: Die Überraschung am Schluss ist damit weg.
+        explanation: Erzähl Figur und Problem, aber nicht die Lösung.
+      - type: single-choice
+        id: bu-sprung
+        text: "Zwei Leseproben aus dem Kuh-Buch: A „Berta schloss die Augen und sprang.“ B „Berta sprang, und alle auf dem Fest klatschten.“ Welche nimmst du, und warum?"
+        options:
+          - text: "A, weil offen bleibt, wie der Sprung ausgeht."
+            correct: true
+            info: "Man will wissen, was danach geschieht."
+          - text: "B, weil darin mehr passiert als in A."
+            correct: false
+            info: "Lies den zweiten Teil von B: Was weißt du danach schon?"
+          - text: "Beide gleich gut, weil Berta in beiden springt."
+            correct: false
+            info: "Vergleiche, was man nach jedem Satz noch wissen will."
+        explanation: "Eine gute Leseprobe lässt eine Frage offen."
   - type: section
     id: jetzt-du
     title: Der Schlüssel im Baum

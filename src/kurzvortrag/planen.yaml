@@ -127,6 +127,20 @@ blocks:
             - seed: 1
               answer: { kv-k1: 2, kv-k4: 2, kv-k3: 2, kv-k6: 3, kv-k9: 4 }
       - type: single-choice
+        id: pl-unterpunkt
+        text: "Dein Thema: „Wie der Igel den Winter übersteht“. Welcher Unterpunkt passt nicht hinein?"
+        options:
+          - text: Er frisst sich vorher eine dicke Schicht an.
+            correct: false
+            info: Die Schicht ist sein Vorrat für den Winter. Das passt zum Thema.
+          - text: Er baut sich ein Nest aus Laub und Gras.
+            correct: false
+            info: Dort schläft er im Winter. Das passt zum Thema.
+          - text: Er kann in der Nacht sehr gut riechen.
+            correct: true
+            info: Das stimmt, hilft aber nicht zu erklären, wie er den Winter übersteht.
+        explanation: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
+      - type: single-choice
         id: pl-einleitung
         text: "Du hältst einen Vortrag über das Fahrrad. Welche Einleitung macht neugierig und nennt das Thema?"
         options:
@@ -141,19 +155,19 @@ blocks:
             info: "Die Frage holt alle ab, und der zweite Satz sagt, worum es geht."
         explanation: "Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema."
       - type: single-choice
-        id: pl-unterpunkt
-        text: "Dein Thema: „Wie der Igel den Winter übersteht“. Welcher Unterpunkt passt nicht hinein?"
+        id: pl-stacheln
+        text: "Dein Thema bleibt „Wie der Igel den Winter übersteht“. Mia sagt: „Die Stacheln gehören auch hinein.“ Was antwortest du?"
         options:
-          - text: Er frisst sich vorher eine dicke Schicht an.
+          - text: "Ja, denn Stacheln gehören zu jedem Igel."
             correct: false
-            info: Die Schicht ist sein Vorrat für den Winter. Das passt zum Thema.
-          - text: Er baut sich ein Nest aus Laub und Gras.
-            correct: false
-            info: Dort schläft er im Winter. Das passt zum Thema.
-          - text: Er kann in der Nacht sehr gut riechen.
+            info: "Das stimmt für den Igel. Frag aber, welche Frage dein Thema stellt."
+          - text: "Nur, wenn du erklärst, wie sie ihn im Winterschlaf schützen."
             correct: true
-            info: Das stimmt, hilft aber nicht zu erklären, wie er den Winter übersteht.
-        explanation: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
+            info: "Dann beantworten auch die Stacheln die Frage aus dem Thema."
+          - text: "Nein, über Stacheln darf man dabei gar nicht sprechen."
+            correct: false
+            info: "Verboten ist kein Wort. Es kommt darauf an, wozu du davon erzählst."
+        explanation: "Ob etwas passt, entscheidet die Frage im Thema."
   - type: section
     id: jetzt-du
     title: Der Schulgarten

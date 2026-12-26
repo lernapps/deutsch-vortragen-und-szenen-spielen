@@ -93,6 +93,20 @@ blocks:
             correct: true
             info: "Er liest ab, statt frei zu sprechen. Das Plakat hilft dann nicht."
         explanation: "Ordne jede Beobachtung der Frage zu, die sie beantwortet."
+      - type: single-choice
+        id: vp-pause
+        text: "Du hast notiert: „Mitten im Satz hat sie lange geschwiegen, auf die Karte gestarrt und neu angefangen.“ Ist das eine Pause, die den Sinn hörbar macht?"
+        options:
+          - text: "Ja, denn eine lange Pause ist immer gut."
+            correct: false
+            info: "Lies die ganze Notiz: Was tat sie während der Pause, und was danach?"
+          - text: "Nein, sie trennt den Satz, weil die Sprecherin den Faden verloren hat."
+            correct: true
+            info: "Eine Pause hilft, wenn sie an einer Sinngrenze steht. Diese riss den Satz auseinander."
+          - text: "Nein, denn beim Vortragen darf man nie auf die Karte schauen."
+            correct: false
+            info: "Ein Blick auf die Karte ist erlaubt. Frag, wo die Pause stand."
+        explanation: "Nicht jedes Schweigen ist eine gute Pause. Die Stelle entscheidet."
       - type: vue-component
         id: vp-notizen
         component: Checkliste

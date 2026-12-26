@@ -23,6 +23,8 @@ const props = defineProps<{
     oNomen: string;
     partizip: string;
     oFrage: string;
+    oMit: string;
+    altPartizip: string;
     altSArtikel: string;
     altSNomen: string;
     altZeit: string;

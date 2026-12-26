@@ -55,9 +55,9 @@ blocks:
       - type: text
         text: |
           „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
-          warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler. So sprach man früher, und in
-          manchen Mundarten spricht man noch heute so: Die zweite verstärkt die erste. Im Hochdeutschen von heute sagt
-          man nur „niemand“ ([Doppelte Verneinung, Wikipedia](https://de.wikipedia.org/wiki/Doppelte_Verneinung)).
+          warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler: Früher sprach man so, und
+          in manchen Gegenden hört man es noch heute. Zusammen verneinen sie nur einmal. Im Deutsch von heute genügt
+          „niemand“ ([Duden: Die doppelte und die leere Negation](https://www.duden.de/sprachwissen/sprachratgeber/Doppelte-und-leere-Negation)).
   - type: section
     id: regel
     title: Lernen an Haken
@@ -157,7 +157,7 @@ blocks:
           sie: „Warum heißt es ‚niemand nicht‘? Ist das nicht falsch?“ Schreib auf, was du ihr antwortest und wo du beim
           Vortrag leiser, langsamer oder mit der Stimme oben gesprochen hast.
         points:
-          - text: "„niemand nicht“: Das ist kein Fehler, sondern alte oder mundartliche Sprache. Gemeint ist: Niemand hat es so warm wie Hans."
+          - text: "„niemand nicht“: Das ist kein Fehler, sondern alte oder regionale Sprache. Gemeint ist: Niemand hat es so warm wie Hans."
             source: /vorlesen/gedicht/#einstieg
           - text: "Bei „zu, ganz zu“ war ich leiser oder langsamer, weil die Spatzen die Augen schließen."
             source: /vorlesen/gedicht/#regel
@@ -166,8 +166,8 @@ blocks:
           - text: Ich habe alle zehn Verse auswendig gesagt.
             kind: form
         solution: |
-          „Das ist nicht falsch, Ida. So hat man früher gesprochen, und manche sprechen noch heute so. Das zweite
-          Verneinungswort macht es nur stärker: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag:
+          „Das ist nicht falsch, Ida. So hat man früher gesprochen, und in manchen Gegenden spricht man noch heute so.
+          Beide Wörter zusammen verneinen nur einmal: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag:
           „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
       - type: vue-component
         id: ge-bogen

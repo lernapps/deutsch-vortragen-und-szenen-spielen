@@ -111,6 +111,20 @@ blocks:
           rejected:
             - seed: 1
               answer: { "these": "these-pro", "begruendung": "keller-pro1-e", "beispiel": "keller-pro1-b" }
+      - type: single-choice
+        id: em-seiten
+        text: "„Das Buch hat nur 60 Seiten.“ Ist das ein Grund, es zu lesen?"
+        options:
+          - text: "Ja, denn kurze Bücher sind immer die besseren."
+            correct: false
+            info: "Gilt das für alle, die lesen? Denk an jemanden, der lange Bücher liebt."
+          - text: "Für jemanden, der ein kurzes Buch sucht, und dann sagst du das dazu."
+            correct: true
+            info: "Die Zahl wird erst zum Grund, wenn sie auf eine Frage des anderen antwortet."
+          - text: "Nein, Seitenzahlen darf man in einer Empfehlung nicht nennen."
+            correct: false
+            info: "Verboten ist das nicht. Frag, wem diese Auskunft beim Entscheiden hilft."
+        explanation: "Ob etwas ein Grund ist, hängt auch davon ab, wer fragt."
   - type: section
     id: jetzt-du
     title: Noor will ein Buch
