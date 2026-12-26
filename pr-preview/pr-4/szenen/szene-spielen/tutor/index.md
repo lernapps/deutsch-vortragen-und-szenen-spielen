@@ -66,11 +66,11 @@ soll man dein Gesicht sehen.
 
 ### Spiel wählen und begründen
 
-- Aufgabe `sp-stimme` (unten)
-
 - Aufgabe `sp-publikum` (unten)
 
 - Aufgabe `sp-stellen` (unten)
+
+- Aufgabe `sp-stimme` (unten)
 
 ### Du führst Regie
 
@@ -85,18 +85,6 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
 - Lösung: Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg. – Eine bittet, eine will nicht.; Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung. – Beide halten zusammen.; Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht. – Eine klagt an, eine schämt sich.; Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt. – Beide haben sich vermisst.
 - Erklärung: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
 - Link: [../?via=tutor#sp-standbild](../?via=tutor#sp-standbild)
-
-### Aufgabe sp-stimme
-
-- Aufgabe: In einer neuen Szene steht Berta auf einem Dach und sagt: „Das ist doch gar nicht hoch.“ Sie hat Angst, will aber mutig wirken. Wie spielst du das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Laut, Kinn hoch, die Hand fest am Schornstein – Stimme und Kinn sollen mutig wirken, die Hand verrät die Angst.
-  - ✗ Leise, Knie weich, die Hand fest am Schornstein – So zeigt Berta die Angst ganz offen. Sie will sie aber verbergen.
-  - ✗ Laut, Kinn hoch, die Arme locker und weit offen – So wirkt Berta wirklich mutig. Von der Angst merkt niemand etwas.
-- Lösung: Laut, Kinn hoch, die Hand fest am Schornstein
-- Erklärung: Stimme und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
-- Link: [../?via=tutor#sp-stimme](../?via=tutor#sp-stimme)
 
 ### Aufgabe sp-publikum
 
@@ -124,6 +112,18 @@ Interaktiv: Der Feedback-Bogen hat jetzt sechs Fragen, die sechste lautet: Passe
   - Nr. 1: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BAUER: (ruft) Gib mir den Hut! - GANS: (schaut sich um) Welchen Hut meinst du? - BAUER: (seufzt, sehr müde) Den auf deinem Kopf. - GANS: (flüstert) Oh. Den habe ich ganz vergessen. → Lösung: So passt es - BAUER: (ruft) Gib mir den Hut!: lauter - GANS: (schaut sich um) Welchen Hut meinst du?: wie sonst - BAUER: (seufzt, sehr müde) Den auf deinem Kopf.: langsamer oder leiser - GANS: (flüstert) Oh. Den habe ich ganz vergessen.: leiser
   - Nr. 2: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - MIA: (liest den Fahrplan) Der Bus kommt um acht. - TOM: (springt auf, erschrocken) Es ist schon acht! - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich. - TOM: (ruft, rennt los) Da hinten fährt er! → Lösung: So passt es - MIA: (liest den Fahrplan) Der Bus kommt um acht.: wie sonst - TOM: (springt auf, erschrocken) Es ist schon acht!: lauter oder schneller - MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.: langsamer oder leiser - TOM: (ruft, rennt los) Da hinten fährt er!: lauter oder schneller
   - Nr. 3: Du spielst diese Szene. Lies die Klammern und wähle für jede Zeile eine Sprechweise. - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt? - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache! - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin! - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie. → Lösung: So passt es - BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?: leiser - GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!: lauter oder wie sonst - BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!: lauter - BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.: langsamer oder leiser
+
+### Aufgabe sp-stimme
+
+- Aufgabe: In einer neuen Szene steht Berta auf einem Dach und sagt: „Das ist doch gar nicht hoch.“ Sie hat Angst, will aber mutig wirken. Wie spielst du das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Laut, Kinn hoch, die Hand fest am Schornstein – Stimme und Kinn sollen mutig wirken, die Hand verrät die Angst.
+  - ✗ Leise, Knie weich, die Hand fest am Schornstein – So zeigt Berta die Angst ganz offen. Sie will sie aber verbergen.
+  - ✗ Laut, Kinn hoch, die Arme locker und weit offen – So wirkt Berta wirklich mutig. Von der Angst merkt niemand etwas.
+- Lösung: Laut, Kinn hoch, die Hand fest am Schornstein
+- Erklärung: Stimme und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
+- Link: [../?via=tutor#sp-stimme](../?via=tutor#sp-stimme)
 
 ### Aufgabe sp-spiel
 

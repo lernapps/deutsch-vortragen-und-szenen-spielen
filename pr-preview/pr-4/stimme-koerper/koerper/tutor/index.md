@@ -71,11 +71,13 @@ nach dem ersten Satz kurz Zeit.
 
 ### Hilft es oder stört es?
 
+- Aufgabe `ko-gesicht` (unten)
+
 - Aufgabe `ko-lage` (unten)
 
-- Aufgabe `ko-fehler` (unten)
-
 - Aufgabe `ko-start` (unten)
+
+- Aufgabe `ko-fehler` (unten)
 
 ### Neles Frage
 
@@ -93,6 +95,18 @@ Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine V
 - Erklärung: Arme und Blick erzählen schon etwas, bevor das erste Wort fällt.
 - Link: [../?via=tutor#ko-haltungen](../?via=tutor#ko-haltungen)
 
+### Aufgabe ko-gesicht
+
+- Aufgabe: Du erzählst vom Hamster: „Und dann war er plötzlich weg!“ Welches Gesicht passt dazu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Große Augen und hochgezogene Augenbrauen – So sieht man den Schreck, von dem du erzählst.
+  - ✗ Ein breites, zufriedenes Lächeln – Das sieht nach guter Nachricht aus. Lies, was passiert ist.
+  - ✗ Halb geschlossene Augen und ein Gähnen – Das sieht müde aus. Lies, was passiert ist.
+- Lösung: Große Augen und hochgezogene Augenbrauen
+- Erklärung: Das Gesicht zeigt, wie das gemeint ist, was du sagst.
+- Link: [../?via=tutor#ko-gesicht](../?via=tutor#ko-gesicht)
+
 ### Aufgabe ko-lage
 
 - Aufgabe: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was sollte sie mit ihrem Körper tun?
@@ -104,6 +118,14 @@ Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine V
 - Lösung: Sie schaut das Kind an und dreht sich ihm zu.
 - Erklärung: Blickkontakt heißt nicht starren. Schau nacheinander zu verschiedenen Zuhörern.
 - Link: [../?via=tutor#ko-lage](../?via=tutor#ko-lage)
+
+### Aufgabe ko-start
+
+- Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach eine kurze Pause und schau wieder in die Runde.
+- Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
+- Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
 
 ### Aufgabe ko-fehler
 
@@ -118,14 +140,6 @@ Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine V
 - Lösung: Dass er der Klasse halb den Rücken zudreht; Dass er nur auf seine Karten schaut; Dass er beim Zuhören ungeduldig mit dem Fuß klopft
 - Erklärung: Gestik und Mimik sind gut, wenn sie zum Inhalt passen. Sie stören, wenn sie von ihm ablenken.
 - Link: [../?via=tutor#ko-fehler](../?via=tutor#ko-fehler)
-
-### Aufgabe ko-start
-
-- Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach eine kurze Pause und schau wieder in die Runde.
-- Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
-- Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
 
 ### Aufgabe ko-spiegel
 

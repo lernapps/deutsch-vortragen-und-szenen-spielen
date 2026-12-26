@@ -65,13 +65,15 @@ Stelle und was genau, etwa „Beim nächsten Mal wünsche ich mir, dass du beim 
 
 ### Aus Kritik wird ein Tipp
 
+- Aufgabe `rm-tipps` (unten)
+
 - Aufgabe `rm-reihe` (unten)
+
+- Aufgabe `rm-umformen` (unten)
 
 - Aufgabe `rm-botschaft` (unten)
 
-- Aufgabe `rm-tipps` (unten)
-
-- Aufgabe `rm-umformen` (unten)
+- Aufgabe `rm-super` (unten)
 
 ### Pia fragt dich
 
@@ -93,26 +95,6 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Erklärung: Ein Vorwurf sagt nur, dass etwas schlecht war. Eine Rückmeldung zeigt den nächsten Schritt.
 - Link: [../?via=tutor#rm-fund](../?via=tutor#rm-fund)
 
-### Aufgabe rm-reihe
-
-- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Deine Frage am Anfang hat mich sofort gepackt.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
-- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
-- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
-
-### Aufgabe rm-botschaft
-
-- Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
-  - ✗ „Mir hat deine Frage gefallen. Du kannst das wirklich gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
-  - ✓ „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
-- Lösung: „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“
-- Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
-- Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
-
 ### Aufgabe rm-tipps
 
 - Aufgabe: Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?
@@ -126,6 +108,14 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Erklärung: Ein Tipp nennt eine Handlung und oft eine Stelle.
 - Link: [../?via=tutor#rm-tipps](../?via=tutor#rm-tipps)
 
+### Aufgabe rm-reihe
+
+- Aufgabe: Bring die Rückmeldung in eine gute Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. „Deine Frage am Anfang hat mich sofort gepackt.“, 2. „Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“, 3. „Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“, 4. „Ich bin gespannt auf deinen nächsten Vortrag.“
+- Erklärung: Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches.
+- Link: [../?via=tutor#rm-reihe](../?via=tutor#rm-reihe)
+
 ### Aufgabe rm-umformen
 
 - Aufgabe: „Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?
@@ -137,6 +127,30 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Lösung: „Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“
 - Erklärung: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
 - Link: [../?via=tutor#rm-umformen](../?via=tutor#rm-umformen)
+
+### Aufgabe rm-botschaft
+
+- Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Mir hat deine Frage gefallen. Du kannst das wirklich gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
+- Lösung: „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“
+- Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
+- Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
+
+### Aufgabe rm-super
+
+- Aufgabe: „Ich finde, du warst super.“ Der Satz beginnt mit „Ich“. Hilft er Ali beim nächsten Vortrag?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja, denn jeder Satz mit „Ich“ ist eine gute Rückmeldung. – Prüf, ob darin etwas steht, das man sehen oder hören konnte.
+  - ✗ Nein, denn man darf in einer Rückmeldung nicht loben. – Loben gehört dazu. Frag, was Ali aus diesem Lob erfährt.
+  - ✓ Kaum: Er sagt nicht, was und an welcher Stelle gut war. – „Ich“ allein reicht nicht. Es braucht eine Beobachtung.
+- Lösung: Kaum: Er sagt nicht, was und an welcher Stelle gut war.
+- Erklärung: Die Ich-Form hilft erst zusammen mit einer Beobachtung.
+- Link: [../?via=tutor#rm-super](../?via=tutor#rm-super)
 
 ### Aufgabe rm-geben
 

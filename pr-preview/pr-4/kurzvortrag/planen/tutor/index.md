@@ -76,9 +76,11 @@ Interaktiv: Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine K
 
 - Aufgabe `pl-zuordnen` (unten)
 
+- Aufgabe `pl-unterpunkt` (unten)
+
 - Aufgabe `pl-einleitung` (unten)
 
-- Aufgabe `pl-unterpunkt` (unten)
+- Aufgabe `pl-stacheln` (unten)
 
 ### Der Schulgarten
 
@@ -165,8 +167,19 @@ Interaktiv: Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine K
   - Nr. 49: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Beim Elternabend zeigt die Klasse ihre Hobbys. Adressat: Eltern und Kinder Art: Kurzvortrag, zwei Minuten - „Ich gestalte mein Plakat mit Überschrift und Bild.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → Lösung: - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → 3 Schreiben - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten
   - Nr. 50: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich halte den Vortrag zur Probe vor einer Person.“ → Lösung: - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich halte den Vortrag zur Probe vor einer Person.“ → 4 Überarbeiten
   - Nr. 51: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich schreibe Stichwörter auf meine Karteikarten.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich streiche, was für mein Thema nicht nötig ist.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → Lösung: - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich streiche, was für mein Thema nicht nötig ist.“ → 2 Plan oder 4 Überarbeiten - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat
-  - Nr. 52: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: In der Tierwoche stellst du ein Tier vor. Adressat: deine Klasse Art: Kurzvortrag, drei Minuten - „Ich gestalte mein Plakat mit Überschrift und Bild.“ - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ - „Ich suche drei Unterpunkte zu meinem Thema.“ - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ - „Ich schreibe Stichwörter auf meine Karteikarten.“ → Lösung: - „Ich gestalte mein Plakat mit Überschrift und Bild.“ → 3 Schreiben - „Ich spreche meinen ersten Satz laut und ändere ihn, wenn er holpert.“ → 4 Überarbeiten - „Ich suche drei Unterpunkte zu meinem Thema.“ → 2 Plan - „Ich lege fest, was die Zuhörer am Ende behalten sollen.“ → 1 Ziel und Adressat - „Ich schreibe Stichwörter auf meine Karteikarten.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe pl-unterpunkt
+
+- Aufgabe: Dein Thema: „Wie der Igel den Winter übersteht“. Welcher Unterpunkt passt nicht hinein?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er frisst sich vorher eine dicke Schicht an. – Die Schicht ist sein Vorrat für den Winter. Das passt zum Thema.
+  - ✗ Er baut sich ein Nest aus Laub und Gras. – Dort schläft er im Winter. Das passt zum Thema.
+  - ✓ Er kann in der Nacht sehr gut riechen. – Das stimmt, hilft aber nicht zu erklären, wie er den Winter übersteht.
+- Lösung: Er kann in der Nacht sehr gut riechen.
+- Erklärung: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
+- Link: [../?via=tutor#pl-unterpunkt](../?via=tutor#pl-unterpunkt)
 
 ### Aufgabe pl-einleitung
 
@@ -180,17 +193,17 @@ Interaktiv: Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine K
 - Erklärung: Eine Frage an die Zuhörer oder eine erstaunliche Zahl zieht sie in dein Thema.
 - Link: [../?via=tutor#pl-einleitung](../?via=tutor#pl-einleitung)
 
-### Aufgabe pl-unterpunkt
+### Aufgabe pl-stacheln
 
-- Aufgabe: Dein Thema: „Wie der Igel den Winter übersteht“. Welcher Unterpunkt passt nicht hinein?
+- Aufgabe: Dein Thema bleibt „Wie der Igel den Winter übersteht“. Mia sagt: „Die Stacheln gehören auch hinein.“ Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er frisst sich vorher eine dicke Schicht an. – Die Schicht ist sein Vorrat für den Winter. Das passt zum Thema.
-  - ✗ Er baut sich ein Nest aus Laub und Gras. – Dort schläft er im Winter. Das passt zum Thema.
-  - ✓ Er kann in der Nacht sehr gut riechen. – Das stimmt, hilft aber nicht zu erklären, wie er den Winter übersteht.
-- Lösung: Er kann in der Nacht sehr gut riechen.
-- Erklärung: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
-- Link: [../?via=tutor#pl-unterpunkt](../?via=tutor#pl-unterpunkt)
+  - ✗ Ja, denn Stacheln gehören zu jedem Igel. – Das stimmt für den Igel. Frag aber, welche Frage dein Thema stellt.
+  - ✓ Nur, wenn du erklärst, wie sie ihn im Winterschlaf schützen. – Dann beantworten auch die Stacheln die Frage aus dem Thema.
+  - ✗ Nein, über Stacheln darf man dabei gar nicht sprechen. – Verboten ist kein Wort. Es kommt darauf an, wozu du davon erzählst.
+- Lösung: Nur, wenn du erklärst, wie sie ihn im Winterschlaf schützen.
+- Erklärung: Ob etwas passt, entscheidet die Frage im Thema.
+- Link: [../?via=tutor#pl-stacheln](../?via=tutor#pl-stacheln)
 
 ### Aufgabe pl-gliederung
 

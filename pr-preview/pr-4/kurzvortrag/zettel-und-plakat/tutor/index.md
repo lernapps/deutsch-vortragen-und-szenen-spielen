@@ -73,6 +73,8 @@ darauf und schaust in die Klasse.
 
 - Aufgabe `zp-vortragen` (unten)
 
+- Aufgabe `zp-zahl` (unten)
+
 ### Jannis braucht Hilfe
 
 - Aufgabe `zp-halten` (unten)
@@ -201,6 +203,18 @@ Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langs
 - Lösung: Sie steht neben dem Plakat und schaut zur Klasse.; Sie zeigt auf das Bild, wenn sie davon spricht.; Sie blickt kurz auf die Karte und dann wieder hoch.
 - Erklärung: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
 - Link: [../?via=tutor#zp-vortragen](../?via=tutor#zp-vortragen)
+
+### Aufgabe zp-zahl
+
+- Aufgabe: Auf Mias Karte steht „Stacheln: Schutz“. Beim Proben fällt ihr die Zahl 6000 nie ein. Was ändert sie?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie schreibt „6000“ mit auf die Karte. – Zahlen, die man leicht vergisst, gehören auf den Zettel.
+  - ✗ Sie schreibt den ganzen Satz mit der Zahl auf. – Dann liest sie ab. Was genau fehlt ihr denn?
+  - ✗ Sie schreibt die Zahl klein aufs Plakat. – Dann muss sie sich umdrehen und suchen. Wem soll der Zettel helfen?
+- Lösung: Sie schreibt „6000“ mit auf die Karte.
+- Erklärung: Auf die Karte kommt genau das, woran du dich sonst nicht erinnerst.
+- Link: [../?via=tutor#zp-zahl](../?via=tutor#zp-zahl)
 
 ### Aufgabe zp-halten
 

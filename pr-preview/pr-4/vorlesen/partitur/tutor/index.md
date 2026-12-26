@@ -79,6 +79,8 @@ Die Zeichen der Sprechpartitur:
 
 ### Setz die Zeichen
 
+- Aufgabe `pa-leise` (unten)
+
 - Aufgabe `pa-pause` (unten)
 
 - Aufgabe `pa-grund` (unten)
@@ -102,6 +104,18 @@ Die Zeichen der Sprechpartitur:
 - Lösung: In Fassung B
 - Erklärung: Dieselben Wörter, eine Pause an anderer Stelle, und jemand anderes hält das Fernglas.
 - Link: [../?via=tutor#pa-fernglas](../?via=tutor#pa-fernglas)
+
+### Aufgabe pa-leise
+
+- Aufgabe: „Psst“, flüsterte Mia, „das Baby schläft.“ Wie liest du, was Mia sagt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ leiser – „flüsterte“ sagt es dir direkt.
+  - ✗ lauter – Such das Wort, das sagt, wie Mia spricht.
+  - ✗ schneller – Von Eile steht hier nichts. Such das Wort, das sagt, wie Mia spricht.
+- Lösung: leiser
+- Erklärung: Oft verrät ein einziges Wort im Text, wie die Stelle klingt.
+- Link: [../?via=tutor#pa-leise](../?via=tutor#pa-leise)
 
 ### Aufgabe pa-pause
 
@@ -163,7 +177,7 @@ Die Zeichen der Sprechpartitur:
 
 - Aufgabe: Luca liest morgen sechs Kindern vor und zeigt dir die Partitur. Einiges passt nicht zum Text. Schreib auf, was du änderst und warum. Lies den Text dann so vor, als säßen die sechs Kinder vor dir.
 - Material:
-  - > Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der Wurst davon. ||
+  - > Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit **der** Wurst davon. ||
   - >
   - > – Text für diese App
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
@@ -172,6 +186,7 @@ Die Zeichen der Sprechpartitur:
   - P2 (Inhalt) Die Pause zwischen „die“ und „Treppe“ streiche ich, weil die Wörter zusammengehören. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
   - P3 (Inhalt) „Wer ist da?“ lese ich leise statt laut, weil Toni flüstert. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
   - P4 (Inhalt) Beim Hund ändere ich „leiser“ in „lauter“ oder „schneller“, weil er springt, bellt und rennt. Quelle: [/vorlesen/partitur/#regel](../../../vorlesen/partitur/#regel)
-- Musterantwort: Vor „Ganz langsam“ schreibe ich „leiser, langsamer“: Toni schleicht. Die Pause nach „die“ fällt weg, „die Treppe“ gehört zusammen. „Wer ist da?“ wird leise, weil er flüstert. Beim Hund schreibe ich „lauter, schneller“: Er springt, bellt laut und rennt davon.
+  - P5 (Inhalt) Ich betone nicht „der“, sondern „Wurst“: „der“ sagt nichts Neues, die Wurst ist die Überraschung. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+- Musterantwort: Vor „Ganz langsam“ schreibe ich „leiser, langsamer“: Toni schleicht. Die Pause nach „die“ fällt weg, „die Treppe“ gehört zusammen. „Wer ist da?“ wird leise, weil er flüstert. Fett wird „Wurst“ statt „der“. Beim Hund schreibe ich „lauter, schneller“: Er springt, bellt laut und rennt davon.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pa-vorlesen](../?via=tutor#pa-vorlesen)

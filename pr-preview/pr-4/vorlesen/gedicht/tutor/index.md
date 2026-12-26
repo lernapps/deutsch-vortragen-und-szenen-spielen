@@ -70,9 +70,9 @@ Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
 - Aufgabe `ge-reim` (unten)
 
 „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
-warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler. So sprach man früher, und in
-manchen Mundarten spricht man noch heute so: Die zweite verstärkt die erste. Im Hochdeutschen von heute sagt
-man nur „niemand“ ([Doppelte Verneinung, Wikipedia](https://de.wikipedia.org/wiki/Doppelte_Verneinung)).
+warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler: Früher sprach man so, und
+in manchen Gegenden hört man es noch heute. Zusammen verneinen sie nur einmal. Im Deutsch von heute genügt
+„niemand“ ([Duden: Die doppelte und die leere Negation](https://www.duden.de/sprachwissen/sprachratgeber/Doppelte-und-leere-Negation)).
 
 ### Lernen an Haken
 
@@ -313,10 +313,10 @@ Interaktiv: Der Feedback-Bogen hat jetzt zwei Fragen. 1. Spreche ich laut, langs
 - Aufgabe: Deine Cousine Ida ist sieben und kennt das Gedicht nicht. Lern es und trag es ihr ohne Blatt vor. Danach fragt sie: „Warum heißt es ‚niemand nicht‘? Ist das nicht falsch?“ Schreib auf, was du ihr antwortest und wo du beim Vortrag leiser, langsamer oder mit der Stimme oben gesprochen hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „niemand nicht“: Das ist kein Fehler, sondern alte oder mundartliche Sprache. Gemeint ist: Niemand hat es so warm wie Hans. Quelle: [/vorlesen/gedicht/#einstieg](../../../vorlesen/gedicht/#einstieg)
+  - P1 (Inhalt) „niemand nicht“: Das ist kein Fehler, sondern alte oder regionale Sprache. Gemeint ist: Niemand hat es so warm wie Hans. Quelle: [/vorlesen/gedicht/#einstieg](../../../vorlesen/gedicht/#einstieg)
   - P2 (Inhalt) Bei „zu, ganz zu“ war ich leiser oder langsamer, weil die Spatzen die Augen schließen. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
   - P3 (Inhalt) Nach „links der Franz“ blieb meine Stimme oben, weil der Satz in der nächsten Zeile weitergeht. Quelle: [/vorlesen/gedicht/#regel](../../../vorlesen/gedicht/#regel)
   - P4 (Form) Ich habe alle zehn Verse auswendig gesagt.
-- Musterantwort: „Das ist nicht falsch, Ida. So hat man früher gesprochen, und manche sprechen noch heute so. Das zweite Verneinungswort macht es nur stärker: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag: „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
+- Musterantwort: „Das ist nicht falsch, Ida. So hat man früher gesprochen, und in manchen Gegenden spricht man noch heute so. Beide Wörter zusammen verneinen nur einmal: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag: „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ge-vortrag](../?via=tutor#ge-vortrag)

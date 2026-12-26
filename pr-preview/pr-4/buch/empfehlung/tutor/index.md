@@ -74,6 +74,8 @@ spricht: Du wägst **Pro** und **Contra** ab.
 
 - Aufgabe `em-stecken` (unten)
 
+- Aufgabe `em-seiten` (unten)
+
 ### Noor will ein Buch
 
 - Aufgabe `em-selbst` (unten)
@@ -202,8 +204,19 @@ Interaktiv: Der Feedback-Bogen hat jetzt fünf Fragen. 1. Spreche ich laut, lang
   - Nr. 27: Frage: Soll ich „Die Kuh, die rückwärts flog“ lesen? Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Man will immer wissen, wie es weitergeht.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Als die Kuh Salz statt Zucker in den Tee streute, musste ich laut lachen.“ - „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“ - „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“ - „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - „Du bist doch so klug, dir gefällt es bestimmt.“ - „Das Buch bringt einen oft zum Lachen.“ → Lösung: - These: „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - Begründung: „Man will immer wissen, wie es weitergeht.“ - Beispiel: „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“
   - Nr. 28: Frage: Soll ich „Die Kuh, die rückwärts flog“ lesen? Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Man will immer wissen, wie es weitergeht.“ - „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“ - „Alle in der Klasse lesen es schon.“ - „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“ - „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - „Schon auf Seite drei reden sieben Tiere durcheinander, und ich habe sie verwechselt.“ - „Es kommen zu viele Figuren auf einmal vor.“ → Lösung: - These: „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - Begründung: „Die Geschichte dreht sich oft im Kreis.“ - Beispiel: „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“
   - Nr. 29: Frage: Soll ich „Die Kuh, die rückwärts flog“ lesen? Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Wenn du es nicht liest, bin ich beleidigt.“ - „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“ - „Man will immer wissen, wie es weitergeht.“ - „Die Geschichte dreht sich oft im Kreis.“ - „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - „Du solltest „Die Kuh, die rückwärts flog“ nicht lesen.“ - „Dreimal hintereinander sucht die Kuh denselben Hut, ohne dass etwas Neues passiert.“ - „Das Buch bringt einen oft zum Lachen.“ - „Als die Kuh Salz statt Zucker in den Tee streute, musste ich laut lachen.“ → Lösung: - These: „Du solltest „Die Kuh, die rückwärts flog“ lesen.“ - Begründung: „Man will immer wissen, wie es weitergeht.“ - Beispiel: „Jedes Kapitel endet, wenn die Kuh gerade mitten in der Luft hängt.“
-  - Nr. 30: Frage: Soll ich „Das Licht im Keller“ lesen? Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Du solltest „Das Licht im Keller“ lesen.“ - „Für manche ist es zu gruselig.“ - „Die Sätze sind sehr lang und schwer zu lesen.“ - „Als im dunklen Keller plötzlich eine Lampe anging, konnte ich nicht aufhören.“ - „Du solltest „Das Licht im Keller“ nicht lesen.“ - „Auf Seite zehn geht ein Satz über acht Zeilen, ich habe ihn dreimal gelesen.“ - „Die anderen haben es auch alle gelesen.“ - „Die Spannung bleibt bis zur letzten Seite.“ - „Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.“ → Lösung: - These: „Du solltest „Das Licht im Keller“ nicht lesen.“ - Begründung: „Für manche ist es zu gruselig.“ - Beispiel: „Nach der Stelle mit den Schritten konnte meine Schwester nicht einschlafen.“
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe em-seiten
+
+- Aufgabe: „Das Buch hat nur 60 Seiten.“ Ist das ein Grund, es zu lesen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja, denn kurze Bücher sind immer die besseren. – Gilt das für alle, die lesen? Denk an jemanden, der lange Bücher liebt.
+  - ✓ Für jemanden, der ein kurzes Buch sucht, und dann sagst du das dazu. – Die Zahl wird erst zum Grund, wenn sie auf eine Frage des anderen antwortet.
+  - ✗ Nein, Seitenzahlen darf man in einer Empfehlung nicht nennen. – Verboten ist das nicht. Frag, wem diese Auskunft beim Entscheiden hilft.
+- Lösung: Für jemanden, der ein kurzes Buch sucht, und dann sagst du das dazu.
+- Erklärung: Ob etwas ein Grund ist, hängt auch davon ab, wer fragt.
+- Link: [../?via=tutor#em-seiten](../?via=tutor#em-seiten)
 
 ### Aufgabe em-selbst
 

@@ -67,11 +67,13 @@ Meinung und begründest sie.
 
 - Aufgabe `bu-teile` (unten)
 
-- Aufgabe `bu-ende` (unten)
-
 - Aufgabe `bu-reihe` (unten)
 
 - Aufgabe `bu-probe` (unten)
+
+- Aufgabe `bu-ende` (unten)
+
+- Aufgabe `bu-sprung` (unten)
 
 ### Der Schlüssel im Baum
 
@@ -97,19 +99,6 @@ Meinung und begründest sie.
 - Erklärung: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
 - Link: [../?via=tutor#bu-teile](../?via=tutor#bu-teile)
 
-### Aufgabe bu-ende
-
-- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
-  - ✓ Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
-  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
-  - ✓ Die Gans ist in Wahrheit der verkleidete Bürgermeister. – Die Überraschung am Schluss ist damit weg.
-- Lösung: Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh.; Die Gans ist in Wahrheit der verkleidete Bürgermeister.
-- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
-- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
-
 ### Aufgabe bu-reihe
 
 - Aufgabe: Bring Miras Buchvorstellung in eine gute Reihenfolge.
@@ -129,6 +118,31 @@ Meinung und begründest sie.
 - Lösung: „Nora stand still. Unten klickte etwas. Dann ging das Licht wieder an.“
 - Erklärung: Eine gute Leseprobe ist kurz, spannend und verständlich.
 - Link: [../?via=tutor#bu-probe](../?via=tutor#bu-probe)
+
+### Aufgabe bu-ende
+
+- Aufgabe: Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Berta will zum Fest, obwohl sie nur rückwärts fliegen kann. – Das ist das Problem der Figur. Es macht neugierig.
+  - ✓ Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh. – Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+  - ✗ Berta trifft unterwegs eine Gans, die ihr nicht glaubt. – Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+  - ✓ Die Gans ist in Wahrheit der verkleidete Bürgermeister. – Die Überraschung am Schluss ist damit weg.
+- Lösung: Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh.; Die Gans ist in Wahrheit der verkleidete Bürgermeister.
+- Erklärung: Erzähl Figur und Problem, aber nicht die Lösung.
+- Link: [../?via=tutor#bu-ende](../?via=tutor#bu-ende)
+
+### Aufgabe bu-sprung
+
+- Aufgabe: Zwei Leseproben aus dem Kuh-Buch: A „Berta schloss die Augen und sprang.“ B „Berta sprang, und alle auf dem Fest klatschten.“ Welche nimmst du, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ A, weil offen bleibt, wie der Sprung ausgeht. – Man will wissen, was danach geschieht.
+  - ✗ B, weil darin mehr passiert als in A. – Lies den zweiten Teil von B: Was weißt du danach schon?
+  - ✗ Beide gleich gut, weil Berta in beiden springt. – Vergleiche, was man nach jedem Satz noch wissen will.
+- Lösung: A, weil offen bleibt, wie der Sprung ausgeht.
+- Erklärung: Eine gute Leseprobe lässt eine Frage offen.
+- Link: [../?via=tutor#bu-sprung](../?via=tutor#bu-sprung)
 
 ### Aufgabe bu-eigenes
 

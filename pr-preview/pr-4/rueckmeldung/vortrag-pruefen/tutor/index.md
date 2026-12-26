@@ -71,6 +71,8 @@ zu gehen schützt davor. Und du urteilst über den Vortrag, nie über den Mensch
 
 - Aufgabe `vp-kriterium` (unten)
 
+- Aufgabe `vp-pause` (unten)
+
 - Aufgabe `vp-notizen` (unten)
 
 ### Leos Baumhaus
@@ -122,6 +124,18 @@ Als Nächstes machst du aus Beobachtungen eine Rückmeldung, die man gern hört.
 - Lösung: Spricht er frei, und hilft das Plakat?
 - Erklärung: Ordne jede Beobachtung der Frage zu, die sie beantwortet.
 - Link: [../?via=tutor#vp-kriterium](../?via=tutor#vp-kriterium)
+
+### Aufgabe vp-pause
+
+- Aufgabe: Du hast notiert: „Mitten im Satz hat sie lange geschwiegen, auf die Karte gestarrt und neu angefangen.“ Ist das eine Pause, die den Sinn hörbar macht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja, denn eine lange Pause ist immer gut. – Lies die ganze Notiz: Was tat sie während der Pause, und was danach?
+  - ✓ Nein, sie trennt den Satz, weil die Sprecherin den Faden verloren hat. – Eine Pause hilft, wenn sie an einer Sinngrenze steht. Diese riss den Satz auseinander.
+  - ✗ Nein, denn beim Vortragen darf man nie auf die Karte schauen. – Ein Blick auf die Karte ist erlaubt. Frag, wo die Pause stand.
+- Lösung: Nein, sie trennt den Satz, weil die Sprecherin den Faden verloren hat.
+- Erklärung: Nicht jedes Schweigen ist eine gute Pause. Die Stelle entscheidet.
+- Link: [../?via=tutor#vp-pause](../?via=tutor#vp-pause)
 
 ### Aufgabe vp-notizen
 
@@ -189,8 +203,7 @@ Als Nächstes machst du aus Beobachtungen eine Rückmeldung, die man gern hört.
   - Nr. 53: Übe das Prüfen auch an dir selbst. Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz. Notiz 1: Niemand hat nachgefragt, was ich gesagt habe. Auf mein Blatt habe ich nur kurz geschaut. Notiz 2: Ich habe den Text auf dem Plakat Wort für Wort vorgelesen, statt frei zu erzählen. Notiz 3: Vor der wichtigsten Zahl habe ich kurz gewartet und sie dann deutlicher gesprochen. - 1: Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? - 2: Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? - 3: Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? → Lösung: Frage 1: erfüllt (Notiz 1). Frage 2: erfüllt (Notiz 3). Frage 3: nicht erfüllt (Notiz 2).
   - Nr. 54: Übe das Prüfen auch an dir selbst. Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz. Notiz 1: Am Satzende habe ich Pausen gemacht. Bei „nicht giftig“ habe ich „nicht“ betont, darauf kam es an. Notiz 2: Ich war laut genug, habe aber fast nur das Kind in der ersten Reihe angesehen. Notiz 3: Ich habe auf das Bild des Plakats gezeigt und dabei zur Klasse gesprochen. - 1: Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? - 2: Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? - 3: Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? → Lösung: Frage 1: nicht erfüllt (Notiz 2). Frage 2: erfüllt (Notiz 1). Frage 3: erfüllt (Notiz 3).
   - Nr. 55: Übe das Prüfen auch an dir selbst. Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz. Notiz 1: Auf dem Plakat stand so viel Text, dass alle gelesen haben, statt mir zuzuhören. Notiz 2: Ich habe zwischen „im“ und „Winter“ eine lange Pause gemacht und am Satzende keine. Notiz 3: Alle in der letzten Reihe haben mich verstanden, und die Kinder sagten, ich habe sie angeschaut. - 1: Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? - 2: Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? - 3: Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? → Lösung: Frage 1: erfüllt (Notiz 3). Frage 2: nicht erfüllt (Notiz 2). Frage 3: nicht erfüllt (Notiz 1).
-  - Nr. 56: Übe das Prüfen auch an dir selbst. Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz. Notiz 1: Ich war laut genug, habe aber fast nur das Kind in der ersten Reihe angesehen. Notiz 2: Auf dem Plakat stand so viel Text, dass alle gelesen haben, statt mir zuzuhören. Notiz 3: Als ich vom Schleichen erzählte, wurde ich langsamer. Die Pausen saßen an den Punkten. - 1: Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? - 2: Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? - 3: Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? → Lösung: Frage 1: nicht erfüllt (Notiz 1). Frage 2: erfüllt (Notiz 3). Frage 3: nicht erfüllt (Notiz 2).
-- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vp-echt
 
