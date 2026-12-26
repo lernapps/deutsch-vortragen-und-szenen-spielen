@@ -81,7 +81,7 @@ blocks:
         explanation: Eine Beobachtung nennt, was man gesehen oder gehört hat, und wann.
       - type: single-choice
         id: vp-kriterium
-        text: "Du hast notiert: „Er hat vorgelesen, was auf dem Plakat steht.“ Zu welcher Frage des Feedback-Bogens gehört das?"
+        text: "Du hast notiert: „Er hat die Wörter an der Wand Satz für Satz abgelesen.“ Zu welcher Frage des Feedback-Bogens gehört das?"
         options:
           - text: "Spricht er laut, langsam und deutlich genug?"
             correct: false
@@ -107,7 +107,7 @@ blocks:
             nichtErfuellt: nicht erfüllt
             zeigen: "Welche Notiz zeigt das?"
             zuviel: "Frage {nr}: Lies die passende Notiz noch einmal ganz, ohne an einem Wort hängen zu bleiben. {hinweis}"
-            uebersehen: "Frage {nr}: Da steckt ein Mangel in einer Notiz. {hinweis}"
+            uebersehen: "Frage {nr}: Lies die passende Notiz noch einmal ganz. {hinweis}"
             stelle: "Frage {nr}: Notiz {notiz} sagt nichts zu dieser Frage. Such die Notiz, die dazu passt."
             loesungErfuellt: "Frage {nr}: erfüllt (Notiz {notiz})."
             loesungNicht: "Frage {nr}: nicht erfüllt (Notiz {notiz})."
@@ -137,14 +137,14 @@ blocks:
           der Stelle.
         material:
           - type: quote
-            text: "Leo steht neben seinem Plakat, schaut in die Klasse und sagt laut: „Heute zeige ich euch mein Baumhaus!“ Dann wartet Leo kurz. „Es ist (kleine Pause) drei Meter hoch.“ Nach jedem Satz holt Leo Luft. Beim Plakat dreht Leo der Klasse den Rücken zu und liest alle Stichwörter vor. Gegen Ende wird die Stimme immer leiser: „Und oben …“ Von hinten ruft jemand: „Was?“"
+            text: "Leo steht neben seinem Plakat, schaut in die Klasse und sagt laut: „Heute zeige ich euch mein Baumhaus!“ Dann wartet Leo kurz. „Es ist (kleine Pause) DREI (kräftig gesprochen) Meter hoch.“ Nach jedem Satz holt Leo Luft. Beim Plakat dreht Leo der Klasse den Rücken zu und liest alle Stichwörter vor. Gegen Ende wird die Stimme immer leiser: „Und oben …“ Von hinten ruft jemand: „Was?“"
             origin: { author: Vortrag für diese App }
             source: eigener Text
             licence: CC-BY-4.0
         points:
           - text: "Frage 1: nicht erfüllt. Am Ende ist Leo so leise, dass hinten jemand „Was?“ ruft, auch wenn der Anfang laut war."
             source: /rueckmeldung/vortrag-pruefen/#regel
-          - text: "Frage 2: erfüllt. Vor „drei Meter“ und nach jedem Satz macht Leo eine Pause."
+          - text: "Frage 2: erfüllt. Vor „drei Meter“ und nach jedem Satz macht Leo eine Pause, und „drei“ ist betont."
             source: /rueckmeldung/vortrag-pruefen/#regel
           - text: "Frage 3: nicht erfüllt. Beim Plakat dreht Leo sich um und liest ab, statt frei zur Klasse zu sprechen."
             source: /rueckmeldung/vortrag-pruefen/#regel

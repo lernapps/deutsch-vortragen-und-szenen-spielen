@@ -52,7 +52,9 @@ blocks:
           dankt.
 
           Damit du nichts vergisst, gehst du vier Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft
-          auch beim Schreiben. Gerade bist du an der zweiten.
+          auch beim Schreiben. Die Grafik zeigt sie für einen
+          Auftrag mit Anlass, Adressat und Art. Wozu und für wen du sprichst, steht dort schon. Gerade bist du an der
+          zweiten Station, dem Plan.
 
           **Merke: Plane vom Zuhörer aus: Was soll am Ende hängen bleiben?**
       - type: vue-component
@@ -71,7 +73,7 @@ blocks:
             stationen: &stationen
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan zu Papier?" }
+              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan in Sätze?" }
               - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
           station: 2
           zusatz:

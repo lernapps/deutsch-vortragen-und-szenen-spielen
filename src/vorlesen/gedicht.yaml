@@ -163,7 +163,7 @@ blocks:
             source: /vorlesen/gedicht/#regel
           - text: "Nach „links der Franz“ blieb meine Stimme oben, weil der Satz in der nächsten Zeile weitergeht."
             source: /vorlesen/gedicht/#regel
-          - text: Ich habe alle zehn Verse ohne Blatt gesagt, mit höchstens zweimal Nachschauen.
+          - text: Ich habe alle zehn Verse auswendig gesagt.
             kind: form
         solution: |
           „Das ist nicht falsch, Ida. So hat man früher gesprochen, und manche sprechen noch heute so. Das zweite

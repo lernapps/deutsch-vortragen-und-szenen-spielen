@@ -32,17 +32,17 @@ blocks:
         licence: CC-BY-4.0
       - type: single-choice
         id: su-fund
-        text: "Ohne die Klammer könnte „So hoch war ich noch nie.“ auch stolz klingen. Woran erkennst du, dass Berta Angst hat?"
+        text: "Berta zittert bei „So hoch war ich noch nie.“ Welche Klammer würde aus denselben Wörtern Stolz machen?"
         options:
-          - text: An dem, was in der Klammer steht
+          - text: (reckt den Hals und strahlt)
             correct: true
-            info: Berta schaut nach unten und zittert. Wer stolz ist, tut das selten.
-          - text: An den Wörtern „so hoch“ im Satz
+            info: Wer sich groß macht und strahlt, freut sich über die Höhe.
+          - text: (hält sich mit aller Kraft fest)
             correct: false
-            info: Hoch hinauf kann auch Freude machen. Die Wörter allein sagen nicht, was Berta fühlt.
-          - text: Am Namen, der vor dem Satz steht
+            info: Wer sich festklammert, fürchtet zu fallen.
+          - text: (kneift beide Augen fest zu)
             correct: false
-            info: Der Name sagt nur, wer spricht.
+            info: Wer die Augen zukneift, will die Höhe nicht sehen.
         explanation: Dieselben Wörter bekommen erst durch die Klammer ihren Sinn.
   - type: section
     id: regel
@@ -108,7 +108,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Textstellen"
             falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. {grund}"
-            falschEigenschaft: "„{wort}“ passt nicht zu dieser Zeile. {grund} Schau auf die Klammer und auf die Wörter."
+            falschEigenschaft: "„{wort}“ passt nicht zu dieser Zeile. {grund}"
             unbeantwortet: Wähle einen Satz. Dann kannst du prüfen.
         examples:
           accepted:
@@ -154,6 +154,6 @@ blocks:
           - text: "„Ist mir egal“ ist nicht wörtlich gemeint: Die Klammern und das Ende zeigen etwas anderes."
             source: /szenen/szene-untersuchen/#regel
         solution: |
-          „Mira, Sam will mit, gibt es aber erst nicht zu. Als Ole von der Schnur redet, klappt Sam das Buch zu und liest
+          „Mira, Sam will mit, gibt es aber erst nicht zu. Als Ole sagt, allein reiße ihm der Drachen ab, klappt Sam das Buch zu und liest
           nicht mehr. Und als Ole zur Tür geht, springt Sam auf, greift nach der Jacke und ruft ‚Warte!‘. Darum ist ‚Ist
           mir egal‘ nur so gesagt. Spiel also nicht die ganze Zeit gelangweilt.“

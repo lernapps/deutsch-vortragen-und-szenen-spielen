@@ -62,7 +62,7 @@ blocks:
         pairs:
           - { left: "Wenn es kalt wird, bleibt er bis zum Frühling in seinem Nest liegen.", right: "Winterschlaf" }
           - { left: "Sobald es dunkel ist, geht er los und sucht etwas zu fressen.", right: "nachts: Futtersuche" }
-          - { left: "Kein Fuchs beißt gern in so ein Fell hinein.", right: "Stacheln: Schutz" }
+          - { left: "Kein Fuchs beißt gern in so ein Stachelkleid.", right: "Stacheln: Schutz" }
           - { left: "Kommt ihm jemand zu nah, sieht er plötzlich aus wie ein Ball.", right: "Gefahr: einrollen" }
         explanation: Ein Stichwort trägt den Kern. Den Satz bildest du beim Sprechen selbst.
       - type: single-choice
@@ -158,7 +158,7 @@ blocks:
 
               **Plakat:** keine Überschrift. Beide Sätze in kleiner Schrift, daneben ein Foto vom Urlaub am Strand.
         points:
-          - text: "Auf Jannis' Karten stehen nur Stichwörter und Zahlen, etwa „60 Liter“, „8 Fische“, „abends füttern“."
+          - text: "Auf Jannis' Karten stehen nur Stichwörter und Zahlen, etwa „60 Liter“, „8 Fische“, „abends füttern“, damit Jannis hochschauen kann."
             source: /kurzvortrag/zettel-und-plakat/#regel
           - text: "Das Plakat bekommt eine Überschrift, an der man das Aquarium erkennt."
             source: /kurzvortrag/zettel-und-plakat/#regel
@@ -169,7 +169,7 @@ blocks:
         solution: |
           Karte 1: „2 Jahre Aquarium, 60 Liter“. Karte 2: „8 Fische, abends füttern, vorsichtig“. Plakat: „Mein
           Aquarium“, ein großes Foto davon, darunter „60 Liter, 8 Fische“. So kannst du beim Sprechen hochschauen, und
-          die Klasse hört dir zu, statt kleine Sätze zu lesen. Das Strandfoto hat nichts mit den Fischen zu tun.
+          die Klasse hört dir zu, statt kleine Sätze zu lesen. Die Überschrift zeigt sofort, worum es geht. Das Strandfoto hat nichts mit den Fischen zu tun.
       - type: text
         text: Jetzt bist du dran. Mach Karten und Plakat zu deinem eigenen Plan und halte den Vortrag vor jemandem, im Stehen.
       - type: vue-component

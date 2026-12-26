@@ -18,7 +18,7 @@ blocks:
     blocks:
       - type: single-choice
         id: bu-fund
-        text: Nach welchem Satz braucht niemand mehr das Buch selbst zu lesen?
+        text: Ella hat drei Sätze für ihre Vorstellung aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
         material:
           - type: text
             text: |
@@ -68,7 +68,7 @@ blocks:
               right: "Worum geht es",
             }
           - { left: "„Ich lese euch vor, wie Berta zum ersten Mal abhebt.“", right: "Leseprobe" }
-          - { left: "„Ich empfehle es, weil man beim Salz im Tee laut lachen muss.“", right: "Meine Meinung" }
+          - { left: "„Ich empfehle es, weil man über Bertas Landungen laut lachen muss.“", right: "Meine Meinung" }
         explanation: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
       - type: multiple-choice
         id: bu-ende
@@ -122,7 +122,7 @@ blocks:
         material:
           - type: text
             text: |
-              **Das geschieht (ausgedacht):** Jamal findet in einem hohlen Baum einen alten Schlüssel. Er will wissen,
+              **Das geschieht (eine ausgedachte Abenteuergeschichte):** Jamal findet in einem hohlen Baum einen alten Schlüssel. Er will wissen,
               wozu er passt. Nach vielen Versuchen öffnet er damit eine Kiste auf Omas Dachboden. Darin liegen Briefe,
               die Oma als Kind geschrieben hat.
 
@@ -133,7 +133,7 @@ blocks:
 
               **Stelle C:** „Dort, sagte sie, habe sie ihn schon beim zweiten Mal gesehen.“
         points:
-          - text: "Ich nenne „Der Schlüssel im Baum“, Lio Brandt, und Jamals Frage, wozu der Schlüssel passt."
+          - text: "Ich nenne „Der Schlüssel im Baum“ von Lio Brandt, dass es eine Abenteuergeschichte ist, und Jamals Frage, wozu der Schlüssel passt."
             source: /buch/aufbau-und-leseprobe/#regel
           - text: "Kiste, Dachboden und Briefe verrate ich nicht."
             source: /buch/aufbau-und-leseprobe/#regel
@@ -141,8 +141,10 @@ blocks:
             source: /buch/aufbau-und-leseprobe/#regel
           - text: "A verrät das Ende, und bei C weiß niemand, wer „sie“ ist und was „dort“ meint."
             source: /buch/aufbau-und-leseprobe/#regel
+          - text: "Am Ende sage ich meine Meinung und begründe sie mit der Geschichte."
+            source: /buch/aufbau-und-leseprobe/#regel
         solution: |
-          „Mein Buch heißt ‚Der Schlüssel im Baum‘ von Lio Brandt. Jamal findet in einem hohlen Baum einen alten
+          „Mein Buch heißt ‚Der Schlüssel im Baum‘ von Lio Brandt. Es ist eine Abenteuergeschichte. Jamal findet in einem hohlen Baum einen alten
           Schlüssel und will herausfinden, wozu er passt. Hört zu: ‚Der Schlüssel war warm, als hätte ihn gerade jemand
           gehalten. …‘ Ich empfehle das Buch, weil man sofort mitraten will.“ Ich nehme B, weil man die Stelle ohne
-          Vorwissen versteht. A wäre schon das Ende, und bei C fehlt, wer spricht und wovon.
+          Vorwissen versteht und sie offen lässt, wer da war. A wäre schon das Ende, und bei C fehlt, wer spricht und wovon.

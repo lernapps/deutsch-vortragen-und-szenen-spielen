@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Stimme und Körper kannst du nun beim freien Sprechen einsetzen. Beim Vorlesen vergisst man sie leicht, weil die
+      Stimme und Körper hast du jetzt geübt. Beim Vorlesen vergisst man sie leicht, weil die
       Augen am Text kleben: Du liest deiner kleinen Schwester eine Geschichte vor, alles klingt gleich, und sie fragt:
       „Wer hat das jetzt gesagt?“ Darum planst du das Vorlesen, bevor du den Mund aufmachst.
   - type: section
@@ -49,7 +49,9 @@ blocks:
         text: |
           Beim Fernglas hat die Pause entschieden, welche Wörter zusammengehören. Was du ohne Halt sprichst, hört man als
           eine Gruppe. Deshalb setzt du Pausen dort, wo eine Gruppe endet: am Satzende eine lange, an Komma und
-          Doppelpunkt eine kurze. Wo eine Zeile auf dem Blatt endet, ist dabei egal.
+          Doppelpunkt eine kurze. Wo eine Zeile auf dem Blatt endet, ist dabei egal. Eine kurze Pause
+          darf auch vor etwas Wichtigem stehen, etwa vor einer Zahl. Falsch ist eine Pause, wenn sie Wörter trennt, die
+          zusammengehören, wie „im | Winter“.
 
           Wie laut und wie schnell du liest, verrät dir der Text selbst. Wer „flüstert“ oder „schleicht“, klingt leise
           und oft langsam, wer „brüllt“ oder „ruft“, laut, und wer „rennt“, schnell. Alles das schreibst du vorher in
@@ -81,19 +83,19 @@ blocks:
             info: Die kurzen Pausen stehen zwischen Wortgruppen, die lange am Satzende. Kein Wort wird von seinem Partner getrennt.
           - text: "Lina öffnete die Schublade | und fand einen Schlüssel, der | golden glänzte. ||"
             correct: false
-            info: „der“ gehört zu dem, was folgt. Die Pause gehört ans Komma, also vor „der“.
+            info: „der“ gehört zu dem, was folgt. Sprich die Stelle und achte darauf, wo das Komma steht.
         explanation: Pausen folgen den Satzzeichen und dem Sinn. Was zusammengehört, liest du in einem Zug.
       - type: single-choice
         id: pa-grund
         text: "Du willst „Alle rannten, so schnell sie konnten, davon!“ schneller lesen. Warum ist das richtig?"
         options:
-          - text: Weil jeder Satz mit Ausrufezeichen schnell gelesen wird.
+          - text: Weil am Ende des Satzes ein Ausrufezeichen steht.
             correct: false
             info: Ein Ausrufezeichen kann auch Freude oder Zorn zeigen. Es sagt noch nichts über das Tempo.
-          - text: Weil man eine spannende Stelle immer schneller liest als den Rest.
+          - text: Weil der Satz durch Kommas in kurze Stücke geteilt ist.
             correct: false
-            info: Spannend kann auch langsam sein, zum Beispiel wenn jemand schleicht.
-          - text: Weil die Figuren rennen und die Stimme die Eile zeigen soll.
+            info: Kommas zeigen Pausen an. Über das Tempo sagen sie nichts.
+          - text: Weil die Figuren rennen und man die Eile hören soll.
             correct: true
             info: Das Tempo soll zu dem passen, was geschieht. Ein Signal ist „so schnell sie konnten“.
         explanation: Begründe jedes Zeichen mit etwas, das im Text steht.
@@ -116,7 +118,7 @@ blocks:
             unbeantwortetPausen: Setz mindestens eine Pause.
         examples:
           accepted:
-            - { seed: 1, answer: ["", "|", "", "", "", "", "||", "", "", "|", "", "", "", "||", "", "", "", "|", ""] }
+            - { seed: 1, answer: ["", "|", "", "", "", "", "||", "", "|", "", "", "", "", "||", "", "", "", "|", ""] }
           rejected:
             - { seed: 1, answer: ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""] }
       - type: vue-component
@@ -143,12 +145,12 @@ blocks:
             - { seed: 1, answer: ["lauter", "normal", "normal", "lauter", "normal", "normal"] }
   - type: section
     id: jetzt-du
-    title: Sams Partitur
+    title: Lucas Partitur
     blocks:
       - type: open-task
         id: pa-vorlesen
         task: |
-          Sam liest morgen sechs Kindern vor und zeigt dir die Partitur. Einiges passt nicht zum Text. Schreib auf, was
+          Luca liest morgen sechs Kindern vor und zeigt dir die Partitur. Einiges passt nicht zum Text. Schreib auf, was
           du änderst und warum. Lies den Text dann so vor, als säßen die sechs Kinder vor dir.
         material:
           - type: quote

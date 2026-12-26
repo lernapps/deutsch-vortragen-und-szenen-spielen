@@ -17,14 +17,14 @@ blocks:
     title: Ein Satz, dreimal anders
     blocks:
       - type: text
-        text: Sprich jeden der drei Sätze halblaut. Das fett gedruckte Wort sprichst du kräftiger als die anderen.
+        text: Sprich jeden der drei Sätze halblaut. Das Wort in GROSSBUCHSTABEN sprichst du kräftiger als die anderen.
       - type: matching
         id: st-fragen
         text: Welche Frage beantwortet jeder Satz?
         pairs:
-          - { left: "**Jonas** hat heute gekocht.", right: "Wer hat heute gekocht?" }
-          - { left: "Jonas hat **heute** gekocht.", right: "Wann hat Jonas gekocht?" }
-          - { left: "Jonas hat heute **gekocht**.", right: "Was hat Jonas heute gemacht?" }
+          - { left: "JONAS hat heute gekocht.", right: "Wer hat heute gekocht?" }
+          - { left: "Jonas hat HEUTE gekocht.", right: "Wann hat Jonas gekocht?" }
+          - { left: "Jonas hat heute GEKOCHT.", right: "Was hat Jonas heute gemacht?" }
         explanation: Die Wörter bleiben gleich. Allein die Betonung sagt, auf welche Frage der Satz antwortet.
   - type: section
     id: regel
@@ -155,6 +155,6 @@ blocks:
           - text: "Treffpunkt, Uhrzeit und Regenjacke stehen alle in meiner Durchsage."
             kind: form
         solution: |
-          „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um
+          „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um
           (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“ Laut genug für Timo, aber nicht
           geschrien. Bei der Uhrzeit langsam, damit man sie sich merkt.

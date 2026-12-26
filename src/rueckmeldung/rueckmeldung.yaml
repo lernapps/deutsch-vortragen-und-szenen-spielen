@@ -75,7 +75,7 @@ blocks:
           - text: "„Mir hat deine Frage gefallen, und du kannst das wirklich.“"
             correct: false
             info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“"
+          - text: "„Deine Frage war toll. Am Schluss wünsche ich mir, dass du hochschaust.“"
             correct: true
             info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
         explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
@@ -103,7 +103,7 @@ blocks:
           - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
             correct: false
             info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
-          - text: "„Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“"
+          - text: "„Am Anfang habe ich nicht alles verstanden. Ich wünsche es mir deutlicher.“"
             correct: true
             info: "Was du wahrgenommen hast, wo, und was anders sein kann."
           - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
@@ -139,8 +139,10 @@ blocks:
             source: /rueckmeldung/rueckmeldung/#regel
         solution: |
           „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die
-          Zahlen habe ich gut verstanden. Beim Plakat habe ich dich schlechter gehört, weil du dich umgedreht hast. Ich
+          Zahlen habe ich gut verstanden. Beim Plakat hast du dich umgedreht und abgelesen. Ich
           wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
+      - type: text
+        text: Mit dem Bogen prüfst du auch andere. Darum fragt er hier nach „ihr oder ihm“.
       - type: vue-component
         id: rm-bogen
         component: ChecklisteAnzeige

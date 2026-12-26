@@ -15,7 +15,7 @@
       }
     - {
         id: kuh-pro1-e,
-        text: "Als die Kuh im Tierladen Salz mit Zucker verwechselte, musste ich laut lachen.",
+        text: "Als die Kuh Salz statt Zucker in den Tee streute, musste ich laut lachen.",
         typ: beispiel,
         seite: pro,
         argumentId: kuh-pro1,

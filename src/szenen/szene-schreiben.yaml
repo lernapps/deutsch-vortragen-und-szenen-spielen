@@ -49,7 +49,7 @@ blocks:
           hört: eine Handlung oder einen Satz. Beim Schreiben gehst du wieder den
           [Schreibfahrplan](/kurzvortrag/planen/#regel) ab.
 
-          **Merke: Was man hört, ist Rede. Was man sieht oder wie es klingt, steht in der Klammer.**
+          **Merke: Was die Figur sagt, ist Rede. Was sie tut und wie sie klingt, steht in der Klammer.**
   - type: section
     id: uebung
     title: Umbauen und prüfen
@@ -67,7 +67,7 @@ blocks:
           - text: "BAUER: ruft, gib mir den Hut!"
             correct: false
             info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
-        explanation: Name, Regie, Rede.
+        explanation: Name, Klammer, Rede.
       - type: vue-component
         id: ss-zeile
         component: Szenenzeile
@@ -106,7 +106,7 @@ blocks:
             stationen:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan in Sätze?" }
               - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
@@ -163,6 +163,8 @@ blocks:
             source: /szenen/szene-schreiben/#regel
           - text: "Kein Satz erzählt „Nuri traute sich nicht“: Daraus ist eine Handlung oder Rede geworden."
             source: /szenen/szene-schreiben/#regel
+          - text: Meine Szene hat fünf bis acht Zeilen.
+            kind: form
         solution: |
           NURI: (leise) Leihst du mir deine Taschenlampe?\
           ELIF: (schüttelt den Kopf, brummt) Die brauche ich selbst.\

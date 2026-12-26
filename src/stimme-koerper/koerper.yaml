@@ -58,7 +58,7 @@ blocks:
     blocks:
       - type: single-choice
         id: ko-lage
-        text: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was tut sie mit ihrem Körper?
+        text: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was sollte sie mit ihrem Körper tun?
         options:
           - text: "Sie schaut in die erste Reihe und antwortet laut."
             correct: false
@@ -75,7 +75,7 @@ blocks:
         text: Jonas hält einen Vortrag über Eulen. Was stört die Zuhörer?
         material:
           - type: quote
-            text: "Jonas steht zur Tafel gedreht, mit dem Rücken halb zur Klasse. Er hält seine Karten mit Stichwörtern (Wörtern zum Erinnern) in der Hand und schaut nur darauf. Bei „Eulen sind ganz leise“ flüstert er und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
+            text: "Jonas steht zur Tafel gedreht, mit dem Rücken halb zur Klasse. Er hält seine Karten mit Stichwörtern (Wörtern zum Erinnern) in der Hand und schaut nur darauf. Bei „Eulen sind ganz leise“ flüstert er gut hörbar und legt den Finger auf den Mund. Am Ende klopft er ungeduldig mit dem Fuß, während eine Frage gestellt wird."
             origin: { author: Beschreibung für diese App }
             source: eigener Text
             licence: CC-BY-4.0
