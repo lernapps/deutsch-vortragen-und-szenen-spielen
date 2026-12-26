@@ -162,16 +162,17 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Orchestrator-Session an Stelle des Creators: Gemergt (PR #4). Weitergegebene Worte des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert: Titel, Schuljahre und Zusammenfassung bleiben) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Nie auf main pushen (Auftrag): der Plan geht als kleiner PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -181,14 +182,15 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
 
 ### Phases reached
 
-Commit, bis zum Checkpoint „publish“: PR #4 nach `main`, CI grün, Vorschau steht. Checkpoints Recherche und Plan von der Orchestrator-Session beantwortet (an Stelle des Creators). Merge macht die Orchestrator-Session.
+Commit: PR #4 von der Orchestrator-Session gemergt, `Pages` grün, neue Fassung online. Recherche, Plan und Veröffentlichen wurden von der Orchestrator-Session beantwortet (an Stelle des Creators).
 
 ### Creator turns after the plan
 
-Keine Nachricht des Creators. Von der Orchestrator-Session eine: Ja zu Recherche und Plan.
+Keine direkte Nachricht des Creators. Von der Orchestrator-Session: Ja zu Recherche und Plan, drei Nacharbeitspunkte mit Zusätzen vor dem Merge (Betonung, Reihenfolge der Auswahlfragen, Luca-Partitur, Linktext, Beleg zur doppelten Verneinung), dann Merge und der Auftrag für diesen Nachtrag; darin das Wort des Creators zum Mergen.
 
 ### Where I had to guess
 
 - Alle neuen Lagen, Figuren, Texte und Materialien der offenen Aufgaben: selbst erfunden.
 - Branchname `ueberarbeitung` (Auftrag) statt `increment/02-…` (Planvorlage).
-- Doppelte Verneinung: mit Wikipedia belegt, keine Primärquelle gefunden bzw. geöffnet.
+- Doppelte Verneinung: mit dem Duden-Sprachratgeber belegt (geöffnet), nicht mit der gedruckten Duden-Grammatik.
+- Welche neue Frage je Seite als „Begründung oder Grenzfall“ taugt: selbst gewählt, von keinem Prüfer gelesen.
