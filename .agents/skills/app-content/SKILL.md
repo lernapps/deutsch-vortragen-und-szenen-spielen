@@ -13,7 +13,7 @@ Partner.
 ## Curriculum
 
 Richtstufe 5-6. Orientierung: Lernlandkarte Deutsch (`https://lernapps.net/apps/map/deutsch.json`), der Bauauftrag
-#1484 und die gemeinsamen Regeln des Epics (lernapps/apps#488, Nachträge 1 bis 5). Amtliches Regelwerk 2024 für
+#1484 und die gemeinsamen Regeln des Epics (lernapps/apps#488, Nachträge 1 bis 7). Amtliches Regelwerk 2024 für
 Schreibung und Zeichen.
 
 ## Competencies
@@ -30,10 +30,22 @@ Strang `sprechen-zuhoeren`, außer `texte-medien` (markiert).
 
 ## Content structure
 
-Abschnitte je Seite: `einstieg` (Ziel, erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler),
-`uebung` (mindestens vier Übungen, leicht → schwer, darunter eine Frage), Kapitelende `jetzt-du` (offene Aufgabe mit
-Checkliste und Musterlösung) und `bogen` (`ChecklisteAnzeige` bis zur Frage des Kapitels). Jede Sprechaufgabe nennt,
-wer zuhört und wie groß der Raum ist. Jede Seite hat `scope`.
+Jede Seite außer der Wiederholung, in dieser Reihenfolge (Nachtrag 7, Vorbild Kapitel „Wandel“ in
+deutsch-sprache-und-wirkung):
+
+1. Erster Block `text` ohne Überschrift: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben des Kindes,
+   wozu die Seite da ist. Nie „Nach dieser Seite kannst du …“.
+2. `einstieg`: ein Fund als Übung, an dem das Kind selbst etwas bemerkt (keine Definition, keine Tabelle, die die
+   Lösung nennt).
+3. `regel`: ein Fließtext, der genau diesen Fund erklärt, mit höchstens einem **Merke**-Satz. `definition` nur für ein
+   neues Fachwort. Keine Kästen „Beispiel“ oder „Typischer Fehler“, keine Tabelle mit demselben Inhalt. Ausnahmen als
+   Werkzeug: die Zeichentabelle der Sprechpartitur, die Grafik des Schreibfahrplans.
+4. `uebung`: begründen und anwenden, leicht → schwer, mindestens drei Übungen.
+5. `jetzt-du`: eine `open-task` mit Lage, Adressat und abgedrucktem Material, die mehr verlangt als die Übungen davor
+   (Transfer, Unterscheiden, Urteil). 3 bis 4 Checklistenpunkte nennen den Inhalt, der an diesem Material drinstehen
+   muss; die Musterlösung erfüllt genau diese. Am Kapitelende danach `ChecklisteAnzeige` bis zur Frage des Kapitels.
+
+Jede Sprechaufgabe nennt, wer zuhört. Jede Seite hat `scope`.
 
 ## Komponenten
 
@@ -56,6 +68,9 @@ Rückmeldung, Figurenkarte, Regieanweisung, Replik (Figurenrede). Fachwörter be
 - Situation → Sprechweise (`single-choice`, drei bis vier Angebote, gleich viele je Aufgabe).
 - `Sprechpartitur` (`betonung`): generierte Sätze aus `src/data/betonung.yaml`; Stufe `frage` (W-Frage), Stufe
   `widerspruch` (verbessern). Antwort: das betonte Wort.
+- Hinweise nach falschen Antworten (auch `grund` in `partitur-stellen`, `szenen-stellen`, `figuren`, Meldungen der
+  `Szenenzeile`) zeigen auf das Signal im Text und nennen die Lösung nicht.
+- Zuordnungen: rechte Seiten neutral und gleich gebaut, die Begründung steht in `explanation`.
 - Feste Fragen: Ablenker aus demselben Satz oder derselben Lage; die richtige Stelle wechselt
   (`src/components/Loesungsstellen.test.ts` prüft die Verteilung).
 - `open-task` für jeden Sprech- und Schreibauftrag am Ende.
@@ -71,6 +86,8 @@ Haltung, nie ihre Wirkung.
 
 Lernlandkarte Deutsch; Amtliches Regelwerk 2024 (rechtschreibrat.com). Gedicht: Christian Morgenstern, „Die drei
 Spatzen“ (gemeinfrei), Wortlaut an einer Ausgabe geprüft. Alle anderen Texte für diese App geschrieben (CC BY 4.0).
+Doppelte Verneinung im Gedicht („hats niemand nicht“: kein Fehler, alte oder mundartliche Sprache):
+https://de.wikipedia.org/wiki/Doppelte_Verneinung (nennt den Vers).
 
 ## Adding a chapter or round
 
@@ -82,5 +99,6 @@ Skill `lernapps-explainer-self-assessment` sagt (das Gedicht bleibt draußen: Au
 
 - Falsche Optionen sind Fehler, die Kinder wirklich machen: gleich lang, gleich ernst, keine Übertreibungen, die sich
   selbst verraten.
+- Die Szene „Der Drachen“ (Ole, Sam) steht wortgleich auf `szene-untersuchen` und `szene-spielen`.
 - Die Spielszene „Berta will fliegen“ und die erfundenen Bücher „Die Kuh, die rückwärts flog“ und „Das Licht im Keller“
   kommen auf mehreren Seiten vor: Namen und Handlung überall gleich halten.
