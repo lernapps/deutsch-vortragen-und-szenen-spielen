@@ -7,50 +7,54 @@ scope: |
   Beobachtung. Konkret heißt: eine Stelle oder etwas, das man sehen oder hören kann. Typische Fehler: „war gut“,
   über die Person statt über den Vortrag urteilen, einen Mangel überhören, weil der Rest gefällt.
 blocks:
+  - type: text
+    text: |
+      Du hast selbst vorgetragen. Jetzt sitzt du auf der anderen Seite: Ali ist fertig, schaut dich an und fragt: „Wie
+      war ich?“ Damit deine Antwort Ali etwas bringt, musst du beim Zuhören genau hinschauen.
   - type: section
     id: einstieg
-    title: „War gut“ hilft niemandem
+    title: Zwei Antworten für Ali
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du einen Vortrag **prüfen** und dein Urteil belegen.
+      - type: single-choice
+        id: vp-fund
+        text: Ali möchte beim nächsten Mal etwas genau so wieder machen. Welche Antwort sagt ihm, was?
+        material:
+          - type: text
+            text: |
+              **Lea:** „War gut, echt, hat mir richtig gefallen!“
 
-          Ali hat einen Vortrag über den Igel gehalten. Lea sagt: „War gut.“ Und Ben sagt: „Du hast bei der Zahl mit den Stacheln
-          eine Pause gemacht, da habe ich aufgepasst.“ Welcher Satz hilft Ali beim nächsten Mal?
+              **Ben:** „Vor der Zahl mit den Stacheln hast du kurz gewartet, da habe ich aufgepasst.“
+        options:
+          - text: Bens Antwort
+            correct: true
+            info: Ali weiß nun, was er getan hat, an welcher Stelle und wie es gewirkt hat.
+          - text: Leas Antwort
+            correct: false
+            info: Ali freut sich, erfährt aber nicht, was er wiederholen soll.
+          - text: Beide gleich, denn beide loben ihn.
+            correct: false
+            info: Stell dir vor, du bist Ali und übst heute Abend. Womit kannst du etwas anfangen?
+        explanation: Erst eine Beobachtung zeigt, was genau gut war.
   - type: section
     id: regel
-    title: So prüfst du
+    title: Beobachten, dann urteilen
     blocks:
       - type: definition
         term: Beobachtung
         explanation: Etwas, das du gesehen oder gehört hast, mit der Stelle, an der es war.
-      - type: table
-        caption: Urteil oder Beobachtung
-        header: [Nur ein Urteil, Eine Beobachtung]
-        rows:
-          - ["Du warst leise.", "Hinten habe ich das Wort „Winterschlaf“ nicht verstanden."]
-          - ["Das Plakat ist toll.", "Auf dem Plakat konnte ich die Zahlen von meinem Platz aus lesen."]
-          - ["Langweilig.", "Nach der Einleitung hast du lange nur abgelesen."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** „Frage 1, erfüllt: Du hast oft in die Runde geschaut.“ Oder: „Frage 2, nicht erfüllt: Am
-              Satzende hast du keine Pause gemacht.“
+      - type: text
+        text: |
+          Ben hat Ali nicht bewertet, sondern erzählt, was er gehört hat. „Du warst leise“ ist ein Urteil. „Hinten habe
+          ich das Wort ‚Winterschlaf‘ nicht verstanden“ ist eine **Beobachtung**, und Ali weiß dann, wo er ansetzen
+          kann. Zum Prüfen gehst du die Fragen deines Feedback-Bogens nacheinander durch: Stimme und Blick, Betonung und
+          Pausen, Stichwortzettel und Plakat. Zu jeder Frage suchst du eine Beobachtung und entscheidest dann „erfüllt“
+          oder „nicht erfüllt“. Gefällt dir ein Vortrag im Ganzen, überhörst du leicht den einen Mangel. Frage für Frage
+          zu gehen schützt davor. Und du urteilst über den Vortrag, nie über den Menschen.
 
-              **So nicht:** „Alles super.“ oder „Du kannst das einfach nicht.“ Das eine sagt nichts, das andere greift
-              die Person an.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Weil ein Vortrag im Ganzen gefällt, überhört man den einen Mangel. Geh Frage für Frage durch und such zu
-              jeder eine Beobachtung.
+          **Merke: Was habe ich gesehen oder gehört, und an welcher Stelle?**
   - type: section
     id: uebung
-    title: Übungen
+    title: Belege finden
     blocks:
       - type: matching
         id: vp-belege
@@ -123,25 +127,32 @@ blocks:
                 zettel: { urteil: nicht-erfuellt, stelle: 2 }
   - type: section
     id: jetzt-du
-    title: Jetzt prüfst du echt
+    title: Leos Baumhaus
     blocks:
       - type: open-task
         id: vp-echt
         task: |
-          Hör jemandem zwei Minuten beim Erzählen oder Vorlesen zu (jemand zu Hause oder ein Video). Schreib zu den
-          Fragen 1 bis 3 des Feedback-Bogens (Stimme und Blick, Betonung und Pausen, Stichwortzettel
-          und Plakat) je eine Beobachtung auf, mit der Stelle.
+          Lies Leos Vortrag. Prüf ihn mit den Fragen 1 bis 3 des Feedback-Bogens: Stimme und Blick, Betonung und Pausen,
+          Stichwortzettel und Plakat. Schreib zu jeder Frage „erfüllt“ oder „nicht erfüllt“ und deine Beobachtung mit
+          der Stelle.
+        material:
+          - type: quote
+            text: "Leo steht neben seinem Plakat, schaut in die Klasse und sagt laut: „Heute zeige ich euch mein Baumhaus!“ Dann wartet Leo kurz. „Es ist (kleine Pause) drei Meter hoch.“ Nach jedem Satz holt Leo Luft. Beim Plakat dreht Leo der Klasse den Rücken zu und liest alle Stichwörter vor. Gegen Ende wird die Stimme immer leiser: „Und oben …“ Von hinten ruft jemand: „Was?“"
+            origin: { author: Vortrag für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Zu jeder Frage habe ich etwas notiert, das ich gesehen oder gehört habe.
+          - text: "Frage 1: nicht erfüllt. Am Ende ist Leo so leise, dass hinten jemand „Was?“ ruft, auch wenn der Anfang laut war."
             source: /rueckmeldung/vortrag-pruefen/#regel
-          - text: Zu jeder Beobachtung steht die Stelle dabei.
+          - text: "Frage 2: erfüllt. Vor „drei Meter“ und nach jedem Satz macht Leo eine Pause."
             source: /rueckmeldung/vortrag-pruefen/#regel
-          - text: Kein Satz bewertet die Person selbst, nur das, was sie getan hat.
+          - text: "Frage 3: nicht erfüllt. Beim Plakat dreht Leo sich um und liest ab, statt frei zur Klasse zu sprechen."
             source: /rueckmeldung/vortrag-pruefen/#regel
-          - text: Ich habe drei Notizen in ganzen Sätzen geschrieben.
-            kind: form
+          - text: "Meine Sätze sagen nur, was Leo getan hat, nichts darüber, wie Leo als Mensch ist."
+            source: /rueckmeldung/vortrag-pruefen/#regel
         solution: |
-          Frage 1: „Bei den ersten Sätzen habe ich alles verstanden, gegen Ende wurde es leiser.“ Frage 2: „Vor dem
-          Namen des Ortes war eine Pause.“ Frage 3: „Er hat nur beim Datum auf den Zettel geschaut.“
+          Frage 1, nicht erfüllt: „Bei ‚Und oben …‘ wurdest du so leise, dass hinten jemand nachfragen musste.“ Frage 2,
+          erfüllt: „Vor ‚drei Meter‘ hast du gewartet, das habe ich mir gemerkt.“ Frage 3, nicht erfüllt: „Beim Plakat
+          hast du uns den Rücken zugedreht und die Stichwörter abgelesen.“
       - type: text
-        text: Als Nächstes machst du aus deinen Notizen eine Rückmeldung, die man gern hört.
+        text: Als Nächstes machst du aus Beobachtungen eine Rückmeldung, die man gern hört.

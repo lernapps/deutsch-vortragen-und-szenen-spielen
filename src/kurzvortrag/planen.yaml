@@ -7,17 +7,54 @@ scope: |
   Hauptteil (drei Unterpunkte, einer nach dem anderen), Schluss (Kurzfassung und Dank). Vier Stationen des
   Schreibfahrplans. Typische Fehler: ohne Zuhörer planen, alles aufschreiben, ohne Schluss aufhören.
 blocks:
+  - type: text
+    text: |
+      Beim Gedicht standen die Wörter schon fest. Stellst du aber in der Tierwoche dein Lieblingstier vor, musst du sie
+      selbst finden. Wer einfach losredet, erzählt durcheinander, und die Klasse hört bald weg. Deshalb **planst** du
+      einen Kurzvortrag, bevor du ihn hältst.
   - type: section
     id: einstieg
-    title: Vom Thema zum Vortrag
+    title: Worum ging es eigentlich?
     blocks:
+      - type: single-choice
+        id: pl-raetsel
+        text: "Yasin hört diesen Vortrag und sagt: „Ich wusste die ganze Zeit nicht, worauf ich achten soll.“ Woran liegt das vor allem?"
+        material:
+          - type: quote
+            text: "„Er hat ganz viele Stacheln. Manchmal hört man ihn schnaufen. Abends läuft er durch unseren Garten. Im Winter schläft er lange. Also, das war mein Vortrag über den Igel.“"
+            origin: { author: Vortrag für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
+        options:
+          - text: Das Thema kommt erst ganz am Schluss.
+            correct: true
+            info: Bis dahin weiß Yasin nicht, wer „er“ ist und wozu die Sätze gehören.
+          - text: Jeder einzelne Satz ist viel zu kurz.
+            correct: false
+            info: Kurze Sätze versteht man gut. Lies den ersten Satz und frag dich, wer „er“ ist.
+          - text: Es fehlen genaue Zahlen zu dem Tier.
+            correct: false
+            info: Zahlen wären schön. Aber auch mit Zahlen wüsste Yasin noch nicht, wovon die Rede ist.
+        explanation: Zuhörer können nicht zurückblättern. Sie müssen am Anfang erfahren, worum es geht.
+  - type: section
+    id: regel
+    title: Vom Zuhörer aus planen
+    blocks:
+      - type: definition
+        term: Adressat
+        explanation: Die Menschen, für die du etwas machst, zum Beispiel deine Klasse beim Vortrag.
       - type: text
         text: |
-          Nach dieser Seite kannst du einen **Kurzvortrag** planen, sodass man dir gern zuhört.
+          Yasin konnte dem Vortrag nicht folgen, weil er zu spät erfahren hat, worum es geht. Lesen kann man noch
+          einmal, zuhören nicht. Darum fragst du zuerst, wer dein **Adressat** ist und was er am Ende wissen soll. Daraus
+          ergibt sich der Aufbau: Die **Einleitung** macht neugierig und nennt das Thema. Der **Hauptteil** erzählt drei
+          Unterpunkte nacheinander, und jeder hilft, das Thema zu verstehen. Der **Schluss** fasst kurz zusammen und
+          dankt.
 
-          Ein Kurzvortrag ist ein paar Minuten lang und hat ein Thema. Bevor du irgendetwas aufschreibst, gehst du vier
-          Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft auch beim Schreiben. Dein **Adressat** sind die
-          Menschen, für die du etwas machst.
+          Damit du nichts vergisst, gehst du vier Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft
+          auch beim Schreiben. Gerade bist du an der zweiten.
+
+          **Merke: Plane vom Zuhörer aus: Was soll am Ende hängen bleiben?**
       - type: vue-component
         id: pl-anzeige
         component: SchreibfahrplanAnzeige
@@ -47,36 +84,8 @@ blocks:
 
           1. Ziel und Adressat. 2. Plan (du bist hier). 3. Schreiben. 4. Überarbeiten.
   - type: section
-    id: regel
-    title: Drei Teile, immer in dieser Reihenfolge
-    blocks:
-      - type: table
-        caption: So ist ein Kurzvortrag gebaut
-        header: [Teil, Das passiert]
-        rows:
-          - [Einleitung, "Du machst neugierig und nennst dein Thema."]
-          - [Hauptteil, "Du erzählst drei Unterpunkte, also drei Teile deines Themas, einen nach dem anderen."]
-          - [Schluss, "Du fasst kurz zusammen und dankst fürs Zuhören."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** „Wisst ihr, wie viele Stacheln ein Igel hat? Heute erzähle ich euch vom Igel: wie er
-              aussieht, was er frisst und wie er überwintert.“
-
-              **So nicht:** „Also, äh, mein Thema. Ich fange jetzt an.“ Niemand weiß, worum es geht, und niemand ist
-              gespannt.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Unterpunkt, der nicht zum Thema passt, verwirrt, auch wenn er interessant ist. Frag bei jedem: Hilft
-              er, mein Thema zu verstehen?
-  - type: section
     id: uebung
-    title: Übungen
+    title: Ordnen und auswählen
     blocks:
       - type: ordering
         id: pl-ordnen
@@ -145,28 +154,37 @@ blocks:
         explanation: Alle Unterpunkte beantworten dieselbe Frage, nämlich die aus deinem Thema.
   - type: section
     id: jetzt-du
-    title: Jetzt planst du
+    title: Der Schulgarten
     blocks:
       - type: open-task
         id: pl-gliederung
         task: |
-          Such dir ein Thema, das du gut kennst. Schreib auf: Wer hört zu, was sollen die Leute am Ende wissen, wie
-          machst du sie neugierig, welche drei Unterpunkte erzählst du (in welcher Reihenfolge) und wie hörst du auf?
+          Du stellst Kindern, die neu an deiner Schule sind, den Schulgarten vor. Am Ende sollen sie Lust haben
+          mitzumachen. Wähle aus den Notizen, was du erzählst, und ordne es. Schreib außerdem deinen ersten und deinen
+          letzten Satz auf.
+        material:
+          - type: text
+            text: |
+              **Notizen:**
+
+              - Wir treffen uns mittwochs nach dem Mittagessen.
+              - Der Hausmeister hat ein rotes Auto.
+              - Wir säen, gießen und ernten.
+              - Die Gießkannen haben 8 Euro gekostet.
+              - Letztes Jahr gab es Tomaten, Möhren und Kräuter.
+              - Am Schuppen blättert die Farbe ab.
+              - Mitmachen kann man auch ohne Erfahrung.
         points:
-          - text: Ich habe geschrieben, wer zuhört und was die Leute behalten sollen.
-            source: /kurzvortrag/planen/#einstieg
-          - text: Meine Einleitung macht neugierig und nennt das Thema.
+          - text: "Mein erster Satz nennt den Schulgarten und macht neugierig, etwa mit einer Frage an die Neuen."
             source: /kurzvortrag/planen/#regel
-          - text: Alle drei Unterpunkte beantworten eine Frage zu meinem Thema.
+          - text: "Meine Punkte sagen, was man dort tut oder erntet und wann und wie man mitmachen kann."
             source: /kurzvortrag/planen/#regel
-          - text: Am Ende fasse ich kurz zusammen und bedanke mich.
+          - text: "Auto, Preis der Gießkannen und Farbe am Schuppen lasse ich weg: Sie helfen nicht beim Mitmachen."
             source: /kurzvortrag/planen/#regel
-          - text: Ich habe meinen Plan in Stichpunkten notiert, nicht als ganzen Text.
-            kind: form
+          - text: "Mein letzter Satz fasst kurz zusammen, lädt ein und dankt."
+            source: /kurzvortrag/planen/#regel
         solution: |
-          **Zuhörer:** meine Klasse. **Ziel:** Alle wissen, wie der Igel den Winter übersteht. **Einleitung:** „Wer
-          von euch schläft im Winter bis April? Ich erzähle vom Igel.“ **Hauptteil:** 1. Er frisst sich Speck an. 2.
-          Er baut ein Nest. 3. Er schläft monatelang und lebt vom Speck. **Schluss:** „Speck, Nest, Schlaf: so kommt er
-          durch den Winter. Danke!“
-      - type: text
-        text: Als Nächstes machst du aus deinem Plan einen Stichwortzettel und ein Plakat.
+          Anfang: „Habt ihr schon einmal eine Möhre gegessen, die ihr selbst gesät habt? Ich stelle euch unseren
+          Schulgarten vor.“ Dann: 1. Wir säen, gießen und ernten. 2. Letztes Jahr gab es Tomaten, Möhren und Kräuter.
+          3. Mittwochs nach dem Mittagessen, auch ohne Erfahrung. Schluss: „Säen, ernten, mittwochs: Kommt vorbei! Danke
+          fürs Zuhören.“

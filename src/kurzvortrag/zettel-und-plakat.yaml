@@ -7,51 +7,54 @@ scope: |
   Schrift, wenig Text, ein passendes Bild, geordnet). Frei sprechen mit dem Zettel. Typische Fehler: ganze Sätze
   ablesen, alles aufs Plakat schreiben, mit dem Rücken zur Klasse vom Plakat ablesen.
 blocks:
+  - type: text
+    text: |
+      Dein Plan steht. Was nimmst du nun mit nach vorn? Liest du alles von einem Blatt ab, schaust du kaum hoch, und
+      deine Klasse merkt das sofort. Ein **Stichwortzettel** hilft dir, frei zu sprechen, und ein **Plakat** hilft den
+      anderen beim Zuhören.
   - type: section
     id: einstieg
-    title: Spickzettel für freies Sprechen
+    title: Zwei Karten
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du mit einem **Stichwortzettel** frei sprechen und ein **Plakat** machen, das beim
-          Zuhören hilft.
+      - type: single-choice
+        id: zp-fund
+        text: Du schaust beim Vortrag in die Klasse und dann wieder auf deine Karte. Mit welcher Karte findest du schneller weiter?
+        material:
+          - type: text
+            text: |
+              **Karte A:** Der Igel hat etwa 6000 Stacheln, die ihn vor Feinden schützen.
 
-          Stell dir vor, du liest einen ganzen Text ab: Du schaust nie auf, und wer die Zeile verliert, ist verloren.
-          Mit Stichwörtern erzählst du in eigenen Sätzen.
+              **Karte B:** 6000 Stacheln → Schutz
+        options:
+          - text: Mit B, ein kurzer Blick reicht aus.
+            correct: true
+            info: Zahl und Stichwort erinnern dich. Den Satz bildest du selbst und schaust dabei hoch.
+          - text: Mit A, dort steht jedes Wort schon da.
+            correct: false
+            info: Du musst die Stelle im Satz erst wiederfinden, und dann liest du ihn ab.
+          - text: Mit beiden, es steht ja dasselbe drauf.
+            correct: false
+            info: Der Inhalt ist gleich. Vergleiche, wie lange dein Auge auf jeder Karte braucht.
+        explanation: Ein Zettel soll dich erinnern, nicht für dich reden.
   - type: section
     id: regel
-    title: So machst du Zettel und Plakat
+    title: Was auf den Zettel und was aufs Plakat gehört
     blocks:
       - type: definition
         term: Stichwort
         explanation: Ein wichtiges Wort oder eine kurze Wortgruppe, die dich an einen ganzen Gedanken erinnert.
-      - type: table
-        caption: Zettel und Plakat
-        header: [Stichwortzettel, Plakat]
-        rows:
-          - ["Für dich", "Für die Zuhörer"]
-          - ["Stichwörter und Zahlen, keine Sätze", "wenige Wörter in großer Schrift"]
-          - ["Karte nummeriert, in der Reihenfolge des Vortrags", "Überschrift, ein passendes Bild, geordnet"]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Du willst sagen: „Der Igel hat etwa sechstausend Stacheln, die ihn vor Feinden schützen.“
+      - type: text
+        text: |
+          Karte B ist schneller, weil du sie mit einem Blick erfasst. Deshalb schreibst du auf deine Karten nur
+          Stichwörter und Zahlen, groß, und nummerierst sie in der Reihenfolge des Vortrags. Das Plakat ist dagegen für
+          die anderen da. Sie sollen dir zuhören, nicht lesen. Darum bekommt es eine Überschrift, wenige Wörter in großer
+          Schrift und ein Bild, das zum Thema passt, alles geordnet. Beim Sprechen stehst du neben dem Plakat, zeigst
+          darauf und schaust in die Klasse.
 
-              **So klappt es:** Auf der Karte steht „6000 Stacheln, Schutz“.
-
-              **So nicht:** Auf der Karte steht der ganze Satz. Dann liest du ihn ab.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein volles Plakat liest jeder, statt dir zuzuhören. Probier es aus drei Metern: Was du nicht erkennst,
-              lass weg oder mach es größer.
+          **Merke: Auf den Zettel nur, was dich erinnert. Aufs Plakat nur, was man beim Zuhören erfasst.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Kürzen und prüfen
     blocks:
       - type: matching
         id: zp-stichwort
@@ -139,26 +142,36 @@ blocks:
         explanation: Das Plakat gehört den Zuhörern, der Zettel dir. Du sprichst zu den Menschen.
   - type: section
     id: jetzt-du
-    title: Jetzt hältst du den Vortrag
+    title: Jannis braucht Hilfe
     blocks:
       - type: open-task
         id: zp-halten
         task: |
-          Schreib zu deinem Plan drei nummerierte Karten mit Stichwörtern. Mach ein Plakat auf einem Blatt. Halte dann
-          den Vortrag vor jemandem, etwa drei Minuten lang, im Stehen. Schreib danach auf, was gut ging und was nicht.
+          Jannis hält morgen einen Vortrag über sein Aquarium. Schreib ihm neue Karten und beschreib ein besseres Plakat.
+          Erklär ihm bei jeder Änderung, warum.
+        material:
+          - type: text
+            text: |
+              **Karte 1:** Ich habe seit zwei Jahren ein Aquarium, in das 60 Liter Wasser passen.
+
+              **Karte 2:** Darin schwimmen acht Fische, die ich jeden Abend ganz vorsichtig füttere.
+
+              **Plakat:** keine Überschrift. Beide Sätze in kleiner Schrift, daneben ein Foto vom Urlaub am Strand.
         points:
-          - text: Auf meinen Karten stehen nur Stichwörter und Zahlen, nummeriert.
+          - text: "Auf Jannis' Karten stehen nur Stichwörter und Zahlen, etwa „60 Liter“, „8 Fische“, „abends füttern“."
             source: /kurzvortrag/zettel-und-plakat/#regel
-          - text: Mein Plakat hat Überschrift, große Schrift, wenig Text und ein passendes Bild.
+          - text: "Das Plakat bekommt eine Überschrift, an der man das Aquarium erkennt."
             source: /kurzvortrag/zettel-und-plakat/#regel
-          - text: Ich habe beim Sprechen meine Zuhörer angeschaut und nicht vom Zettel abgelesen.
-            source: /stimme-koerper/koerper/#regel
-          - text: Ich habe aufgeschrieben, was gut ging und was nicht.
-            kind: form
+          - text: "Die kleinen Sätze kommen vom Plakat, dafür wenige Wörter in großer Schrift, weil die Klasse zuhören soll."
+            source: /kurzvortrag/zettel-und-plakat/#regel
+          - text: "Das Strandfoto wird durch ein Bild vom Aquarium oder von Fischen ersetzt."
+            source: /kurzvortrag/zettel-und-plakat/#regel
         solution: |
-          Karte 1: „Wer schläft bis April? Igel!“ Karte 2: „Speck, Nest, Winterschlaf“. Karte 3: „Kurz: Speck, Nest, Schlaf.
-          Danke!“ Plakat: Überschrift „Der Igel im Winter“, großes Bild eines Igels, darunter „Speck, Nest, Schlaf“.
-          Gut ging: Ich habe aufgeschaut. Nicht so gut: Am Anfang war ich zu schnell.
+          Karte 1: „2 Jahre Aquarium, 60 Liter“. Karte 2: „8 Fische, abends füttern, vorsichtig“. Plakat: „Mein
+          Aquarium“, ein großes Foto davon, darunter „60 Liter, 8 Fische“. So kannst du beim Sprechen hochschauen, und
+          die Klasse hört dir zu, statt kleine Sätze zu lesen. Das Strandfoto hat nichts mit den Fischen zu tun.
+      - type: text
+        text: Jetzt bist du dran. Mach Karten und Plakat zu deinem eigenen Plan und halte den Vortrag vor jemandem, im Stehen.
       - type: vue-component
         id: zp-bogen
         component: ChecklisteAnzeige
