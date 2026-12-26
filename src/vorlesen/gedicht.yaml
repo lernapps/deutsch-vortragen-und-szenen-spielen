@@ -38,12 +38,6 @@ blocks:
         origin: { author: Christian Morgenstern, work: "Die drei Spatzen, in: Klein Irmchen", year: 1921 }
         source: https://de.wikisource.org/wiki/Die_drei_Spatzen
         licence: gemeinfrei
-      - type: text
-        text: |
-          „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
-          warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler. So sprach man früher, und in
-          manchen Mundarten spricht man noch heute so: Die zweite verstärkt die erste. Im Hochdeutschen von heute sagt
-          man nur „niemand“ ([Doppelte Verneinung, Wikipedia](https://de.wikipedia.org/wiki/Doppelte_Verneinung)).
       - type: single-choice
         id: ge-reim
         text: "„Der Erich rechts und links der Franz / und mitten drin der freche …“ Deck das Gedicht ab. Warum fällt dir das fehlende Wort fast von allein ein?"
@@ -58,6 +52,12 @@ blocks:
             correct: false
             info: In der ersten Strophe geht es um den Strauch und die Spatzen, noch ohne Namen.
         explanation: Reime, Bilder und die Reihenfolge der Ereignisse helfen beim Behalten.
+      - type: text
+        text: |
+          „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
+          warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler. So sprach man früher, und in
+          manchen Mundarten spricht man noch heute so: Die zweite verstärkt die erste. Im Hochdeutschen von heute sagt
+          man nur „niemand“ ([Doppelte Verneinung, Wikipedia](https://de.wikipedia.org/wiki/Doppelte_Verneinung)).
   - type: section
     id: regel
     title: Lernen an Haken
