@@ -63,7 +63,8 @@ wonach jemand fragt oder was jemand falsch verstanden hat.
 
 Auch Lautstärke und Tempo richten sich nach den Menschen, die zuhören. Sitzt jemand weit weg, sprichst du
 lauter, an einem Tisch zu zweit leiser. Sollen sie sich etwas merken, etwa eine Uhrzeit, sprichst du langsamer
-und wartest danach kurz. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
+und wartest danach kurz. In einem großen
+Raum hilft außerdem, langsamer und mit deutlichen Endungen zu sprechen. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
 schneller und lauter. Lauter und schneller ist also nicht einfach besser: Wer schreit, klingt leicht wütend,
 und wer rast, verschluckt die Endungen.
 
@@ -218,8 +219,8 @@ und wer rast, verschluckt die Endungen.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich betone „Seiteneingang“, weil viele noch das Haupttor im Kopf haben. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
   - P2 (Inhalt) Bei „8.15 Uhr“ spreche ich langsamer und warte danach kurz, weil sich alle die Zeit merken müssen. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
-  - P3 (Inhalt) Ich spreche so laut, dass Timo ganz hinten mich versteht, ohne zu schreien. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
+  - P3 (Inhalt) Ich habe mir vorgenommen oder dazugeschrieben: so laut, dass Timo ganz hinten mich versteht, ohne zu schreien. Quelle: [/stimme-koerper/stimme/#regel](../../../stimme-koerper/stimme/#regel)
   - P4 (Form) Treffpunkt, Uhrzeit und Regenjacke stehen alle in meiner Durchsage.
-- Musterantwort: „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“ Laut genug für Timo, aber nicht geschrien. Bei der Uhrzeit langsam, damit man sie sich merkt.
+- Musterantwort: „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“ „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. Bei der Uhrzeit spreche ich langsam und warte, damit man sie sich merkt. Ich spreche laut genug für Timo, aber ich schreie nicht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#st-sprechen](../?via=tutor#st-sprechen)

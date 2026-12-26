@@ -77,7 +77,7 @@ darauf und schaust in die Klasse.
 
 - Aufgabe `zp-halten` (unten)
 
-Jetzt bist du dran. Mach Karten und Plakat zu deinem eigenen Plan und halte den Vortrag vor jemandem, im Stehen.
+Jetzt bist du dran. Mach Karten und Plakat für den Schulgarten-Vortrag oder ein eigenes Thema und halte ihn vor jemandem, im Stehen.
 
 Interaktiv: Der Feedback-Bogen hat jetzt drei Fragen. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? 2. Betone ich so, dass man den Sinn hört, mit Pausen an den richtigen Stellen? 3. Spreche ich frei mit Stichwortzettel, und hilft mein Plakat beim Zuhören? Frage 3 ist neu.
 

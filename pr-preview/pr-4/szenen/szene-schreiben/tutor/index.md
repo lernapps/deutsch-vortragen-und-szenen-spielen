@@ -56,7 +56,7 @@ also musst du die Geschichte umschreiben.
 Die Erzählerin ist nicht verschwunden, ihre Auskünfte sind nur umgezogen. Wer spricht, steht als Rollenname vor
 der Zeile. Was jemand tut oder wie jemand klingt, kommt in die Klammer: aus „sagte sie ängstlich“ wird
 „(ängstlich)“, und „sagte“ fällt weg, weil man das Sprechen ja hört. Die Anführungszeichen braucht die Rede
-nicht mehr. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
+nicht mehr. In der Klammer steht, was gerade geschieht: „(lacht)“, nicht „lachte“. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
 hört: eine Handlung oder einen Satz. Beim Schreiben gehst du wieder den
 Schreibfahrplan ab.
 
@@ -69,6 +69,8 @@ Schreibfahrplan ab.
 - Aufgabe `ss-zeile` (unten)
 
 - Aufgabe `ss-fahrplan` (unten)
+
+- Aufgabe `ss-gefuehl` (unten)
 
 - Aufgabe `ss-fehler` (unten)
 
@@ -177,9 +179,19 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - Nr. 44: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → Lösung: - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan
   - Nr. 45: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich setze Regieanweisungen in Klammern dazu.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben
   - Nr. 46: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich spiele die Szene zur Probe und streiche, was stockt.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → Lösung: - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich spiele die Szene zur Probe und streiche, was stockt.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich notiere, wie die Szene beginnt, was passiert und wie sie endet.“ → 2 Plan
-  - Nr. 47: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich lege fest, wer mitspielt und was jede Figur will.“ - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → Lösung: - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat
-  - Nr. 48: Du schreibst eine Spielszene. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für das Schulfest spielt deine Gruppe eine kurze Szene vor. Adressat: die Gäste des Schulfests Art: Spielszene - „Ich setze Regieanweisungen in Klammern dazu.“ - „Ich prüfe, ob man versteht, was jede Figur will.“ - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ - „Ich schreibe die Rollennamen und die Rede auf.“ - „Ich lege fest, wer mitspielt und was jede Figur will.“ → Lösung: - „Ich setze Regieanweisungen in Klammern dazu.“ → 3 Schreiben - „Ich prüfe, ob man versteht, was jede Figur will.“ → 4 Überarbeiten - „Ich überlege, wer zuschaut und was die Szene zeigen soll.“ → 1 Ziel und Adressat - „Ich schreibe die Rollennamen und die Rede auf.“ → 3 Schreiben - „Ich lege fest, wer mitspielt und was jede Figur will.“ → 2 Plan
-- Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe ss-gefuehl
+
+- Aufgabe: Die Geschichte sagt: „Die Gans schämte sich.“ Welche Spielzeile zeigt das auf der Bühne?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ GANS: (schaut zu Boden) Schon gut. – Den gesenkten Blick und die knappe Antwort kann das Publikum sehen und hören.
+  - ✗ GANS: (schämt sich sehr) Schon gut. – Die Klammer wiederholt nur das Gefühl. Wer spielt, weiß noch nicht, was zu tun ist.
+  - ✗ GANS: Ich schäme mich, denkt sie. – „denkt sie“ ist noch Erzählung und würde laut mitgesprochen.
+- Lösung: GANS: (schaut zu Boden) Schon gut.
+- Erklärung: Ein Gefühl wird zu etwas, das man sehen oder hören kann.
+- Link: [../?via=tutor#ss-gefuehl](../?via=tutor#ss-gefuehl)
 
 ### Aufgabe ss-fehler
 
@@ -189,7 +201,7 @@ Interaktiv: Der Feedback-Bogen hat sechs Fragen. 1. Stimme und Blick. 2. Betonun
   - ✗ HUND: (bellt) Da ist jemand an der Tür! – Name, Regie in Klammern, Rede. Hier stimmt alles.
   - ✓ KATZE: Ich schaue nach, sagt sie leise. – „sagt sie leise“ gehört als „(leise)“ in Klammern vor die Rede, sonst spricht die Katze es mit.
   - ✗ HUND: (versteckt sich) Geh du zuerst. – Auch eine Handlung darf in der Regieanweisung stehen.
-  - ✓ Die Katze öffnet die Tür. – Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+  - ✓ Die Katze öffnet die Tür. – Das ist eine Handlung. Richtig wäre: KATZE: (öffnet die Tür)
 - Lösung: KATZE: Ich schaue nach, sagt sie leise.; Die Katze öffnet die Tür.
 - Erklärung: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
 - Link: [../?via=tutor#ss-fehler](../?via=tutor#ss-fehler)

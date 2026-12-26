@@ -64,6 +64,9 @@ Gesicht zeigen, wie du zu dem stehst, was du sagst. Passen sie zu deinen Worten,
 Passen sie nicht, etwa ein Lächeln bei „Ich bin wütend“, achten die Zuhörer auf den Widerspruch statt auf
 deine Worte.
 
+Auch der Anfang gehört dazu: Stell dich hin, schau in die Runde, bis es ruhig ist, sprich dann und lass
+nach dem ersten Satz kurz Zeit.
+
 **Merke: Dein Körper soll dasselbe sagen wie deine Worte, und dein Blick gehört den Menschen.**
 
 ### Hilft es oder stört es?
@@ -120,7 +123,7 @@ Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine V
 
 - Aufgabe: Du stehst vorn und sollst gleich anfangen. Bring die Schritte in eine sinnvolle Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach danach eine kurze Pause und schau wieder in die Runde.
+- Lösung: 1. Stell dich auf beide Füße, mit dem Gesicht zur Klasse., 2. Schau in die Runde, bis es ruhig ist, und hol dabei Luft., 3. Sag den ersten Satz langsam und schau dabei jemanden an., 4. Mach eine kurze Pause und schau wieder in die Runde.
 - Erklärung: Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern.
 - Link: [../?via=tutor#ko-start](../?via=tutor#ko-start)
 
@@ -137,6 +140,6 @@ Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine V
   - P2 (Inhalt) Beim Antworten soll Nele Cem ansehen, sonst fühlt Cem sich nicht gemeint. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
   - P3 (Inhalt) Als gelungen nenne ich die Hände beim Häuschen oder den Blick zurück in die Klasse. Quelle: [/stimme-koerper/koerper/#regel](../../../stimme-koerper/koerper/#regel)
   - P4 (Inhalt) Den kurzen Blick auf die Karte zähle ich nicht als Fehler. Quelle: [/stimme-koerper/koerper/#uebung](../../../stimme-koerper/koerper/#uebung)
-- Musterantwort: „Nele, deine Hände beim Häuschen waren super, da konnte ich es mir vorstellen. Wenn du sagst, dass du dich freust, lächle und nimm die Arme auseinander, sonst glaubt man es dir nicht. Und schau Cem an, wenn du ihm antwortest, dann weiß er, dass du ihn meinst.“
+- Musterantwort: „Nele, deine Hände beim Häuschen waren super, da konnte ich es mir vorstellen. Wenn du sagst, dass du dich freust, lächle und nimm die Arme auseinander, sonst glaubt man es dir nicht. Und schau Cem an, wenn du ihm antwortest, dann weiß er, dass du ihn meinst. Dass du kurz auf deine Karte geschaut hast, ist in Ordnung.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ko-spiegel](../?via=tutor#ko-spiegel)

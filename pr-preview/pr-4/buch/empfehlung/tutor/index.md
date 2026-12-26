@@ -60,7 +60,7 @@ Schritte: die **These** („Du solltest das Buch lesen“), die Begründung, die
 Spannung bleibt bis zum Schluss“), und ein Beispiel aus dem Buch, an dem man genau diese Begründung sieht. Passt
 das Beispiel zu etwas anderem, belegt es nichts. Drohen, schmeicheln, etwas versprechen oder „alle lesen das“
 sind keine Gründe, denn sie sagen nichts über das Buch. Ehrlich wirst du, wenn du auch bedenkst, was dagegen
-spricht.
+spricht: Du wägst **Pro** und **Contra** ab.
 
 **Merke: Sag, was du meinst, warum, und woran man es im Buch sieht.**
 

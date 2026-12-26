@@ -204,9 +204,9 @@ Manchmal sagt eine Figur sogar das Gegenteil von dem, was sie tut.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein längerer Satz, damit die Gans mehr sagen kann – Mehr Wörter helfen nicht, solange man nicht weiß, wie sie klingen.
-  - ✓ Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“ – Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
-  - ✗ Ein zweiter Rollenname vor derselben Rede – Wer spricht, steht schon da. Offen ist, wie die Gans es meint.
-- Lösung: Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“
+  - ✓ Eine Klammer wie „(seufzt)“ oder „(strahlt)“ – Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
+  - ✗ Ein Ausrufezeichen am Ende der Rede – Das macht die Rede nur lauter. Ob die Gans sich freut oder ärgert, bleibt offen.
+- Lösung: Eine Klammer wie „(seufzt)“ oder „(strahlt)“
 - Erklärung: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
 - Link: [../?via=tutor#su-fehlt](../?via=tutor#su-fehlt)
 

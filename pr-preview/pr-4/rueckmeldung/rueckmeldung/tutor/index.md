@@ -77,7 +77,7 @@ Stelle und was genau, etwa „Beim nächsten Mal wünsche ich mir, dass du beim 
 
 - Aufgabe `rm-geben` (unten)
 
-Mit dem Bogen prüfst du auch andere. Darum fragt er hier nach „ihr oder ihm“.
+Mit dem Bogen prüfst du auch andere. Darum steht hier „sie oder er“ statt „ich“.
 
 Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie oder er laut, langsam und deutlich genug, und schaut die Zuhörer an? 2. Betont sie oder er so, dass man den Sinn hört? 3. Spricht sie oder er frei mit Stichwortzettel, und hilft das Plakat? 4. Sage ich zuerst, was gelungen ist, und gebe ich dann einen konkreten Tipp? Frage 4 ist neu.
 
@@ -106,10 +106,10 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Aufgabe: Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
-  - ✗ „Mir hat deine Frage gefallen, und du kannst das wirklich.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
-  - ✓ „Deine Frage war toll. Am Schluss wünsche ich mir, dass du hochschaust.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
-- Lösung: „Deine Frage war toll. Am Schluss wünsche ich mir, dass du hochschaust.“
+  - ✗ „Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“ – Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt.
+  - ✗ „Mir hat deine Frage gefallen. Du kannst das wirklich gut.“ – Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht.
+  - ✓ „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“ – Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle.
+- Lösung: „Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“
 - Erklärung: Freundlich und konkret heißt nicht, den Mangel zu verschweigen.
 - Link: [../?via=tutor#rm-botschaft](../?via=tutor#rm-botschaft)
 
@@ -131,10 +131,10 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
 - Aufgabe: „Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich finde, du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
-  - ✓ „Am Anfang habe ich nicht alles verstanden. Ich wünsche es mir deutlicher.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
+  - ✗ „Ich finde, du nuschelst. Du musst wirklich deutlicher sprechen.“ – „Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt.
+  - ✓ „Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“ – Was du wahrgenommen hast, wo, und was anders sein kann.
   - ✗ „Ich habe manchmal etwas nicht ganz so gut verstanden.“ – Freundlich, aber man erfährt weder die Stelle noch, was man tun soll.
-- Lösung: „Am Anfang habe ich nicht alles verstanden. Ich wünsche es mir deutlicher.“
+- Lösung: „Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“
 - Erklärung: Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle.
 - Link: [../?via=tutor#rm-umformen](../?via=tutor#rm-umformen)
 
@@ -149,6 +149,6 @@ Interaktiv: Der Feedback-Bogen für andere hat jetzt vier Fragen. 1. Spricht sie
   - P2 (Inhalt) Mein Tipp betrifft das Plakat und nennt eine Handlung, etwa daneben stehen und zur Klasse sprechen. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
   - P3 (Inhalt) Ich schreibe in Ich-Sätzen, was ich gesehen und gehört habe. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
   - P4 (Inhalt) „Nervös“ schreibe ich Pia nicht als Urteil über sie: Damit kann sie nichts tun. Quelle: [/rueckmeldung/rueckmeldung/#regel](../../../rueckmeldung/rueckmeldung/#regel)
-- Musterantwort: „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die Zahlen habe ich gut verstanden. Beim Plakat hast du dich umgedreht und abgelesen. Ich wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
+- Musterantwort: „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die Zahlen habe ich gut verstanden. Beim Plakat habe ich gesehen, dass du dich umgedreht und abgelesen hast. Ich wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#rm-geben](../?via=tutor#rm-geben)

@@ -79,7 +79,7 @@ Meinung und begründest sie.
 
 ### Aufgabe bu-fund
 
-- Aufgabe: Ella hat drei Sätze für ihre Vorstellung aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
+- Aufgabe: Ella hat für ein ausgedachtes Buch drei Sätze aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nach Satz 1 – Nun kennt man Titel und Art. Was in dem Buch geschieht, ist noch ganz offen.
@@ -139,9 +139,8 @@ Meinung und begründest sie.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich nenne „Der Schlüssel im Baum“ von Lio Brandt, dass es eine Abenteuergeschichte ist, und Jamals Frage, wozu der Schlüssel passt. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
   - P2 (Inhalt) Kiste, Dachboden und Briefe verrate ich nicht. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
-  - P3 (Inhalt) Ich wähle Stelle B: Man versteht sie ohne das Buch, und sie lässt offen, wer da war. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
-  - P4 (Inhalt) A verrät das Ende, und bei C weiß niemand, wer „sie“ ist und was „dort“ meint. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
-  - P5 (Inhalt) Am Ende sage ich meine Meinung und begründe sie mit der Geschichte. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
+  - P3 (Inhalt) Ich wähle B: verständlich ohne das Buch und offen. A verrät das Ende, bei C weiß niemand, wer „sie“ ist. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
+  - P4 (Inhalt) Am Ende sage ich meine Meinung und begründe sie mit der Geschichte. Quelle: [/buch/aufbau-und-leseprobe/#regel](../../../buch/aufbau-und-leseprobe/#regel)
 - Musterantwort: „Mein Buch heißt ‚Der Schlüssel im Baum‘ von Lio Brandt. Es ist eine Abenteuergeschichte. Jamal findet in einem hohlen Baum einen alten Schlüssel und will herausfinden, wozu er passt. Hört zu: ‚Der Schlüssel war warm, als hätte ihn gerade jemand gehalten. …‘ Ich empfehle das Buch, weil man sofort mitraten will.“ Ich nehme B, weil man die Stelle ohne Vorwissen versteht und sie offen lässt, wer da war. A wäre schon das Ende, und bei C fehlt, wer spricht und wovon.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#bu-eigenes](../?via=tutor#bu-eigenes)

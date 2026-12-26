@@ -62,9 +62,9 @@ Unterpunkte nacheinander, und jeder hilft, das Thema zu verstehen. Der **Schluss
 dankt.
 
 Damit du nichts vergisst, gehst du vier Stationen ab. Dieser Plan heißt **Schreibfahrplan**, denn er hilft
-auch beim Schreiben. Die Grafik zeigt sie für einen
-Auftrag mit Anlass, Adressat und Art. Wozu und für wen du sprichst, steht dort schon. Gerade bist du an der
-zweiten Station, dem Plan.
+auch beim Schreiben. Die Grafik zeigt sie für deinen
+Auftrag in der Tierwoche. Station 1 ist erledigt: Du weißt, für wen und wozu du sprichst. Jetzt bist du bei
+Station 2, dem Plan.
 
 **Merke: Plane vom Zuhörer aus: Was soll am Ende hängen bleiben?**
 
@@ -203,6 +203,6 @@ Interaktiv: Auftrag: In der Tierwoche stellst du ein Tier vor. Adressat: deine K
   - P2 (Inhalt) Meine Punkte sagen, was man dort tut oder erntet und wann und wie man mitmachen kann. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
   - P3 (Inhalt) Auto, Preis der Gießkannen und Farbe am Schuppen lasse ich weg: Sie helfen nicht beim Mitmachen. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
   - P4 (Inhalt) Mein letzter Satz fasst kurz zusammen, lädt ein und dankt. Quelle: [/kurzvortrag/planen/#regel](../../../kurzvortrag/planen/#regel)
-- Musterantwort: Anfang: „Habt ihr schon einmal eine Möhre gegessen, die ihr selbst gesät habt? Ich stelle euch unseren Schulgarten vor.“ Dann: 1. Wir säen, gießen und ernten. 2. Letztes Jahr gab es Tomaten, Möhren und Kräuter. 3. Mittwochs nach dem Mittagessen, auch ohne Erfahrung. Schluss: „Säen, ernten, mittwochs: Kommt vorbei! Danke fürs Zuhören.“
+- Musterantwort: Anfang: „Habt ihr schon einmal eine Möhre gegessen, die ihr selbst gesät habt? Ich stelle euch unseren Schulgarten vor.“ Dann: 1. Wir säen, gießen und ernten. 2. Letztes Jahr gab es Tomaten, Möhren und Kräuter. 3. Mittwochs nach dem Mittagessen, auch ohne Erfahrung. Schluss: „Säen, ernten, mittwochs: Kommt vorbei! Danke fürs Zuhören.“ Auto, Preis der Gießkannen und Schuppenfarbe lasse ich weg.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pl-gliederung](../?via=tutor#pl-gliederung)
