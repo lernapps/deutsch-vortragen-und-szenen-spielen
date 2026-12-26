@@ -160,7 +160,7 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
 
 - [x] (skipped: Die gewählten Aufgaben bestehen weiter und sind ohne ihre Seite verständlich; der Build prüft die Verweise) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -179,16 +179,16 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit, bis zum Checkpoint „publish“: PR #4 nach `main`, CI grün, Vorschau steht. Checkpoints Recherche und Plan von der Orchestrator-Session beantwortet (an Stelle des Creators). Merge macht die Orchestrator-Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Creators. Von der Orchestrator-Session eine: Ja zu Recherche und Plan.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Alle neuen Lagen, Figuren, Texte und Materialien der offenen Aufgaben: selbst erfunden.
+- Branchname `ueberarbeitung` (Auftrag) statt `increment/02-…` (Planvorlage).
+- Doppelte Verneinung: mit Wikipedia belegt, keine Primärquelle gefunden bzw. geöffnet.
