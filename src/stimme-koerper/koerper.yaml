@@ -1,31 +1,40 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Dein Körper spricht mit
-description: Haltung, Blickkontakt, Mimik und Gestik beim Sprechen bewusst einsetzen.
+description: Haltung, Blickkontakt, Mimik und Gestik so einsetzen, dass sie zu den Worten passen.
 competencies: [koerpersprache-und-stimme]
 scope: |
   Haltung, Blickkontakt, Mimik (Gesicht) und Gestik (Hände und Arme): wie sie auf Zuhörer wirken und wie man sie
   passend einsetzt. Typische Fehler: auf das Blatt oder den Boden schauen, Arme verschränken, ein Gefühl nur benennen
   statt es zu zeigen.
 blocks:
+  - type: text
+    text: |
+      Deine Stimme kann jetzt das Wichtige hervorheben. Trotzdem kann ein Vortrag danebengehen: Du stellst dein Tier
+      vor, sagst „Ich freue mich“, und schaust dabei auf den Boden. Was glaubt deine Klasse nun? Vor der Klasse spricht
+      dein **Körper** immer mit, ob du willst oder nicht.
   - type: section
     id: einstieg
-    title: Was sagt der Körper?
+    title: Was denken diese vier?
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du Haltung, **Blickkontakt**, **Mimik** und **Gestik** bewusst einsetzen.
-
-          Du hast eben geübt, was deine Stimme sagt. Jetzt kommt das dazu, was man sieht. Stell dich einmal so hin wie
-          auf einem der vier Bilder und merke dir, wie sich das anfühlt.
-      - type: figure
-        image: images/haltungen.svg
-        alt: "Vier Strichfiguren. A steht mit verschränkten Armen und geradem Mund. B hat den Kopf gesenkt und schaut auf den Boden. C hält die Arme geöffnet, die Handflächen nach vorn, und lächelt. D steht locker und dreht den Kopf lächelnd in die Runde."
-        caption: "Vier Haltungen vor der Klasse. Welche würdest du wählen?"
-        source: eigene Zeichnung
-        licence: CC0-1.0
+      - type: matching
+        id: ko-haltungen
+        text: Niemand sagt ein Wort. Welcher Gedanke passt zu welcher Figur?
+        material:
+          - type: figure
+            image: images/haltungen.svg
+            alt: "Vier Strichfiguren. A steht mit verschränkten Armen und geradem Mund. B hat den Kopf gesenkt und schaut auf den Boden. C hält die Arme geöffnet, die Handflächen nach vorn, und lächelt. D steht locker und dreht den Kopf lächelnd in die Runde."
+            caption: Vier Haltungen vor der Klasse
+            source: eigene Zeichnung
+            licence: CC0-1.0
+        pairs:
+          - { left: "Bild A", right: "„Lasst mich damit in Ruhe.“" }
+          - { left: "Bild B", right: "„Hoffentlich sieht mich keiner.“" }
+          - { left: "Bild C", right: "„Schaut her, so ist das.“" }
+          - { left: "Bild D", right: "„Seid ihr noch alle dabei?“" }
+        explanation: Arme und Blick erzählen schon etwas, bevor das erste Wort fällt.
   - type: section
     id: regel
-    title: So setzt du deinen Körper ein
+    title: Warum der Körper mitredet
     blocks:
       - type: definition
         term: Mimik
@@ -33,51 +42,20 @@ blocks:
       - type: definition
         term: Gestik
         explanation: Was deine Hände und Arme tun, zum Beispiel zeigen oder mit den Händen eine Größe andeuten.
-      - type: table
-        caption: Was die Zuhörer aus deinem Körper lesen
-        header: [Du zeigst, Die Zuhörer denken]
-        rows:
-          - ["Blick in die Runde, immer wieder zu anderen", "Die spricht mit mir."]
-          - ["Nur auf das Blatt oder den Boden schauen", "Der liest ab und ist unsicher."]
-          - ["Arme vor der Brust verschränkt", "Die wirkt, als wolle sie nichts hören."]
-          - ["Offene Hände, lockere Haltung", "Der erklärt gern etwas."]
-          - ["Mimik passt zum Inhalt", "Das meint die ernst."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Paul erzählt von seinem Ferienerlebnis. **So klappt es:** Er steht auf beiden Füßen, schaut nacheinander
-              zu verschiedenen Kindern und zeigt mit den Händen, wie groß der Fisch war.
+      - type: text
+        text: |
+          Du hast den vier Figuren Gedanken gegeben, obwohl sie nichts gesagt haben. Genauso lesen deine Zuhörer dich.
+          Am Blick erkennen sie, mit wem du sprichst: Schaust du nur auf das Blatt, sprichst du mit dem Blatt. Schaust
+          du nacheinander zu verschiedenen Menschen (**Blickkontakt**), fühlt sich jeder gemeint. Arme, Hände und
+          Gesicht zeigen, wie du zu dem stehst, was du sagst. Passen sie zu deinen Worten, helfen sie beim Verstehen.
+          Passen sie nicht, etwa ein Lächeln bei „Ich bin wütend“, achten die Zuhörer auf den Widerspruch statt auf
+          deine Worte.
 
-              **So nicht:** Er dreht sich zur Tafel, hält das Blatt vor das Gesicht und wippt von einem Bein aufs andere.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Ich bin jetzt wütend“ sagen und dabei lächeln: Dann glaubt dir niemand. Zeig das Gefühl mit Stimme,
-              Gesicht und Körper. Oft glauben die Zuhörer eher dem, was sie sehen.
+          **Merke: Dein Körper soll dasselbe sagen wie deine Worte, und dein Blick gehört den Menschen.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Hilft es oder stört es?
     blocks:
-      - type: matching
-        id: ko-haltungen
-        text: Wie wirkt jede Haltung auf die Zuhörer?
-        material:
-          - type: figure
-            image: images/haltungen.svg
-            alt: "Vier Strichfiguren. A mit verschränkten Armen. B mit gesenktem Kopf, Blick zum Boden. C mit geöffneten Armen und Handflächen nach vorn, lächelnd. D mit lockeren Armen, Kopf lächelnd zur Seite gewandt."
-            caption: Die vier Haltungen A bis D
-            source: eigene Zeichnung
-            licence: CC0-1.0
-        pairs:
-          - { left: "Bild A", right: "verschlossen, als wolle er nichts hören" }
-          - { left: "Bild B", right: "unsicher, als wolle er am liebsten verschwinden" }
-          - { left: "Bild C", right: "offen und freundlich, er erklärt gern" }
-          - { left: "Bild D", right: "aufmerksam, er spricht mit allen" }
-        explanation: Arme und Blick wirken auf die Zuhörer, noch bevor du das erste Wort sagst.
       - type: single-choice
         id: ko-lage
         text: Mira stellt der Klasse ihr Meerschweinchen vor. Ein Kind in der letzten Reihe fragt etwas. Was tut sie mit ihrem Körper?
@@ -129,31 +107,32 @@ blocks:
         explanation: "Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern."
   - type: section
     id: jetzt-du
-    title: Jetzt du vor dem Spiegel
+    title: Neles Frage
     blocks:
       - type: open-task
         id: ko-spiegel
         task: |
-          Stell dich vor einen Spiegel, als stündest du vor deiner Klasse (etwa 25 Kinder). Sag den Satz „Heute gibt es
-          Nachtisch“ dreimal: **froh**, **wütend** und **müde**. Zeig das Gefühl mit Stimme, Gesicht und Körper, ohne es
-          zu nennen. Beschreib danach, was sich verändert hat.
+          Nele hat ihren Hamster vorgestellt und fragt dich: „Was soll ich anders machen?“ Schreib Nele zwei Tipps mit
+          Begründung und eine Sache, die schon passt. Mach danach vor einem Spiegel vor, wie es besser geht.
+        material:
+          - type: quote
+            text: "Nele sagt: „Ich freue mich so, euch Krümel zu zeigen!“ Dabei hat sie die Arme verschränkt und schaut ernst. Beim Erzählen zeigt sie mit beiden Händen, wie klein sein Häuschen ist. Einmal schaut sie kurz auf ihre Karte und dann wieder in die Klasse. Als Cem etwas fragt, antwortet sie und schaut dabei auf den Boden."
+            origin: { author: Beschreibung für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Bei jedem Gefühl habe ich meine Stimme anders klingen lassen.
-            source: /stimme-koerper/stimme/#regel
-          - text: Mein Gesicht zeigte jedes Gefühl anders.
+          - text: "Verschränkte Arme und ernstes Gesicht passen nicht zu „Ich freue mich“: lieber lächeln und die Arme lösen."
             source: /stimme-koerper/koerper/#regel
-          - text: Auch Haltung oder Hände haben mitgemacht.
+          - text: "Beim Antworten soll Nele Cem ansehen, sonst fühlt Cem sich nicht gemeint."
             source: /stimme-koerper/koerper/#regel
-          - text: Ich habe bei jedem Durchgang in den Spiegel geschaut, als wäre er eine Zuhörerin.
+          - text: "Als gelungen nenne ich die Hände beim Häuschen oder den Blick zurück in die Klasse."
             source: /stimme-koerper/koerper/#regel
-          - text: Ich habe in eigenen Sätzen beschrieben, was sich verändert hat.
-            kind: form
+          - text: "Den kurzen Blick auf die Karte zähle ich nicht als Fehler."
+            source: /stimme-koerper/koerper/#uebung
         solution: |
-          **Froh:** helle, schnellere Stimme, Lächeln, offene Hände. **Wütend:** kräftige, abgehackte Stimme, Augenbrauen
-          zusammengezogen, Körper nach vorn. **Müde:** leise, langsam, mit Pausen, hängende Schultern, halb
-          geschlossene Augen.
-      - type: text
-        text: "Der Feedback-Bogen beginnt hier mit seiner ersten Frage. In jedem Kapitel kommt eine dazu."
+          „Nele, deine Hände beim Häuschen waren super, da konnte ich es mir vorstellen. Wenn du sagst, dass du dich
+          freust, lächle und nimm die Arme auseinander, sonst glaubt man es dir nicht. Und schau Cem an, wenn du ihm
+          antwortest, dann weiß er, dass du ihn meinst.“
       - type: vue-component
         id: ko-bogen
         component: ChecklisteAnzeige
@@ -162,3 +141,5 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: "Der Feedback-Bogen hat eine Frage. 1. Spreche ich laut, langsam und deutlich genug, und schaue ich meine Zuhörer an? Diese Frage ist neu."
+      - type: text
+        text: "Das ist die erste Frage deines Feedback-Bogens. Damit prüfst du später deine Vorträge. In jedem Kapitel kommt eine Frage dazu."
