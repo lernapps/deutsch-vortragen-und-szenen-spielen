@@ -9,7 +9,7 @@
       }
     - {
         text: "GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!",
-        richtig: [lauter],
+        richtig: [lauter, normal],
         grund: "Was tut die Gans, bevor sie spricht, und wie klingt Spott?",
       }
     - {

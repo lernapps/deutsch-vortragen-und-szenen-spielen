@@ -18,7 +18,7 @@ blocks:
     blocks:
       - type: single-choice
         id: bu-fund
-        text: Ella hat drei Sätze für ihre Vorstellung aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
+        text: Ella hat für ein ausgedachtes Buch drei Sätze aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
         material:
           - type: text
             text: |
@@ -137,9 +137,7 @@ blocks:
             source: /buch/aufbau-und-leseprobe/#regel
           - text: "Kiste, Dachboden und Briefe verrate ich nicht."
             source: /buch/aufbau-und-leseprobe/#regel
-          - text: "Ich wähle Stelle B: Man versteht sie ohne das Buch, und sie lässt offen, wer da war."
-            source: /buch/aufbau-und-leseprobe/#regel
-          - text: "A verrät das Ende, und bei C weiß niemand, wer „sie“ ist und was „dort“ meint."
+          - text: "Ich wähle B: verständlich ohne das Buch und offen. A verrät das Ende, bei C weiß niemand, wer „sie“ ist."
             source: /buch/aufbau-und-leseprobe/#regel
           - text: "Am Ende sage ich meine Meinung und begründe sie mit der Geschichte."
             source: /buch/aufbau-und-leseprobe/#regel

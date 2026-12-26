@@ -45,7 +45,7 @@ blocks:
           Die Erzählerin ist nicht verschwunden, ihre Auskünfte sind nur umgezogen. Wer spricht, steht als Rollenname vor
           der Zeile. Was jemand tut oder wie jemand klingt, kommt in die Klammer: aus „sagte sie ängstlich“ wird
           „(ängstlich)“, und „sagte“ fällt weg, weil man das Sprechen ja hört. Die Anführungszeichen braucht die Rede
-          nicht mehr. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
+          nicht mehr. In der Klammer steht, was gerade geschieht: „(lacht)“, nicht „lachte“. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
           hört: eine Handlung oder einen Satz. Beim Schreiben gehst du wieder den
           [Schreibfahrplan](/kurzvortrag/planen/#regel) ab.
 
@@ -81,7 +81,7 @@ blocks:
             rede: Rede
             weg: fällt weg
             falschName: "„{teil}“ liegt noch nicht richtig. Frag dich: Sagt dieser Teil, wer dran ist?"
-            falschRegie: "„{teil}“ liegt noch nicht richtig. Frag dich: Hört man diesen Teil, oder sieht man ihn oder den Klang?"
+            falschRegie: "„{teil}“ liegt noch nicht richtig. Frag dich: Sagt dieser Teil, was die Figur tut oder wie sie klingt?"
             falschRede: "„{teil}“ liegt noch nicht richtig. Frag dich: Was davon kommt wirklich aus dem Mund der Figur?"
             falschWeg: "„{teil}“ liegt noch nicht richtig. Frag dich: Erfährt das Publikum das auch so, ohne dass es dasteht?"
             loesung: "{zeile}"
@@ -106,7 +106,7 @@ blocks:
             stationen:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan in Sätze?" }
+              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan zu Papier?" }
               - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
@@ -122,6 +122,20 @@ blocks:
           rejected:
             - seed: 1
               answer: { sz-k2: 1, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+      - type: single-choice
+        id: ss-gefuehl
+        text: "Die Geschichte sagt: „Die Gans schämte sich.“ Welche Spielzeile zeigt das auf der Bühne?"
+        options:
+          - text: "GANS: (schaut zu Boden) Schon gut."
+            correct: true
+            info: Den gesenkten Blick und die knappe Antwort kann das Publikum sehen und hören.
+          - text: "GANS: (schämt sich sehr) Schon gut."
+            correct: false
+            info: Die Klammer wiederholt nur das Gefühl. Wer spielt, weiß noch nicht, was zu tun ist.
+          - text: "GANS: Ich schäme mich, denkt sie."
+            correct: false
+            info: "„denkt sie“ ist noch Erzählung und würde laut mitgesprochen."
+        explanation: Ein Gefühl wird zu etwas, das man sehen oder hören kann.
       - type: multiple-choice
         id: ss-fehler
         text: "Ida hat eine Szene geschrieben. Welche Zeilen haben einen Fehler?"
@@ -137,7 +151,7 @@ blocks:
             info: Auch eine Handlung darf in der Regieanweisung stehen.
           - text: "Die Katze öffnet die Tür."
             correct: true
-            info: Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+            info: "Das ist eine Handlung. Richtig wäre: KATZE: (öffnet die Tür)"
         explanation: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
   - type: section
     id: jetzt-du

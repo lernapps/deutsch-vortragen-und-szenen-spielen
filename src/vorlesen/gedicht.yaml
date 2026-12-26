@@ -168,7 +168,7 @@ blocks:
         solution: |
           „Das ist nicht falsch, Ida. So hat man früher gesprochen, und manche sprechen noch heute so. Das zweite
           Verneinungswort macht es nur stärker: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag:
-          „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben, vor „so sitzen sie noch“ eine kleine Pause.
+          „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
       - type: vue-component
         id: ge-bogen
         component: ChecklisteAnzeige

@@ -115,7 +115,7 @@ blocks:
       - type: open-task
         id: sp-spiel
         task: |
-          Mira spielt Sam, und du führst Regie, das heißt: Du sagst Mira, wie Mira spielen soll. Schreib für Sams drei Zeilen auf, wie Mira spricht und was Miras Körper
+          Mira spielt Sam, und du führst Regie, das heißt: Du sagst Mira, wie sie spielen soll. Schreib für Sams drei Zeilen auf, wie Mira spricht und was ihr Körper
           dabei tut. Beschreib danach ein Standbild für den letzten Augenblick. Probiert es dann aus oder spiel es vor
           einem Spiegel.
         material:

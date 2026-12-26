@@ -171,7 +171,7 @@ blocks:
           Aquarium“, ein großes Foto davon, darunter „60 Liter, 8 Fische“. So kannst du beim Sprechen hochschauen, und
           die Klasse hört dir zu, statt kleine Sätze zu lesen. Die Überschrift zeigt sofort, worum es geht. Das Strandfoto hat nichts mit den Fischen zu tun.
       - type: text
-        text: Jetzt bist du dran. Mach Karten und Plakat zu deinem eigenen Plan und halte den Vortrag vor jemandem, im Stehen.
+        text: Jetzt bist du dran. Mach Karten und Plakat für den Schulgarten-Vortrag oder ein eigenes Thema und halte ihn vor jemandem, im Stehen.
       - type: vue-component
         id: zp-bogen
         component: ChecklisteAnzeige

@@ -41,7 +41,8 @@ blocks:
 
           Auch Lautstärke und Tempo richten sich nach den Menschen, die zuhören. Sitzt jemand weit weg, sprichst du
           lauter, an einem Tisch zu zweit leiser. Sollen sie sich etwas merken, etwa eine Uhrzeit, sprichst du langsamer
-          und wartest danach kurz. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
+          und wartest danach kurz. In einem großen
+          Raum hilft außerdem, langsamer und mit deutlichen Endungen zu sprechen. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
           schneller und lauter. Lauter und schneller ist also nicht einfach besser: Wer schreit, klingt leicht wütend,
           und wer rast, verschluckt die Endungen.
 
@@ -150,11 +151,13 @@ blocks:
             source: /stimme-koerper/stimme/#regel
           - text: "Bei „8.15 Uhr“ spreche ich langsamer und warte danach kurz, weil sich alle die Zeit merken müssen."
             source: /stimme-koerper/stimme/#regel
-          - text: "Ich spreche so laut, dass Timo ganz hinten mich versteht, ohne zu schreien."
+          - text: "Ich habe mir vorgenommen oder dazugeschrieben: so laut, dass Timo ganz hinten mich versteht, ohne zu schreien."
             source: /stimme-koerper/stimme/#regel
           - text: "Treffpunkt, Uhrzeit und Regenjacke stehen alle in meiner Durchsage."
             kind: form
         solution: |
-          „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um
-          (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“ Laut genug für Timo, aber nicht
-          geschrien. Bei der Uhrzeit langsam, damit man sie sich merkt.
+          „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um
+          (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“
+
+          „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. Bei der Uhrzeit spreche ich langsam und warte,
+          damit man sie sich merkt. Ich spreche laut genug für Timo, aber ich schreie nicht.

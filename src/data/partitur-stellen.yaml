@@ -4,7 +4,7 @@
   titel: In der Höhle
   abschnitte:
     - {
-        text: "Die Kinder liefen fröhlich den Waldweg entlang.",
+        text: "Die Kinder gingen fröhlich den Waldweg entlang.",
         richtig: [normal],
         grund: "Steht in diesem Satz ein Wort, das laut, leise, schnell oder langsam verlangt?",
       }
@@ -52,12 +52,12 @@
         grund: "Steht in diesem Satz ein Wort, das eine besondere Stimme verlangt?",
       }
     - {
-        text: "Dann blieb er stehen / und holte tief Luft.",
+        text: "Dann blieb Ben stehen / und holte tief Luft.",
         richtig: [langsamer],
         grund: "Was tut Ben gerade, und wie klingt jemand dabei?",
       }
     - {
-        text: "„Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“",
+        text: "„Ich glaube“, flüsterte Ben, „ich habe meinen Schuh verloren.“",
         richtig: [leiser, langsamer],
         grund: "Sieh dir an, wie er spricht.",
       }

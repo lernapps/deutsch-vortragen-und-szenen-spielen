@@ -101,7 +101,7 @@ blocks:
           notizen: { data: notizen }
           bisKapitel: 3
           texte:
-            auftrag: "Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz."
+            auftrag: "Übe das Prüfen auch an dir selbst. Stell dir vor, du hast dir folgende Notizen über deinen eigenen Vortrag gemacht. Prüf sie mit dem Feedback-Bogen. Zu jeder Frage gehört eine Notiz."
             notiz: Notiz
             erfuellt: erfüllt
             nichtErfuellt: nicht erfüllt
@@ -142,7 +142,7 @@ blocks:
             source: eigener Text
             licence: CC-BY-4.0
         points:
-          - text: "Frage 1: nicht erfüllt. Am Ende ist Leo so leise, dass hinten jemand „Was?“ ruft, auch wenn der Anfang laut war."
+          - text: "Frage 1: nicht erfüllt. Am Ende ist Leo so leise, dass hinten jemand „Was?“ ruft, auch wenn der Anfang laut war. Auch beim Plakat fehlt der Blick zur Klasse."
             source: /rueckmeldung/vortrag-pruefen/#regel
           - text: "Frage 2: erfüllt. Vor „drei Meter“ und nach jedem Satz macht Leo eine Pause, und „drei“ ist betont."
             source: /rueckmeldung/vortrag-pruefen/#regel
@@ -151,8 +151,8 @@ blocks:
           - text: "Meine Sätze sagen nur, was Leo getan hat, nichts darüber, wie Leo als Mensch ist."
             source: /rueckmeldung/vortrag-pruefen/#regel
         solution: |
-          Frage 1, nicht erfüllt: „Bei ‚Und oben …‘ wurdest du so leise, dass hinten jemand nachfragen musste.“ Frage 2,
-          erfüllt: „Vor ‚drei Meter‘ hast du gewartet, das habe ich mir gemerkt.“ Frage 3, nicht erfüllt: „Beim Plakat
-          hast du uns den Rücken zugedreht und die Stichwörter abgelesen.“
+          Frage 1, nicht erfüllt: Bei „Und oben …“ wurde Leo so leise, dass hinten jemand nachfragen musste. Frage 2,
+          erfüllt: Vor „drei Meter“ hat Leo gewartet und „drei“ betont. Frage 3, nicht erfüllt: Beim Plakat drehte Leo der
+          Klasse den Rücken zu und las die Stichwörter ab.
       - type: text
         text: Als Nächstes machst du aus Beobachtungen eine Rückmeldung, die man gern hört.

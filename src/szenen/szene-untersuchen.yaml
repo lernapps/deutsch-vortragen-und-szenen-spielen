@@ -122,12 +122,12 @@ blocks:
           - text: Ein längerer Satz, damit die Gans mehr sagen kann
             correct: false
             info: Mehr Wörter helfen nicht, solange man nicht weiß, wie sie klingen.
-          - text: Eine Regieanweisung wie „(seufzt)“ oder „(strahlt)“
+          - text: Eine Klammer wie „(seufzt)“ oder „(strahlt)“
             correct: true
             info: Seufzen heißt, sie gibt ungern nach. Strahlen heißt, sie freut sich. Die Rede bleibt gleich.
-          - text: Ein zweiter Rollenname vor derselben Rede
+          - text: Ein Ausrufezeichen am Ende der Rede
             correct: false
-            info: Wer spricht, steht schon da. Offen ist, wie die Gans es meint.
+            info: Das macht die Rede nur lauter. Ob die Gans sich freut oder ärgert, bleibt offen.
         explanation: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
   - type: section
     id: jetzt-du

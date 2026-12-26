@@ -51,6 +51,9 @@ blocks:
           Passen sie nicht, etwa ein Lächeln bei „Ich bin wütend“, achten die Zuhörer auf den Widerspruch statt auf
           deine Worte.
 
+          Auch der Anfang gehört dazu: Stell dich hin, schau in die Runde, bis es ruhig ist, sprich dann und lass
+          nach dem ersten Satz kurz Zeit.
+
           **Merke: Dein Körper soll dasselbe sagen wie deine Worte, und dein Blick gehört den Menschen.**
   - type: section
     id: uebung
@@ -103,7 +106,7 @@ blocks:
           - Stell dich auf beide Füße, mit dem Gesicht zur Klasse.
           - Schau in die Runde, bis es ruhig ist, und hol dabei Luft.
           - Sag den ersten Satz langsam und schau dabei jemanden an.
-          - Mach danach eine kurze Pause und schau wieder in die Runde.
+          - Mach eine kurze Pause und schau wieder in die Runde.
         explanation: "Erst stehen, dann schauen, dann sprechen, dann kurz warten: So bleibst du bei den Zuhörern."
   - type: section
     id: jetzt-du
@@ -132,7 +135,7 @@ blocks:
         solution: |
           „Nele, deine Hände beim Häuschen waren super, da konnte ich es mir vorstellen. Wenn du sagst, dass du dich
           freust, lächle und nimm die Arme auseinander, sonst glaubt man es dir nicht. Und schau Cem an, wenn du ihm
-          antwortest, dann weiß er, dass du ihn meinst.“
+          antwortest, dann weiß er, dass du ihn meinst. Dass du kurz auf deine Karte geschaut hast, ist in Ordnung.“
       - type: vue-component
         id: ko-bogen
         component: ChecklisteAnzeige

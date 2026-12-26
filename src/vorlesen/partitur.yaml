@@ -154,7 +154,7 @@ blocks:
           du änderst und warum. Lies den Text dann so vor, als säßen die sechs Kinder vor dir.
         material:
           - type: quote
-            text: "Nachts hörte Toni ein Geräusch. || *schneller:* Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || *lauter:* „Wer ist da?“, | flüsterte er. || *leiser:* Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der Wurst davon. ||"
+            text: "Nachts hörte Toni ein Geräusch. || [schneller] Ganz langsam schlich er die | Treppe hinunter. || In der Küche brannte Licht! || [lauter] „Wer ist da?“, | flüsterte er. || [leiser] Da sprang der Hund aus dem Schrank, | bellte laut | und rannte mit der Wurst davon. ||"
             origin: { author: Text für diese App }
             source: eigener Text
             licence: CC-BY-4.0

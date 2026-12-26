@@ -69,13 +69,13 @@ blocks:
         id: rm-botschaft
         text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
         options:
-          - text: "„Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“"
+          - text: "„Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“"
             correct: false
             info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
-          - text: "„Mir hat deine Frage gefallen, und du kannst das wirklich.“"
+          - text: "„Mir hat deine Frage gefallen. Du kannst das wirklich gut.“"
             correct: false
             info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Deine Frage war toll. Am Schluss wünsche ich mir, dass du hochschaust.“"
+          - text: "„Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“"
             correct: true
             info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
         explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
@@ -100,10 +100,10 @@ blocks:
         id: rm-umformen
         text: "„Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?"
         options:
-          - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
+          - text: "„Ich finde, du nuschelst. Du musst wirklich deutlicher sprechen.“"
             correct: false
             info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
-          - text: "„Am Anfang habe ich nicht alles verstanden. Ich wünsche es mir deutlicher.“"
+          - text: "„Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“"
             correct: true
             info: "Was du wahrgenommen hast, wo, und was anders sein kann."
           - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
@@ -139,10 +139,10 @@ blocks:
             source: /rueckmeldung/rueckmeldung/#regel
         solution: |
           „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die
-          Zahlen habe ich gut verstanden. Beim Plakat hast du dich umgedreht und abgelesen. Ich
+          Zahlen habe ich gut verstanden. Beim Plakat habe ich gesehen, dass du dich umgedreht und abgelesen hast. Ich
           wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
       - type: text
-        text: Mit dem Bogen prüfst du auch andere. Darum fragt er hier nach „ihr oder ihm“.
+        text: Mit dem Bogen prüfst du auch andere. Darum steht hier „sie oder er“ statt „ich“.
       - type: vue-component
         id: rm-bogen
         component: ChecklisteAnzeige
