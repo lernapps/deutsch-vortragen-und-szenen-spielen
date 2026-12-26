@@ -1,22 +1,25 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Eine Spielszene untersuchen
-description: Rede und Regieanweisung unterscheiden und erschließen, was die Figuren wollen.
+description: Aus Rede und Regieanweisungen erschließen, was die Figuren wollen.
 competencies: [spielszene-untersuchen]
 scope: |
   Eine Spielszene lesen: Rollenname, Rede und Regieanweisung (in Klammern, sagt, wie jemand spricht oder was er tut).
   Die Absicht einer Figur aus Wort und Regie erschließen. Typische Fehler: Regieanweisungen laut mitsprechen, die
   Absicht nur an einem Wort festmachen.
 blocks:
+  - type: text
+    text: |
+      Figuren verstehen kannst du. Auf der Bühne erklärt dir aber keine Erzählerin, was jemand fühlt. Du hast nur das,
+      was im Text steht. Wenn deine Gruppe beim Schulfest eine Szene spielt, musst du daraus lesen, was deine Figur
+      will.
   - type: section
     id: einstieg
     title: Berta will fliegen
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du eine **Spielszene** lesen und verstehen, was die Figuren wollen.
-
-          Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“. Sie
-          will zum Fest im Dorf und bittet eine Gans um Hilfe. Lies die Szene. Überleg dabei: Was will Berta? Was will die Gans?
+          Berta ist eine Kuh, die nur rückwärts fliegen kann. Du kennst sie aus dem Buch „Die Kuh, die rückwärts flog“.
+          Sie will zum Fest im Dorf. Lies die Szene.
       - type: quote
         text: |
           BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
@@ -27,39 +30,39 @@ blocks:
         origin: { author: Szene für diese App }
         source: eigener Text
         licence: CC-BY-4.0
+      - type: single-choice
+        id: su-fund
+        text: "Ohne die Klammer könnte „So hoch war ich noch nie.“ auch stolz klingen. Woran erkennst du, dass Berta Angst hat?"
+        options:
+          - text: An dem, was in der Klammer steht
+            correct: true
+            info: Berta schaut nach unten und zittert. Wer stolz ist, tut das selten.
+          - text: An den Wörtern „so hoch“ im Satz
+            correct: false
+            info: Hoch hinauf kann auch Freude machen. Die Wörter allein sagen nicht, was Berta fühlt.
+          - text: Am Namen, der vor dem Satz steht
+            correct: false
+            info: Der Name sagt nur, wer spricht.
+        explanation: Dieselben Wörter bekommen erst durch die Klammer ihren Sinn.
   - type: section
     id: regel
-    title: So ist eine Spielszene geschrieben
+    title: Rede und Klammer zusammen lesen
     blocks:
       - type: definition
         term: Regieanweisung
         explanation: Der Teil in Klammern. Er sagt, wie jemand spricht oder was er tut, und wird nicht vorgelesen.
-      - type: table
-        caption: Die drei Bausteine
-        header: [Baustein, Woran du ihn erkennst, Sprichst du ihn?]
-        rows:
-          - ["Rollenname", "in Großbuchstaben mit Doppelpunkt", "nein"]
-          - ["Regieanweisung", "in Klammern", "nein, du tust es"]
-          - ["Rede", "alles andere", "ja"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Regieanweisungen liest man nicht laut vor. „(lacht)“ heißt: Du lachst, du sagst nicht „lacht“.
-      - type: example
-        title: Absicht erschließen
-        blocks:
-          - type: text
-            text: |
-              „GANS: (lacht) Eine Kuh mit Flügeln?“ Aus dem Lachen und der Frage schließt du: Die Gans will Berta
-              **verspotten**. Ohne die Regieanweisung wäre das schwerer zu erkennen.
+      - type: text
+        text: |
+          Bertas Angst stand nicht in dem, was sie sagt, sondern in dem, was sie tut. Eine Spielszene hat drei Teile. Der
+          Rollenname in Großbuchstaben zeigt, wer dran ist. Die **Regieanweisung** in Klammern spielst du, ohne sie
+          auszusprechen. Alles andere ist die Rede, und nur die sprichst du. Was eine Figur will, ergibt sich aus Rede
+          und Klammer zusammen: „(lacht) Eine Kuh mit Flügeln?“ ist Spott. Ein einzelnes Wort reicht dafür nicht.
+          Manchmal sagt eine Figur sogar das Gegenteil von dem, was sie tut.
 
-              **So nicht:** „Flügel“ kommt vor, also will die Gans vom Fliegen erzählen. Ein einzelnes Wort reicht nicht:
-              Lies die ganze Zeile mit Klammer.
+          **Merke: Was eine Figur will, liest du aus Rede und Klammer zusammen.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Die Szene entschlüsseln
     blocks:
       - type: matching
         id: su-bausteine
@@ -128,22 +131,29 @@ blocks:
         explanation: Die Regieanweisung entscheidet oft, was die Rede bedeutet.
   - type: section
     id: jetzt-du
-    title: Jetzt du
+    title: Will Sam mit?
     blocks:
       - type: open-task
         id: su-erklaeren
         task: |
-          Wähle Berta oder die Gans. Schreib auf, was diese Figur in der Szene will, und belege es mit zwei Zeilen aus
-          der Szene, einmal mit der Rede, einmal mit der Regieanweisung.
+          Mira soll Sam spielen und sagt: „Sam hat doch gar keine Lust. Ich spiele Sam die ganze Zeit gelangweilt.“
+          Schreib Mira, was Sam in Wirklichkeit will. Belege es mit zwei Stellen aus der Szene.
+        material:
+          - type: quote
+            text: "OLE: (wickelt die Schnur auf) Ich gehe jetzt auf die Wiese und lasse den Drachen steigen.\\\nSAM: (schaut nicht vom Buch auf) Mach doch. Ist mir egal.\\\nOLE: (zögert) Allein reißt er mir bestimmt wieder ab.\\\nSAM: (klappt das Buch zu, bleibt aber sitzen) Drachen sind was für Kleine.\\\nOLE: (geht langsam zur Tür) Na dann.\\\nSAM: (springt auf, greift nach der Jacke) Warte! Ohne mich stürzt er ja doch ab."
+            origin: { author: Szene für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Ich habe gesagt, was die Figur will.
+          - text: "Sam will mit auf die Wiese, auch wenn Sam so tut, als wäre es egal."
             source: /szenen/szene-untersuchen/#regel
-          - text: Ich habe eine Stelle aus der Rede genannt.
+          - text: "Ein Beleg ist „klappt das Buch zu“: Sam liest nicht weiter, weil Ole wichtiger ist."
             source: /szenen/szene-untersuchen/#regel
-          - text: Ich habe eine Regieanweisung genannt und erklärt, was sie zeigt.
+          - text: "Ein Beleg ist „springt auf, greift nach der Jacke“ mit „Warte!“: Sam will nicht zurückbleiben."
             source: /szenen/szene-untersuchen/#regel
-          - text: Ich habe ganze Sätze geschrieben.
-            kind: form
+          - text: "„Ist mir egal“ ist nicht wörtlich gemeint: Die Klammern und das Ende zeigen etwas anderes."
+            source: /szenen/szene-untersuchen/#regel
         solution: |
-          Berta will trotz allem zum Fest. Das zeigt ihre Rede „Ich fliege trotzdem zum Fest“. Auch „(stampft)“ zeigt,
-          dass sie sich nicht abhalten lässt.
+          „Mira, Sam will mit, gibt es aber erst nicht zu. Als Ole von der Schnur redet, klappt Sam das Buch zu und liest
+          nicht mehr. Und als Ole zur Tür geht, springt Sam auf, greift nach der Jacke und ruft ‚Warte!‘. Darum ist ‚Ist
+          mir egal‘ nur so gesagt. Spiel also nicht die ganze Zeit gelangweilt.“

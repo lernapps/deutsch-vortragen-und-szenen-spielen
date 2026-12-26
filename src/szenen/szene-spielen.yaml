@@ -7,58 +7,56 @@ scope: |
   Gefühle und Beziehungen ohne Worte. Typische Fehler: nur den Text aufsagen, immer gleich laut, mit dem Rücken zum
   Publikum spielen.
 blocks:
+  - type: text
+    text: |
+      Du hast herausgefunden, was eine Figur will. Deine Zuschauer können aber keine Klammern lesen. Sie sehen und hören
+      nur dich. Damit sie beim Schulfest verstehen, was los ist, müssen Stimme und Körper den Wunsch deiner Figur
+      zeigen.
   - type: section
     id: einstieg
-    title: Dieselben Wörter, andere Figur
+    title: Bilder ohne Worte
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du eine Figur so **spielen**, dass man sieht, was sie will.
-
-          Sprich „Komm her!“ einmal fröhlich und einmal wütend. Was verändert dein Körper dabei? Lies dann noch einmal die
-          Szene „Berta will fliegen“: Gleich spielst du diese oder eine andere kurze Szene.
-      - type: quote
-        text: |
-          BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?\
-          GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!\
-          BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!\
-          GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin.\
-          BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.
-        origin: { author: Szene für diese App }
-        source: eigener Text
-        licence: CC-BY-4.0
+      - type: matching
+        id: sp-standbild
+        text: Niemand sagt ein Wort. Welche Beschreibung eines eingefrorenen Bildes passt zu welcher Beziehung?
+        pairs:
+          - {
+              left: "Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg.",
+              right: "Eine bittet, eine will nicht.",
+            }
+          - {
+              left: "Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung.",
+              right: "Beide halten zusammen.",
+            }
+          - {
+              left: "Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht.",
+              right: "Eine klagt an, eine schämt sich.",
+            }
+          - {
+              left: "Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt.",
+              right: "Beide haben sich vermisst.",
+            }
+        explanation: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
   - type: section
     id: regel
-    title: So spielst du eine Rolle
+    title: Den Wunsch sichtbar machen
     blocks:
-      - type: table
-        caption: Vom Wunsch zum Spiel
-        header: [Die Figur will, So klingt und sieht das aus]
-        rows:
-          - ["Hilfe haben", "leiser, zum anderen gedreht, offene Hände"]
-          - ["Jemanden verspotten", "lauter, Kinn hoch, Lachen"]
-          - ["Sich durchsetzen", "kräftig, fester Stand, stampfen oder zeigen"]
-          - ["Angst verbergen", "leise, Schultern hoch, ein festes Lächeln"]
       - type: definition
         term: Standbild
         explanation: Eine Szene wird eingefroren. Haltung und Mimik zeigen ohne Worte, was die Figuren fühlen und wie sie zueinander stehen.
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** Berta will Hilfe. Sie dreht sich zur Gans, öffnet die Hände und bittet leise.
+      - type: text
+        text: |
+          Du hast vier Beziehungen erkannt, ohne ein Wort zu hören. So viel erzählen Höhe, Abstand, Blick und Hände. Ein
+          solches **Standbild** hilft dir auch beim Proben. Beim Spielen fragst du zuerst, was deine Figur will. Wer Hilfe
+          will, dreht sich dem anderen zu und spricht eher leise, wer sich durchsetzen will, steht fest und spricht
+          kräftig. Will eine Figur ein Gefühl verbergen, dürfen Gesicht und Körper sich widersprechen: ein festes
+          Lächeln und hochgezogene Schultern. Und spiel zum Publikum: Auch wenn du mit jemandem auf der Bühne sprichst,
+          soll man dein Gesicht sehen.
 
-              **So nicht:** Sie sagt die Bitte auf wie ein Gedicht, die Arme hängen, der Blick geht zum Boden.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Spiel zum Publikum: Auch wenn du mit der Gans sprichst, soll man dein Gesicht sehen.
+          **Merke: Gib dem Wunsch deiner Figur Stimme, Gesicht und Körper, so dass das Publikum es mitbekommt.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Spiel wählen und begründen
     blocks:
       - type: single-choice
         id: sp-stimme
@@ -74,27 +72,6 @@ blocks:
             correct: false
             info: Damit zeigt sie offen, dass sie friert. Sie will es aber verbergen.
         explanation: Stimme, Gesicht und Körper dürfen sich widersprechen, wenn die Figur etwas verbirgt.
-      - type: matching
-        id: sp-standbild
-        text: Welches Standbild zeigt welche Beziehung?
-        pairs:
-          - {
-              left: "Eine Figur kniet, die andere steht mit verschränkten Armen und sieht weg.",
-              right: "Sie bittet, er will nicht helfen.",
-            }
-          - {
-              left: "Zwei Figuren stehen dicht nebeneinander und zeigen in dieselbe Richtung.",
-              right: "Sie halten zusammen.",
-            }
-          - {
-              left: "Eine Figur zeigt auf die andere, diese hat die Hände vor dem Gesicht.",
-              right: "Er beschuldigt, sie schämt sich.",
-            }
-          - {
-              left: "Eine Figur läuft mit ausgestreckten Armen auf die andere zu, diese strahlt.",
-              right: "Sie haben sich vermisst.",
-            }
-        explanation: Höhe, Abstand, Blick und Hände erzählen die Beziehung.
       - type: single-choice
         id: sp-publikum
         text: "Jonas spielt die Gans. Er lacht laut, hält die Arme wie Flügel und dreht sich dabei ganz zu Berta, mit dem Rücken zum Publikum. Was sollte er ändern?"
@@ -133,25 +110,34 @@ blocks:
             - { seed: 1, answer: ["normal", "lauter", "normal", "normal"] }
   - type: section
     id: jetzt-du
-    title: Jetzt spielst du
+    title: Du führst Regie
     blocks:
       - type: open-task
         id: sp-spiel
         task: |
-          Sprich die Szene mit jemandem, oder sprich beide Rollen nacheinander vor dem Spiegel. Baut zuerst ein Standbild
-          zum Anfang. Schreib danach auf, was du mit Stimme und Körper gemacht hast und warum.
+          Mira spielt Sam, und du führst Regie. Schreib für Sams drei Zeilen auf, wie Mira spricht und was Miras Körper
+          dabei tut. Beschreib danach ein Standbild für den letzten Augenblick. Probiert es dann aus oder spiel es vor
+          einem Spiegel.
+        material:
+          - type: quote
+            text: "OLE: (wickelt die Schnur auf) Ich gehe jetzt auf die Wiese und lasse den Drachen steigen.\\\nSAM: (schaut nicht vom Buch auf) Mach doch. Ist mir egal.\\\nOLE: (zögert) Allein reißt er mir bestimmt wieder ab.\\\nSAM: (klappt das Buch zu, bleibt aber sitzen) Drachen sind was für Kleine.\\\nOLE: (geht langsam zur Tür) Na dann.\\\nSAM: (springt auf, greift nach der Jacke) Warte! Ohne mich stürzt er ja doch ab."
+            origin: { author: Szene für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Meine Stimme passte zu dem, was die Figur will.
+          - text: "Zeile 1 („Ist mir egal“): beiläufig, mit dem Blick im Buch, weil Sam gleichgültig wirken will."
             source: /szenen/szene-spielen/#regel
-          - text: Gesicht und Körper haben mitgespielt.
+          - text: "Zeile 2 („Drachen sind was für Kleine“): Buch zu, aber sitzen bleiben, mit einem Blick zu Ole."
             source: /szenen/szene-spielen/#regel
-          - text: Ich habe zum Publikum gespielt.
+          - text: "Zeile 3 („Warte!“): lauter und schneller, beim Aufspringen, das Gesicht zum Publikum sichtbar."
             source: /szenen/szene-spielen/#regel
-          - text: Ich habe mein Spiel begründet.
-            kind: form
+          - text: "Im Standbild streckt Sam sich zu Ole oder zur Tür, mit der Jacke in der Hand: Man sieht, dass Sam mitwill."
+            source: /szenen/szene-spielen/#regel
         solution: |
-          Berta bat leise und drehte sich zur Gans. Beim Stampfen stand sie fest. Die Gans lachte laut mit hohem Kinn.
-          Im Standbild kniete Berta, die Gans stand mit verschränkten Flügeln daneben, so sieht man, wer etwas will.
+          Zeile 1: leise dahingesagt, Augen im Buch. Zeile 2: Buch laut zuklappen, sitzen bleiben, kurz zu Ole
+          schielen. Zeile 3: aufspringen, laut und schnell „Warte!“, Gesicht halb zum Publikum. Standbild: Ole an der
+          Tür, die Hand an der Klinke, schaut zurück. Sam mitten im Schritt, die Jacke erst an einem Arm, die freie Hand
+          nach Ole ausgestreckt.
       - type: vue-component
         id: sp-bogen
         component: ChecklisteAnzeige

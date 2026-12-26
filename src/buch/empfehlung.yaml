@@ -6,55 +6,49 @@ scope: |
   Eine Buchempfehlung mit These, Begründung und Beispiel aus dem Buch; Pro und Contra abwägen. Werbesprüche, Drohungen,
   Versprechen und „alle lesen das“ sind keine Gründe.
 blocks:
+  - type: text
+    text: |
+      Zu jeder Buchvorstellung gehört deine Meinung. Ein Freund fragt dich: „Soll ich das lesen?“ Sagst du nur „Klar,
+      das ist toll“, weiß er immer noch nicht, ob das Buch etwas für ihn ist. Mit einer begründeten **Empfehlung** kann
+      er selbst entscheiden.
   - type: section
     id: einstieg
-    title: „Lies das, das ist toll!“
+    title: Was hilft Kerim?
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du ein Buch **begründet** empfehlen oder davon abraten.
-
-          „Lies das, das ist toll!“ sagt nicht, was toll daran ist. Mit Grund und Beispiel weiß dein Gegenüber, ob das
-          Buch etwas für sie oder ihn ist.
-      - type: definition
-        term: These
-        explanation: Deine Meinung in einem Satz, die du begründen kannst.
+      - type: single-choice
+        id: em-fund
+        text: "Kerim liest gern Spannendes und fragt nach „Das Licht im Keller“. Welche Antwort hilft ihm beim Entscheiden?"
+        options:
+          - text: "„Als unten die Lampe anging, musste ich weiterlesen.“"
+            correct: true
+            info: Kerim erfährt, was passiert und dass es spannend ist. Das kann er mit seinem Geschmack vergleichen.
+          - text: "„Das Buch ist einfach richtig, richtig gut.“"
+            correct: false
+            info: Kerim erfährt, dass es dir gefällt, aber nicht warum.
+          - text: "„Aus meiner Klasse haben es schon viele.“"
+            correct: false
+            info: Das sagt, wer es liest, aber nichts darüber, was im Buch geschieht.
+        explanation: Eine Stelle aus dem Buch lässt Kerim selbst prüfen, ob es zu ihm passt.
   - type: section
     id: regel
     title: Meinung, Grund, Beispiel
     blocks:
-      - type: table
-        caption: Die drei Teile
-        header: [Teil, Frage, Beispiel]
-        rows:
-          - [These, "Was meine ich?", "Du solltest „Das Licht im Keller“ lesen."]
-          - [Begründung, "Warum?", "Die Spannung bleibt bis zum Schluss."]
-          - [Beispiel, "Woran sieht man das?", "Als unten die Lampe anging, konnte ich nicht aufhören."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** „Lies es, weil man oft lachen muss. Zum Beispiel, als die Kuh Salz in den Tee streut.“
+      - type: definition
+        term: These
+        explanation: Deine Meinung in einem Satz, die du begründen kannst.
+      - type: text
+        text: |
+          Kerim half die Stelle mit der Lampe, weil er daran sehen kann, was du meinst. Eine Empfehlung hat deshalb drei
+          Schritte: die **These** („Du solltest das Buch lesen“), die Begründung, die auf „Warum?“ antwortet („Die
+          Spannung bleibt bis zum Schluss“), und ein Beispiel aus dem Buch, an dem man genau diese Begründung sieht. Passt
+          das Beispiel zu etwas anderem, belegt es nichts. Drohen, schmeicheln, etwas versprechen oder „alle lesen das“
+          sind keine Gründe, denn sie sagen nichts über das Buch. Ehrlich wirst du, wenn du auch bedenkst, was dagegen
+          spricht.
 
-              **So nicht:** „Lies es, sonst rede ich nicht mehr mit dir.“ Das ist Druck, kein Grund.
-      - type: note
-        title: Keine Gründe
-        blocks:
-          - type: text
-            text: |
-              Drohen, schmeicheln, etwas versprechen oder „alle lesen das“ überredet nur. Wägst du ab, sammelst du, was
-              für das Buch spricht (Pro) und was dagegen (Contra).
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Beispiel aus einer anderen Stelle belegt deine Begründung nicht. Prüf: Sieht man daran genau das, was
-              du behauptest?
+          **Merke: Sag, was du meinst, warum, und woran man es im Buch sieht.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Gründe prüfen und bauen
     blocks:
       - type: multiple-choice
         id: em-gruende
@@ -119,27 +113,37 @@ blocks:
               answer: { "these": "these-pro", "begruendung": "keller-pro1-e", "beispiel": "keller-pro1-b" }
   - type: section
     id: jetzt-du
-    title: Deine Empfehlung
+    title: Noor will ein Buch
     blocks:
       - type: open-task
         id: em-selbst
         task: |
-          Halte zu deinem Buch eine kurze Empfehlung vor jemandem, etwa eine Minute: Meinung, Grund, Beispiel. Schreib
-          sie danach auf.
+          Noor schreibt dir: „Ich mag Bücher zum Lachen, aber lange Sätze nerven mich. Soll ich ‚Die Kuh, die rückwärts
+          flog‘ oder ‚Das Licht im Keller‘ lesen?“ Schreib Noor eine Empfehlung in drei bis vier Sätzen.
+        material:
+          - type: text
+            text: |
+              **Deine Notizen:**
+
+              - Kuh: Beim Salz im Tee musste ich laut lachen.
+              - Kuh: Auf Seite drei reden sieben Tiere durcheinander.
+              - Keller: Spannend bis zur letzten Seite.
+              - Keller: Auf Seite zehn geht ein Satz über acht Zeilen.
         points:
-          - text: Ich habe gesagt, ob ich das Buch empfehle.
+          - text: "Ich rate zu „Die Kuh, die rückwärts flog“, weil Noor lachen will."
             source: /buch/empfehlung/#regel
-          - text: Ich habe einen Grund genannt, der die Frage „Warum?“ beantwortet.
+          - text: "Als Beispiel nehme ich das Salz im Tee, denn daran sieht man, dass es lustig ist."
             source: /buch/empfehlung/#regel
-          - text: Ich habe ein Beispiel aus dem Buch genannt, das genau diesen Grund zeigt.
+          - text: "Ich erkläre, warum „Das Licht im Keller“ weniger passt: Dort gibt es sehr lange Sätze."
             source: /buch/empfehlung/#regel
-          - text: Ich habe ohne Druck, Schmeichelei oder Versprechen gesprochen.
+          - text: "Ich sage ehrlich, was bei der Kuh stören könnte: auf Seite drei reden viele Tiere durcheinander."
             source: /buch/empfehlung/#regel
-          - text: Meine Empfehlung hat ganze Sätze.
-            kind: form
         solution: |
-          „Ich empfehle ‚Die Kuh, die rückwärts flog‘, weil man oft lachen muss. Zum Beispiel verwechselt die Kuh im
-          Laden Salz und Zucker und merkt es erst beim Tee. Wer gern lustige Tiergeschichten hat, wird Spaß haben.“
+          „Nimm ‚Die Kuh, die rückwärts flog‘, weil man viel lachen kann, zum Beispiel beim Salz im Tee. ‚Das Licht im
+          Keller‘ ist zwar spannend, hat aber sehr lange Sätze. Nur auf Seite drei der Kuh wird es kurz wild, da reden
+          sieben Tiere durcheinander.“
+      - type: text
+        text: Halte danach eine Empfehlung zu deinem eigenen Buch vor jemandem, etwa eine Minute lang.
       - type: vue-component
         id: em-bogen
         component: ChecklisteAnzeige

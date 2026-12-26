@@ -136,7 +136,7 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel 1 und 2 nach Nachtrag 7: stimme, koerper, partitur, gedicht (ohne Sub-Agent)
 - [x] Kapitel 3 und 4: planen, zettel-und-plakat, vortrag-pruefen, rueckmeldung (ohne Sub-Agent)
-- [ ] Kapitel 5 und 6: aufbau-und-leseprobe, empfehlung, wiederholung, szene-untersuchen, szene-spielen, szene-schreiben (ohne Sub-Agent)
+- [x] Kapitel 5 und 6: aufbau-und-leseprobe, empfehlung, wiederholung, szene-untersuchen, szene-spielen, szene-schreiben (ohne Sub-Agent)
 <!-- tasks: slices (3 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
