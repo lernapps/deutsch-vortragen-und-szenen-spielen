@@ -7,53 +7,52 @@ scope: |
   Klammern, „sagte“ und „fragte“ fallen weg. Eine eigene kurze Spielszene planen (Schreibfahrplan), schreiben und prüfen.
   Typische Fehler: Begleitsätze stehen lassen, Regie vergessen.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du Szenen gespielt, die schon fertig waren. Nun hast du selbst eine Geschichte im Kopf und willst sie
+      mit anderen aufführen. In einer Geschichte erzählt jemand, wer was sagt. Auf der Bühne gibt es diese Stimme nicht,
+      also musst du die Geschichte umschreiben.
   - type: section
     id: einstieg
-    title: Von der Geschichte zur Bühne
+    title: Wo ist die Erzählerin?
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du eine eigene **Spielszene** schreiben.
+      - type: single-choice
+        id: ss-fund
+        text: Was ist in der Szene aus „Die Gans lachte“ geworden?
+        material:
+          - type: text
+            text: |
+              **Geschichte:** Die Gans lachte: „Eine Kuh mit Flügeln?“
 
-          In einer Geschichte steht: „Die Gans lachte: ‚Eine Kuh mit Flügeln?‘“ Auf der Bühne gibt es keine Erzählerin,
-          die sagt, wer lacht. Wie weiß dann jeder, wer spricht?
+              **Szene:** GANS: (lacht) Eine Kuh mit Flügeln?
+        options:
+          - text: Aufgeteilt in Rollenname und Klammer
+            correct: true
+            info: "„Die Gans“ steht als Name vorn, „lachte“ als „(lacht)“ in der Klammer."
+          - text: Gestrichen, weil man es nicht braucht
+            correct: false
+            info: Such in der Szene noch einmal nach der Gans und nach dem Lachen.
+          - text: In die Rede der Figur hineingezogen
+            correct: false
+            info: Die Rede ist in beiden Fassungen gleich. Sieh dir an, was davor steht.
+        explanation: Was die Erzählerin sagt, muss man auf der Bühne sehen oder am Namen erkennen.
   - type: section
     id: regel
-    title: So wird aus Erzählen Spielen
+    title: Aus Erzählen wird Spielen
     blocks:
       - type: text
         text: |
-          Für deine Szene gehst du wieder den [Schreibfahrplan](/kurzvortrag/planen/#einstieg) ab: Ziel, Plan,
-          Schreiben, Überarbeiten.
-      - type: table
-        caption: Was aus den Teilen wird
-        header: [In der Geschichte, Im Spieltext]
-        rows:
-          - ["die Gans lachte", "GANS: (lacht)"]
-          - ["„Eine Kuh mit Flügeln?“", "Eine Kuh mit Flügeln?"]
-          - ["sagte, fragte, antwortete", "fällt weg"]
-          - ["rief, flüsterte", "(ruft), (flüstert)"]
-          - ["traurig, mit gesenktem Kopf", "(traurig, senkt den Kopf)"]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Aus „‚Ich fliege heim‘, sagte die Gans und schüttelte die Flügel.“ wird:
+          Die Erzählerin ist nicht verschwunden, ihre Auskünfte sind nur umgezogen. Wer spricht, steht als Rollenname vor
+          der Zeile. Was jemand tut oder wie jemand klingt, kommt in die Klammer: aus „sagte sie ängstlich“ wird
+          „(ängstlich)“, und „sagte“ fällt weg, weil man das Sprechen ja hört. Die Anführungszeichen braucht die Rede
+          nicht mehr. In der Klammer steht, was gerade geschieht: „(lacht)“, nicht „lachte“. Erzählt die Geschichte, was eine Figur denkt oder fühlt, musst du etwas finden, das man sieht oder
+          hört: eine Handlung oder einen Satz. Beim Schreiben gehst du wieder den
+          [Schreibfahrplan](/kurzvortrag/planen/#regel) ab.
 
-              **So klappt es:** GANS: (schüttelt die Flügel) Ich fliege heim.
-
-              **So nicht:** Die Gans sagte: „Ich fliege heim.“ Das ist immer noch Erzählung.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Sagt die Geschichte, wie jemand spricht („ängstlich“, „wütend“), dann gehört das in die Regieanweisung.
-              Sonst geht es verloren.
+          **Merke: Was die Figur sagt, ist Rede. Was sie tut und wie sie klingt, steht in der Klammer.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Umbauen und prüfen
     blocks:
       - type: single-choice
         id: ss-zeichen
@@ -68,7 +67,7 @@ blocks:
           - text: "BAUER: ruft, gib mir den Hut!"
             correct: false
             info: "„ruft“ ist keine Rede. Ohne Klammern spricht der Bauer es mit."
-        explanation: Name, Regie, Rede.
+        explanation: Name, Klammer, Rede.
       - type: vue-component
         id: ss-zeile
         component: Szenenzeile
@@ -81,10 +80,10 @@ blocks:
             regie: Regieanweisung
             rede: Rede
             weg: fällt weg
-            falschName: "„{teil}“ nennt, wer spricht. Das kommt nach vorn, in Großbuchstaben mit Doppelpunkt."
-            falschRegie: "„{teil}“ sagt, wie oder was die Figur tut. Das gehört in Klammern."
-            falschRede: "„{teil}“ wird laut gesprochen. Das ist die Rede."
-            falschWeg: "„{teil}“ sagt nur, dass jemand spricht. Das sieht man im Spieltext schon am Rollennamen."
+            falschName: "„{teil}“ liegt noch nicht richtig. Frag dich: Sagt dieser Teil, wer dran ist?"
+            falschRegie: "„{teil}“ liegt noch nicht richtig. Frag dich: Sagt dieser Teil, was die Figur tut oder wie sie klingt?"
+            falschRede: "„{teil}“ liegt noch nicht richtig. Frag dich: Was davon kommt wirklich aus dem Mund der Figur?"
+            falschWeg: "„{teil}“ liegt noch nicht richtig. Frag dich: Erfährt das Publikum das auch so, ohne dass es dasteht?"
             loesung: "{zeile}"
             unbeantwortet: Wähle für jeden Teil ein Ziel.
         examples:
@@ -107,7 +106,7 @@ blocks:
             stationen:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 3, name: Schreiben, frage: "Wie bringe ich meinen Plan zu Papier?" }
               - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
@@ -123,6 +122,20 @@ blocks:
           rejected:
             - seed: 1
               answer: { sz-k2: 1, sz-k3: 2, sz-k1: 1, sz-k7: 4, sz-k5: 3 }
+      - type: single-choice
+        id: ss-gefuehl
+        text: "Die Geschichte sagt: „Die Gans schämte sich.“ Welche Spielzeile zeigt das auf der Bühne?"
+        options:
+          - text: "GANS: (schaut zu Boden) Schon gut."
+            correct: true
+            info: Den gesenkten Blick und die knappe Antwort kann das Publikum sehen und hören.
+          - text: "GANS: (schämt sich sehr) Schon gut."
+            correct: false
+            info: Die Klammer wiederholt nur das Gefühl. Wer spielt, weiß noch nicht, was zu tun ist.
+          - text: "GANS: Ich schäme mich, denkt sie."
+            correct: false
+            info: "„denkt sie“ ist noch Erzählung und würde laut mitgesprochen."
+        explanation: Ein Gefühl wird zu etwas, das man sehen oder hören kann.
       - type: multiple-choice
         id: ss-fehler
         text: "Ida hat eine Szene geschrieben. Welche Zeilen haben einen Fehler?"
@@ -138,33 +151,41 @@ blocks:
             info: Auch eine Handlung darf in der Regieanweisung stehen.
           - text: "Die Katze öffnet die Tür."
             correct: true
-            info: Das ist eine Handlung. Ohne Klammern hält man sie für Rede.
+            info: "Das ist eine Handlung. Richtig wäre: KATZE: (öffnet die Tür)"
         explanation: Vor jeder Rede steht der Name, alles nicht Gesprochene steht in Klammern.
   - type: section
     id: jetzt-du
-    title: Schreib deine Szene
+    title: Die Taschenlampe
     blocks:
       - type: open-task
         id: ss-schreiben
         task: |
-          Schreib eine kurze Spielszene für zwei Figuren, sechs bis zehn Zeilen. Eine Figur will etwas, die andere will
-          etwas anderes. Spiel sie danach einmal zur Probe.
+          Zwei aus deiner Klasse wollen diese Geschichte spielen. Schreib sie in eine Szene mit fünf bis acht Zeilen um.
+          Die Zuschauer sollen merken, dass Nuri sich fürchtet, ohne dass es jemand erzählt.
+        material:
+          - type: quote
+            text: "Am Abend stand Nuri vor dem Zimmer seiner großen Schwester. „Leihst du mir deine Taschenlampe?“, fragte er leise. Elif schüttelte den Kopf. „Die brauche ich selbst“, brummte sie. Nuri traute sich nicht zu sagen, dass es im Flur dunkel war und er sich fürchtete. Er knetete seinen Schlafanzug und blieb einfach stehen."
+            origin: { author: Geschichte für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Vor jeder Rede steht ein Rollenname.
+          - text: "Vor jeder Rede steht NURI oder ELIF, und „fragte er“ und „brummte sie“ sind weg."
             source: /szenen/szene-schreiben/#regel
-          - text: Regieanweisungen stehen in Klammern und sagen, wie jemand spricht oder was er tut.
+          - text: "„leise“, das Brummen und das Kopfschütteln stehen in Klammern."
             source: /szenen/szene-schreiben/#regel
-          - text: Man versteht, was jede Figur will.
-            source: /szenen/szene-untersuchen/#regel
-          - text: Die Rede steht ohne Anführungszeichen.
+          - text: "Nuris Angst sieht oder hört man, etwa an einem Blick in den dunklen Flur oder am Kneten."
+            source: /szenen/szene-schreiben/#regel
+          - text: "Kein Satz erzählt „Nuri traute sich nicht“: Daraus ist eine Handlung oder Rede geworden."
+            source: /szenen/szene-schreiben/#regel
+          - text: Meine Szene hat fünf bis acht Zeilen.
             kind: form
         solution: |
-          HUND: (zieht an der Leine) Komm, wir gehen in den Park!\
-          KATZE: (gähnt) Ich schlafe gerade so schön.\
-          HUND: (bettelt) Dort gibt es Eichhörnchen!\
-          KATZE: (öffnet ein Auge) Wie viele?\
-          HUND: Mindestens drei.\
-          KATZE: (steht langsam auf) Na gut. Aber du trägst mich.
+          NURI: (leise) Leihst du mir deine Taschenlampe?\
+          ELIF: (schüttelt den Kopf, brummt) Die brauche ich selbst.\
+          NURI: (schaut in den dunklen Flur, knetet seinen Schlafanzug)\
+          ELIF: Ist noch was?\
+          NURI: (bleibt stehen) Der Flur ist heute so lang.\
+          ELIF: (seufzt, steht auf) Na komm. Ich leuchte dir.
       - type: text
         text: |
           Geschafft: Du kannst jetzt vortragen, Rückmeldung geben, Bücher empfehlen und Szenen spielen und schreiben.

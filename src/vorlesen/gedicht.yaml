@@ -1,24 +1,24 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein Gedicht auswendig
-description: "„Die drei Spatzen“ Schritt für Schritt lernen und so vortragen, dass man sie vor sich sieht."
+description: „Die drei Spatzen“ an Bildern und Reimen lernen und so vortragen, dass man sie vor sich sieht.
 competencies: [vorlesen-und-vortragen]
 scope: |
   Ein kurzes Gedicht auswendig lernen und vortragen: Christian Morgenstern, „Die drei Spatzen“. Lernen in Stufen
   (Reimwort, Wort im Vers, ganzer Vers), Reihenfolge der Verse, Vortrag mit Pausen und passender Stimme. Typische
   Fehler: ein ähnliches Wort einsetzen, leiern, am Versende automatisch mit der Stimme nach unten gehen.
 blocks:
+  - type: text
+    text: |
+      Mit einer Partitur liest du gut vor, aber das Blatt bleibt in deiner Hand. Kannst du einen Text auswendig, sind
+      Augen und Hände frei: Du kannst deine Oma ansehen, wenn du ihr zum Geburtstag ein Gedicht sagst.
   - type: section
     id: einstieg
     title: Drei Spatzen im Winter
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du ein Gedicht **auswendig** vortragen.
-
           Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
-
-          „Hats niemand nicht“ heißt: Niemand hat es so warm wie Hans. So redet man in manchen Gegenden, mit zwei
-          Verneinungen, „niemand“ und „nicht“. „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen.
+      # reading-text
       - type: quote
         text: |
           In einem leeren Haselstrauch\
@@ -38,41 +38,45 @@ blocks:
         origin: { author: Christian Morgenstern, work: "Die drei Spatzen, in: Klein Irmchen", year: 1921 }
         source: https://de.wikisource.org/wiki/Die_drei_Spatzen
         licence: gemeinfrei
+      - type: single-choice
+        id: ge-reim
+        text: "„Der Erich rechts und links der Franz / und mitten drin der freche …“ Deck das Gedicht ab. Warum fällt dir das fehlende Wort fast von allein ein?"
+        options:
+          - text: Es muss sich auf das Ende der Zeile davor reimen.
+            correct: true
+            info: "„Franz“ zieht „Hans“ nach sich. Der Reim ist ein Haken für dein Gedächtnis."
+          - text: Jede Strophe des Gedichts endet mit einem Namen.
+            correct: false
+            info: Sieh dir die anderen Strophen an. Dort stehen am Ende ganz andere Wörter.
+          - text: Das Wort kam schon in der ersten Strophe einmal vor.
+            correct: false
+            info: In der ersten Strophe geht es um den Strauch und die Spatzen, noch ohne Namen.
+        explanation: Reime, Bilder und die Reihenfolge der Ereignisse helfen beim Behalten.
+      - type: text
+        text: |
+          „Ihrer Herzlein Gepoch“ ist das Klopfen ihrer kleinen Herzen. „Hats niemand nicht“ heißt: Niemand hat es so
+          warm wie Hans. Die zwei Verneinungen „niemand“ und „nicht“ sind hier kein Fehler: Früher sprach man so, und
+          in manchen Gegenden hört man es noch heute. Zusammen verneinen sie nur einmal. Im Deutsch von heute genügt
+          „niemand“ ([Duden: Die doppelte und die leere Negation](https://www.duden.de/sprachwissen/sprachratgeber/Doppelte-und-leere-Negation)).
   - type: section
     id: regel
-    title: So lernst du auswendig
+    title: Lernen an Haken
     blocks:
-      - type: table
-        caption: In Stufen vom Lesen zum Aufsagen
-        header: [Stufe, Das tust du]
-        rows:
-          - [
-              "1. Bild",
-              "Stell dir jede Strophe wie ein Bild vor: Strauch, Sitzplätze, Schnee, Zusammenrücken, Herzklopfen.",
-            ]
-          - ["2. Reim", "Merk dir die Reimpaare, zum Beispiel „Franz“ und „Hans“."]
-          - ["3. Vers für Vers", "Deck einen Vers zu und sag ihn. Dann vergleich."]
-          - ["4. Ganz", "Sag alles am Stück, am nächsten Tag noch einmal."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** Du sprichst „Sie haben die Augen zu, \| ganz zu,“ leise und langsam, als wärst du selbst
-              müde.
+      - type: text
+        text: |
+          Du hast das Wort erraten, weil dein Gedächtnis einen Haken hatte, den Reim. Solche Haken nutzt du beim Lernen.
+          Zuerst stellst du dir jede Strophe als Bild vor: Strauch, Sitzplätze, Schnee, Zusammenrücken, Herzklopfen.
+          Dann merkst du dir die Reimpaare. Danach deckst du einen Vers zu, sagst ihn und vergleichst. Zum Schluss sagst
+          du alles am Stück, und am nächsten Tag noch einmal.
 
-              **So nicht:** Du leierst jede Zeile im gleichen Ton herunter und gehst am Ende jeder Zeile mit der Stimme
-              nach unten, auch wenn der Satz weitergeht.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Wort, das „auch passen würde“, ist nicht das Wort des Gedichts. Der Dichter hat jedes Wort gewählt,
-              wegen Klang und Rhythmus.
+          Beim Vortragen entscheidet nicht die Zeile, sondern der Satz, wo deine Stimme sinkt. Geht der Satz in der
+          nächsten Zeile weiter, bleibt die Stimme oben. „Ganz zu“ sprichst du leise und langsam, als wärst du selbst
+          müde.
+
+          **Merke: Lern nicht Wort für Wort, sondern an Bildern, Reimen und der Reihenfolge.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Lücken, Reihenfolge, Stimme
     blocks:
       - type: vue-component
         id: ge-luecken1
@@ -144,28 +148,27 @@ blocks:
         explanation: "Nicht die Zeile, sondern der Satz entscheidet, wo die Stimme sinkt."
   - type: section
     id: jetzt-du
-    title: Jetzt trägst du vor
+    title: Ein Vortrag mit Nachfrage
     blocks:
       - type: open-task
         id: ge-vortrag
         task: |
-          Lern das Gedicht in den vier Stufen. Trag es dann jemandem vor, ohne Blatt, so dass man die Spatzen vor sich
-          sieht. Schreib danach auf: Wo hast du leiser, langsamer oder lauter gesprochen, und warum?
+          Deine Cousine Ida ist sieben und kennt das Gedicht nicht. Lern es und trag es ihr ohne Blatt vor. Danach fragt
+          sie: „Warum heißt es ‚niemand nicht‘? Ist das nicht falsch?“ Schreib auf, was du ihr antwortest und wo du beim
+          Vortrag leiser, langsamer oder mit der Stimme oben gesprochen hast.
         points:
-          - text: Ich habe alle zehn Verse ohne Blatt gesagt, mit höchstens zweimal Nachschauen.
+          - text: "„niemand nicht“: Das ist kein Fehler, sondern alte oder regionale Sprache. Gemeint ist: Niemand hat es so warm wie Hans."
+            source: /vorlesen/gedicht/#einstieg
+          - text: "Bei „zu, ganz zu“ war ich leiser oder langsamer, weil die Spatzen die Augen schließen."
             source: /vorlesen/gedicht/#regel
-          - text: Bei „zu, ganz zu“ war ich leiser oder langsamer.
+          - text: "Nach „links der Franz“ blieb meine Stimme oben, weil der Satz in der nächsten Zeile weitergeht."
             source: /vorlesen/gedicht/#regel
-          - text: Meine Stimme ging nicht am Ende jeder Zeile nach unten.
-            source: /vorlesen/gedicht/#regel
-          - text: Beim letzten Vers habe ich vorher eine kurze Pause gemacht oder ein Schmunzeln gezeigt.
-            source: /stimme-koerper/koerper/#regel
-          - text: Ich habe meine Wahl mit einer Stelle aus dem Gedicht begründet.
+          - text: Ich habe alle zehn Verse auswendig gesagt.
             kind: form
         solution: |
-          So kann es klingen: Die erste Strophe ruhig erzählend, wie der Anfang einer Geschichte. „Der freche Hans“
-          mit einem Grinsen. „Ganz zu“ leise und langsam, „hu!“ wie ein Frösteln. „So warm wie der Hans“ gemütlich. Vor
-          „so sitzen sie noch“ eine kleine Pause, dann freundlich und ruhig zu Ende.
+          „Das ist nicht falsch, Ida. So hat man früher gesprochen, und in manchen Gegenden spricht man noch heute so.
+          Beide Wörter zusammen verneinen nur einmal: Niemand hat es so warm wie Hans, der in der Mitte sitzt.“ Beim Vortrag:
+          „ganz zu“ leise und langsam, nach „links der Franz“ die Stimme oben.
       - type: vue-component
         id: ge-bogen
         component: ChecklisteAnzeige

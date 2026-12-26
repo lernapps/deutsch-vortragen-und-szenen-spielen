@@ -7,45 +7,56 @@ scope: |
   die eigene Meinung mit Begründung. Eine gute Leseprobe ist kurz, spannend, verständlich und verrät das Ende nicht.
   Typische Fehler: die ganze Handlung samt Ende erzählen, eine Leseprobe, die ohne Vorwissen nicht zu verstehen ist.
 blocks:
+  - type: text
+    text: |
+      Du kannst vortragen und Rückmeldung geben. Nun hast du ein Buch gelesen, das dir gefällt, und sollst es deiner
+      Klasse zeigen. Am liebsten würdest du alles erzählen. Doch eine **Buchvorstellung** soll Lust aufs Lesen machen,
+      und dafür muss etwas offen bleiben.
   - type: section
     id: einstieg
-    title: Neugierig machen, nicht alles verraten
+    title: Ella stellt ihr Buch vor
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du ein **Buch vorstellen** und eine **Leseprobe** aussuchen.
+      - type: single-choice
+        id: bu-fund
+        text: Ella hat für ein ausgedachtes Buch drei Sätze aufgeschrieben. Nach welchem braucht niemand mehr das Buch zu lesen?
+        material:
+          - type: text
+            text: |
+              **Satz 1:** „‚Die Kuh, die rückwärts flog‘ von Ada Sturm ist eine lustige Tiergeschichte.“
 
-          Stell dir vor, jemand erzählt dir ein Buch und gleich am Anfang, wer am Ende gewinnt. Würdest du es noch lesen?
+              **Satz 2:** „Kuh Berta will zum Fest, aber sie kann nur rückwärts fliegen.“
+
+              **Satz 3:** „Am Ende landet sie mitten auf dem Fest und wird Ehrenkuh.“
+        options:
+          - text: Nach Satz 1
+            correct: false
+            info: Nun kennt man Titel und Art. Was in dem Buch geschieht, ist noch ganz offen.
+          - text: Nach Satz 2
+            correct: false
+            info: Man kennt Bertas Problem. Gerade jetzt will man wissen, ob sie es schafft.
+          - text: Nach Satz 3
+            correct: true
+            info: Damit ist die Frage beantwortet, die das Buch spannend macht.
+        explanation: Das Problem der Figur macht neugierig, die Lösung nimmt die Neugier.
   - type: section
     id: regel
-    title: So ist eine Buchvorstellung gebaut
+    title: Neugierig machen
     blocks:
-      - type: table
-        caption: Die vier Teile
-        header: [Teil, Das sagst du]
-        rows:
-          - ["1. Das Buch", "Titel, Autorin oder Autor, um welche Art Geschichte es geht."]
-          - ["2. Worum geht es", "Die Hauptfigur und ihr Problem. Kein Ende."]
-          - ["3. Leseprobe", "Eine kurze, spannende Stelle vorlesen."]
-          - ["4. Meine Meinung", "Empfehlung oder nicht, mit Begründung und Beispiel."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** „In ‚Das Licht im Keller‘ findet ein Mädchen namens Nora ein Licht, das niemand angemacht hat. Wer war das? Hört selbst!“
+      - type: definition
+        term: Leseprobe
+        explanation: Eine kurze Stelle aus dem Buch, die du vorliest.
+      - type: text
+        text: |
+          Satz 2 lässt eine Frage offen, Satz 3 beantwortet sie. Wer zuhört, liest ein Buch aber, um die Antwort zu
+          finden. Darum nennst du zuerst Titel, Autorin oder Autor und die Art der Geschichte. Dann erzählst du von der
+          Hauptfigur und ihrem Problem und hörst vor der Lösung auf. Danach liest du eine **Leseprobe** vor. Sie ist
+          kurz, spannend und auch für jemanden verständlich, der das Buch nicht kennt. Zum Schluss sagst du deine
+          Meinung und begründest sie.
 
-              **So nicht:** „Nora findet das Licht, geht runter, und am Ende hatte nur ihr Opa die Lampe vergessen.“
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Eine Stelle, die man nur versteht, wenn man das ganze Buch kennt, ist keine gute Leseprobe. Lies sie
-              jemandem vor, der das Buch nicht kennt.
+          **Merke: Verrate das Problem, nicht die Lösung.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Sortieren und auswählen
     blocks:
       - type: matching
         id: bu-teile
@@ -57,25 +68,8 @@ blocks:
               right: "Worum geht es",
             }
           - { left: "„Ich lese euch vor, wie Berta zum ersten Mal abhebt.“", right: "Leseprobe" }
-          - { left: "„Ich empfehle es, weil man beim Salz im Tee laut lachen muss.“", right: "Meine Meinung" }
+          - { left: "„Ich empfehle es, weil man über Bertas Landungen laut lachen muss.“", right: "Meine Meinung" }
         explanation: Titel und Art zuerst, dann Figur und Problem, dann die Stelle, zuletzt deine Meinung.
-      - type: multiple-choice
-        id: bu-ende
-        text: "Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?"
-        options:
-          - text: "Berta will zum Fest, obwohl sie nur rückwärts fliegen kann."
-            correct: false
-            info: Das ist das Problem der Figur. Es macht neugierig.
-          - text: "Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh."
-            correct: true
-            info: Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
-          - text: "Berta trifft unterwegs eine Gans, die ihr nicht glaubt."
-            correct: false
-            info: Das gehört zur Handlung und verrät nicht, wie es ausgeht.
-          - text: "Die Gans ist in Wahrheit der verkleidete Bürgermeister."
-            correct: true
-            info: Die Überraschung am Schluss ist damit weg.
-        explanation: Erzähl Figur und Problem, aber nicht die Lösung.
       - type: ordering
         id: bu-reihe
         text: Bring Miras Buchvorstellung in eine gute Reihenfolge.
@@ -99,27 +93,70 @@ blocks:
             correct: false
             info: Ohne das ganze Buch versteht niemand, wer „er“ ist und was er gesagt hat.
         explanation: Eine gute Leseprobe ist kurz, spannend und verständlich.
+      - type: multiple-choice
+        id: bu-ende
+        text: "Welche Sätze verraten zu viel und gehören nicht in die Vorstellung?"
+        options:
+          - text: "Berta will zum Fest, obwohl sie nur rückwärts fliegen kann."
+            correct: false
+            info: Das ist das Problem der Figur. Es macht neugierig.
+          - text: "Berta landet rückwärts auf dem Fest und wird dort Ehrenkuh."
+            correct: true
+            info: Das ist das Ende. Wer es kennt, braucht nicht mehr zu lesen.
+          - text: "Berta trifft unterwegs eine Gans, die ihr nicht glaubt."
+            correct: false
+            info: Das gehört zur Handlung und verrät nicht, wie es ausgeht.
+          - text: "Die Gans ist in Wahrheit der verkleidete Bürgermeister."
+            correct: true
+            info: Die Überraschung am Schluss ist damit weg.
+        explanation: Erzähl Figur und Problem, aber nicht die Lösung.
+      - type: single-choice
+        id: bu-sprung
+        text: "Zwei Leseproben aus dem Kuh-Buch: A „Berta schloss die Augen und sprang.“ B „Berta sprang, und alle auf dem Fest klatschten.“ Welche nimmst du, und warum?"
+        options:
+          - text: "A, weil offen bleibt, wie der Sprung ausgeht."
+            correct: true
+            info: "Man will wissen, was danach geschieht."
+          - text: "B, weil darin mehr passiert als in A."
+            correct: false
+            info: "Lies den zweiten Teil von B: Was weißt du danach schon?"
+          - text: "Beide gleich gut, weil Berta in beiden springt."
+            correct: false
+            info: "Vergleiche, was man nach jedem Satz noch wissen will."
+        explanation: "Eine gute Leseprobe lässt eine Frage offen."
   - type: section
     id: jetzt-du
-    title: Jetzt du
+    title: Der Schlüssel im Baum
     blocks:
       - type: open-task
         id: bu-eigenes
         task: |
-          Nimm ein Buch, das du kennst. Schreib auf: Titel und Autorin oder Autor, worum es geht (ohne das Ende), welche
-          Stelle du vorliest (Seite und erster Satz) und warum gerade diese. Streich in der Stelle an, wo du Pausen machst.
+          Stell das Buch „Der Schlüssel im Baum“ von Lio Brandt deiner Klasse vor. Wähle eine der drei Stellen als
+          Leseprobe und begründe deine Wahl. Schreib deine Vorstellung so auf, wie du sie sprichst.
+        material:
+          - type: text
+            text: |
+              **Das geschieht (eine ausgedachte Abenteuergeschichte):** Jamal findet in einem hohlen Baum einen alten Schlüssel. Er will wissen,
+              wozu er passt. Nach vielen Versuchen öffnet er damit eine Kiste auf Omas Dachboden. Darin liegen Briefe,
+              die Oma als Kind geschrieben hat.
+
+              **Stelle A:** „Und so lasen Jamal und Oma die Briefe, bis es dunkel wurde.“
+
+              **Stelle B:** „Der Schlüssel war warm, als hätte ihn gerade jemand gehalten. Jamal sah sich um. Der Garten
+              war leer.“
+
+              **Stelle C:** „Dort, sagte sie, habe sie ihn schon beim zweiten Mal gesehen.“
         points:
-          - text: Ich habe Figur und Problem genannt, aber nicht das Ende.
+          - text: "Ich nenne „Der Schlüssel im Baum“ von Lio Brandt, dass es eine Abenteuergeschichte ist, und Jamals Frage, wozu der Schlüssel passt."
             source: /buch/aufbau-und-leseprobe/#regel
-          - text: Meine Leseprobe ist kurz und auch ohne das ganze Buch verständlich.
+          - text: "Kiste, Dachboden und Briefe verrate ich nicht."
             source: /buch/aufbau-und-leseprobe/#regel
-          - text: Ich habe begründet, warum die Stelle neugierig macht.
+          - text: "Ich wähle B: verständlich ohne das Buch und offen. A verrät das Ende, bei C weiß niemand, wer „sie“ ist."
             source: /buch/aufbau-und-leseprobe/#regel
-          - text: Ich habe in ganzen Sätzen geschrieben.
-            kind: form
-          - text: Ich habe mir vorher angestrichen, wo ich Pausen mache.
-            source: /vorlesen/partitur/#regel
+          - text: "Am Ende sage ich meine Meinung und begründe sie mit der Geschichte."
+            source: /buch/aufbau-und-leseprobe/#regel
         solution: |
-          „Das Licht im Keller“ von Jon Reh. Nora hört nachts Geräusche im Keller, obwohl dort niemand sein dürfte.
-          Ich lese Seite 12 vor, ab „Nora stand still.“ Die Stelle ist spannend, weil man nicht weiß, wer das Licht
-          anmacht, und man versteht sie, ohne das Buch zu kennen.
+          „Mein Buch heißt ‚Der Schlüssel im Baum‘ von Lio Brandt. Es ist eine Abenteuergeschichte. Jamal findet in einem hohlen Baum einen alten
+          Schlüssel und will herausfinden, wozu er passt. Hört zu: ‚Der Schlüssel war warm, als hätte ihn gerade jemand
+          gehalten. …‘ Ich empfehle das Buch, weil man sofort mitraten will.“ Ich nehme B, weil man die Stelle ohne
+          Vorwissen versteht und sie offen lässt, wer da war. A wäre schon das Ende, und bei C fehlt, wer spricht und wovon.

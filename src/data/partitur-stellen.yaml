@@ -4,29 +4,29 @@
   titel: In der Höhle
   abschnitte:
     - {
-        text: "Die Kinder liefen fröhlich den Waldweg entlang.",
+        text: "Die Kinder gingen fröhlich den Waldweg entlang.",
         richtig: [normal],
-        grund: "Hier passiert noch nichts Besonderes, du erzählst ganz normal.",
+        grund: "Steht in diesem Satz ein Wort, das laut, leise, schnell oder langsam verlangt?",
       }
     - {
         text: "Dann sagte Jule ganz leise: „Hört ihr das?“",
         richtig: [leiser, langsamer],
-        grund: "„ganz leise“ sagt dir, wie Jule spricht.",
+        grund: "Sieh dir an, wie Jule spricht.",
       }
     - {
         text: "Sie schlichen Schritt für Schritt / in die dunkle Höhle.",
         richtig: [langsamer, leiser],
-        grund: "„schlichen“ und „Schritt für Schritt“ zeigen: Alles geht vorsichtig.",
+        grund: "Was verraten „schlichen“ und „Schritt für Schritt“ über die Kinder?",
       }
     - {
         text: "Plötzlich brüllte jemand: „Raus hier!“",
         richtig: [lauter],
-        grund: "„brüllte“ und das Ausrufezeichen verlangen Lautstärke.",
+        grund: "Achte auf „brüllte“ und auf das Satzzeichen.",
       }
     - {
         text: "Alle rannten, so schnell sie konnten, davon!",
         richtig: [schneller],
-        grund: "„rannten, so schnell sie konnten“ verlangt Tempo.",
+        grund: "Wie bewegen sich die Kinder hier?",
       }
 - id: turnhalle
   titel: In der Turnhalle
@@ -34,28 +34,32 @@
     - {
         text: "Am Nachmittag traf sich die Mannschaft in der Turnhalle.",
         richtig: [normal],
-        grund: "Das ist nur der Anfang der Geschichte.",
+        grund: "Passiert hier schon etwas, das deine Stimme zeigen soll?",
       }
     - {
         text: "„Los, los, los!“, rief die Trainerin.",
         richtig: [lauter, schneller],
-        grund: "„rief“ und das dreimal wiederholte „Los“ treiben an.",
+        grund: "Achte auf „rief“ und auf das dreimal wiederholte „Los“.",
       }
     - {
         text: "Ben lief, lief, lief und lief.",
         richtig: [schneller, langsamer],
-        grund: "Die Wiederholung zeigt, dass es lange dauert: schnell vor Eile oder langsam vor Erschöpfung.",
+        grund: "Ben läuft und läuft. Wie soll man das hören?",
       }
-    - { text: "Sein Freund Ali sah ihm vom Rand aus zu.", richtig: [normal], grund: "Hier wird nur berichtet." }
     - {
-        text: "Dann blieb er stehen / und holte tief Luft.",
+        text: "Sein Freund Ali sah ihm vom Rand aus zu.",
+        richtig: [normal],
+        grund: "Steht in diesem Satz ein Wort, das eine besondere Stimme verlangt?",
+      }
+    - {
+        text: "Dann blieb Ben stehen / und holte tief Luft.",
         richtig: [langsamer],
-        grund: "Ben ruht sich aus, also wird auch deine Stimme ruhiger.",
+        grund: "Was tut Ben gerade, und wie klingt jemand dabei?",
       }
     - {
-        text: "„Ich glaube“, flüsterte er, „ich habe meinen Schuh verloren.“",
+        text: "„Ich glaube“, flüsterte Ben, „ich habe meinen Schuh verloren.“",
         richtig: [leiser, langsamer],
-        grund: "„flüsterte“ sagt dir, wie er spricht.",
+        grund: "Sieh dir an, wie er spricht.",
       }
 - id: kueche
   titel: In der Küche
@@ -63,25 +67,25 @@
     - {
         text: "Oma stellte den Kuchen auf den Tisch.",
         richtig: [normal],
-        grund: "Hier wird nur berichtet, was passiert.",
+        grund: "Passiert hier etwas Aufregendes, oder wird nur berichtet?",
       }
     - {
         text: "„Wer hat meine Sahne gegessen?“, schrie Opa.",
         richtig: [lauter],
-        grund: "„schrie“ verlangt eine laute Stimme.",
+        grund: "Sieh dir an, wie Opa spricht.",
       }
     - {
         text: "Unter dem Tisch hörte man es ganz leise schmatzen.",
         richtig: [leiser, langsamer],
-        grund: "„ganz leise“ sagt, wie es klingt.",
+        grund: "Achte darauf, wie das Schmatzen klingt.",
       }
     - {
         text: "Langsam, ganz langsam / hob Oma die Tischdecke an.",
         richtig: [langsamer, leiser],
-        grund: "„Langsam, ganz langsam“ sagt dir das Tempo.",
+        grund: "Welche Wörter wiederholen sich, und was sagen sie über Oma?",
       }
     - {
         text: "Da schoss die Katze hinaus, quer durch die Küche, zur Tür und weg!",
         richtig: [schneller],
-        grund: "„schoss hinaus“ und die kurzen Stücke hintereinander zeigen Tempo.",
+        grund: "Wie bewegt sich die Katze?",
       }

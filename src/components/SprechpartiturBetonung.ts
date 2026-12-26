@@ -16,6 +16,10 @@ export interface Satz {
   oNomen: string;
   partizip: string;
   oFrage: string;
+  /** Das Objekt nach „mit“, z. B. „mit dem Ball“. */
+  oMit: string;
+  /** Ein anderes Partizip für die Nachfrage, die du verbesserst. */
+  altPartizip: string;
   altSArtikel: string;
   altSNomen: string;
   altZeit: string;
@@ -65,8 +69,8 @@ export interface Task {
 
 export type Answer = number;
 
-type Glied = "s" | "zeit" | "o";
-const GLIEDER: Glied[] = ["s", "zeit", "o"];
+type Glied = "s" | "zeit" | "o" | "tat";
+export const GLIEDER: Glied[] = ["s", "zeit", "o", "tat"];
 
 const klein = (wort: string) => wort.toLowerCase();
 const gross = (wort: string) => wort.charAt(0).toUpperCase() + wort.slice(1);
@@ -81,6 +85,7 @@ const wfrage = (s: Satz, glied: Glied): string => {
   const objekt = `${s.oArtikel} ${s.oNomen}`;
   if (glied === "s") return `Wer ${s.hilfsverb} ${s.zeit} ${objekt} ${s.partizip}?`;
   if (glied === "o") return `${s.oFrage} ${s.hilfsverb} ${subjekt} ${s.zeit} ${s.partizip}?`;
+  if (glied === "tat") return `Was ${s.hilfsverb} ${subjekt} ${s.zeit} ${s.oMit} gemacht?`;
   return `Wann ${s.hilfsverb} ${subjekt} ${objekt} ${s.partizip}?`;
 };
 
@@ -88,7 +93,8 @@ const behauptung = (s: Satz, glied: Glied): string => {
   const subjekt = glied === "s" ? `${klein(s.altSArtikel)} ${s.altSNomen}` : `${klein(s.sArtikel)} ${s.sNomen}`;
   const zeit = glied === "zeit" ? s.altZeit : s.zeit;
   const objekt = glied === "o" ? `${s.altOArtikel} ${s.altONomen}` : `${s.oArtikel} ${s.oNomen}`;
-  return `${gross(subjekt)} ${s.hilfsverb} ${zeit} ${objekt} ${s.partizip}.`;
+  const partizip = glied === "tat" ? s.altPartizip : s.partizip;
+  return `${gross(subjekt)} ${s.hilfsverb} ${zeit} ${objekt} ${partizip}.`;
 };
 
 /** Die Aufgabe zu Satz s und dem Glied, nach dem gefragt ist. */
@@ -97,7 +103,7 @@ export function aufgabe(s: Satz, stufe: Stufe, glied: Glied): Task {
   const woerter = vorn ? ["Nein,", ...satzWoerter(s, true)] : satzWoerter(s);
   const versatz = vorn ? 1 : 0;
   woerter[woerter.length - 1] = `${woerter[woerter.length - 1]}.`;
-  const stelle: Record<Glied, number> = { s: 1, zeit: 3, o: 5 };
+  const stelle: Record<Glied, number> = { s: 1, zeit: 3, o: 5, tat: 6 };
   return {
     satz: s.id,
     stufe,
@@ -123,9 +129,10 @@ export function solution(task: Task): Answer {
   return task.ziel;
 }
 
-/** Die typische falsche Antwort: Betonung aus Gewohnheit am Ende des Satzes. */
+/** Die typische falsche Antwort: Betonung aus Gewohnheit am Ende des Satzes; ist das Ende richtig, der Artikel. */
 export function wrong(task: Task): Answer {
-  return task.woerter.length - 1;
+  const letztes = task.woerter.length - 1;
+  return task.ziel === letztes ? (task.begleiter[0] as number) : letztes;
 }
 
 const nackt = (wort: string) => wort.replace(/[.,]$/u, "");

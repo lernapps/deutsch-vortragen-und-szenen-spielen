@@ -7,73 +7,55 @@ scope: |
   Ich-Sätzen („Ich habe …“, „Ich wünsche mir …“), freundlich und über den Vortrag, nicht über die Person. Typische
   Fehler: Du-Vorwürfe, nur Lob oder nur Kritik, Tipps ohne Stelle.
 blocks:
+  - type: text
+    text: |
+      Deine Beobachtungen stehen. Jetzt musst du sie Ali sagen. Sagst du es ungeschickt, ärgert sich Ali oder ist
+      gekränkt, und deine gute Beobachtung nützt nichts. Eine **Rückmeldung** soll so klingen, dass man sie annehmen
+      kann.
   - type: section
     id: einstieg
-    title: Wie hättest du es gern gehört?
+    title: Zweimal dieselbe Kritik
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du eine **Rückmeldung** geben, die der anderen Person hilft.
+      - type: single-choice
+        id: rm-fund
+        text: Beide meinen dasselbe. Was bekommt Ali nur aus dem zweiten Satz?
+        material:
+          - type: text
+            text: |
+              **Erstens:** „Du hast total genuschelt!“
 
-          „Du hast total genuschelt!“ oder „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sprich es nächstes
-          Mal langsamer.“ Welches würdest du lieber hören?
+              **Zweitens:** „Ich habe hinten das Wort ‚Winterschlaf‘ nicht verstanden. Sag es nächstes Mal langsamer.“
+        options:
+          - text: Die Stelle und was Ali tun kann
+            correct: true
+            info: "„Winterschlaf“ ist die Stelle, „langsamer“ ist die Handlung. Damit kann Ali üben."
+          - text: Dass Ali undeutlich gesprochen hat
+            correct: false
+            info: Das steht schon im ersten Satz. Gesucht ist, was nur der zweite verrät.
+          - text: Dass jemand beim Vortrag zugehört hat
+            correct: false
+            info: Zugehört haben wohl beide. Vergleiche, was Ali nach jedem Satz tun könnte.
+        explanation: Ein Vorwurf sagt nur, dass etwas schlecht war. Eine Rückmeldung zeigt den nächsten Schritt.
   - type: section
     id: regel
-    title: Erst gelungen, dann ein Tipp
+    title: So kommt Kritik an
     blocks:
       - type: definition
         term: Ich-Botschaft
         explanation: Ein Satz, der sagt, was du wahrgenommen hast oder dir wünschst, ohne die andere Person anzugreifen.
-      - type: table
-        caption: Erst das Gelungene, dann der Tipp
-        header: [Schritt, So fängst du an]
-        rows:
-          - ["1. Gelungen", "„Mir hat gefallen, dass du …“"]
-          - ["Dazwischen, wenn nötig", "„Bei … habe ich …“ (was dir auffiel)"]
-          - ["2. Tipp", "„Beim nächsten Mal wünsche ich mir, dass du …“"]
-          - ["Am Ende, wenn du magst", "etwas Freundliches"]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **So klappt es:** „Mir hat gefallen, dass du bei den Zahlen Pausen gemacht hast. Beim nächsten Mal wünsche
-              ich mir, dass du beim Schluss öfter hochschaust.“
+      - type: text
+        text: |
+          Der zweite Satz spricht von dem, was du gehört hast, und nicht davon, wie Ali ist. Das ist eine
+          **Ich-Botschaft**. Du fängst mit etwas Gelungenem an, zum Beispiel „Mir hat gefallen, dass du bei den Zahlen
+          Pausen gemacht hast“. So weiß Ali, was bleiben soll, und hört danach eher zu. Dann kommt der Tipp: an welcher
+          Stelle und was genau, etwa „Beim nächsten Mal wünsche ich mir, dass du beim Schluss öfter hochschaust“.
+          „Sei besser vorbereitet“ hilft nicht, weil niemand weiß, was er dafür tun soll.
 
-              **So nicht:** „Du schaust nie hoch, und das Ganze war irgendwie komisch.“
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Tipp wie „Sei besser vorbereitet“ hilft nicht. Sag, an welcher Stelle und was genau anders sein kann.
+          **Merke: Sag, was du wahrgenommen hast, wo, und was du dir beim nächsten Mal wünschst.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Aus Kritik wird ein Tipp
     blocks:
-      - type: ordering
-        id: rm-reihe
-        text: Bring die Rückmeldung in eine gute Reihenfolge.
-        items:
-          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
-          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
-          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
-          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
-        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
-      - type: single-choice
-        id: rm-botschaft
-        text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
-        options:
-          - text: "„Mir hat deine Frage gefallen, aber du klebst immer am Blatt.“"
-            correct: false
-            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
-          - text: "„Mir hat deine Frage gefallen, und du kannst das wirklich.“"
-            correct: false
-            info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
-          - text: "„Mir hat deine Frage gefallen. Ich wünsche mir öfter Blicke.“"
-            correct: true
-            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
-        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
       - type: multiple-choice
         id: rm-tipps
         text: "Welche Sätze sind konkrete Tipps, mit denen man beim nächsten Mal etwas anfangen kann?"
@@ -91,41 +73,90 @@ blocks:
             correct: false
             info: Wie das gehen soll und wo, bleibt offen.
         explanation: Ein Tipp nennt eine Handlung und oft eine Stelle.
+      - type: ordering
+        id: rm-reihe
+        text: Bring die Rückmeldung in eine gute Reihenfolge.
+        items:
+          - "„Deine Frage am Anfang hat mich sofort gepackt.“"
+          - "„Bei der Zahl der Stacheln habe ich kurz überlegt, ob ich richtig gehört habe.“"
+          - "„Beim nächsten Mal wünsche ich mir, dass du sie langsam und zweimal sagst.“"
+          - "„Ich bin gespannt auf deinen nächsten Vortrag.“"
+        explanation: "Erst das Gelungene, dann die Beobachtung, dann der Tipp, am Ende etwas Freundliches."
       - type: single-choice
         id: rm-umformen
         text: "„Du nuschelst!“ Welcher Satz macht daraus eine hilfreiche Ich-Botschaft?"
         options:
-          - text: "„Ich finde, du musst wirklich deutlicher sprechen.“"
+          - text: "„Ich finde, du nuschelst. Du musst wirklich deutlicher sprechen.“"
             correct: false
             info: "„Ich finde, du musst“ ist noch ein Vorwurf, und die Stelle fehlt."
-          - text: "„Am Anfang fehlten mir Wörter. Sprich dort bitte deutlicher.“"
+          - text: "„Am Anfang habe ich nicht alles verstanden. Sprich dort bitte langsamer.“"
             correct: true
             info: "Was du wahrgenommen hast, wo, und was anders sein kann."
           - text: "„Ich habe manchmal etwas nicht ganz so gut verstanden.“"
             correct: false
             info: "Freundlich, aber man erfährt weder die Stelle noch, was man tun soll."
         explanation: "Aus dem Vorwurf wird eine Wahrnehmung und ein Wunsch mit einer Stelle."
+      - type: single-choice
+        id: rm-botschaft
+        text: "Tom hat bei seinem Vortrag meist auf sein Blatt geschaut. Welche Rückmeldung hilft ihm am meisten?"
+        options:
+          - text: "„Mir hat deine Frage gefallen. Aber du klebst immer am Blatt.“"
+            correct: false
+            info: "Das Lob passt, doch „du klebst am Blatt“ klingt wie ein Vorwurf, und ein Wunsch fehlt."
+          - text: "„Mir hat deine Frage gefallen. Du kannst das wirklich gut.“"
+            correct: false
+            info: "Nett, aber ohne Tipp hilft es Tom beim nächsten Mal nicht."
+          - text: "„Deine Frage am Anfang war toll. Schau am Ende bitte öfter hoch.“"
+            correct: true
+            info: "Erst etwas Gelungenes mit Stelle, dann ein Wunsch mit Stelle."
+        explanation: "Freundlich und konkret heißt nicht, den Mangel zu verschweigen."
+      - type: single-choice
+        id: rm-super
+        text: "„Ich finde, du warst super.“ Der Satz beginnt mit „Ich“. Hilft er Ali beim nächsten Vortrag?"
+        options:
+          - text: "Ja, denn jeder Satz mit „Ich“ ist eine gute Rückmeldung."
+            correct: false
+            info: "Prüf, ob darin etwas steht, das man sehen oder hören konnte."
+          - text: "Nein, denn man darf in einer Rückmeldung nicht loben."
+            correct: false
+            info: "Loben gehört dazu. Frag, was Ali aus diesem Lob erfährt."
+          - text: "Kaum: Er sagt nicht, was und an welcher Stelle gut war."
+            correct: true
+            info: "„Ich“ allein reicht nicht. Es braucht eine Beobachtung."
+        explanation: "Die Ich-Form hilft erst zusammen mit einer Beobachtung."
   - type: section
     id: jetzt-du
-    title: Jetzt gibst du Rückmeldung
+    title: Pia fragt dich
     blocks:
       - type: open-task
         id: rm-geben
         task: |
-          Nimm deine Notizen von der letzten Seite oder hör jemandem zu. Formuliere eine Rückmeldung in zwei bis vier
-          Sätzen: zuerst etwas Gelungenes mit Beispiel, dann ein Tipp. Sag sie der Person laut und freundlich.
+          Nach ihrem Vortrag schreibt dir Pia: „Und, wie war ich? Sag ehrlich!“ Antworte ihr in drei bis vier Sätzen.
+          Nimm dafür deine Notizen.
+        material:
+          - type: text
+            text: |
+              **Deine Notizen zu Pia:**
+
+              - Erster Satz war die Frage „Wer hat schon einmal ein Nest gefunden?“, alle schauten auf.
+              - Die Zahlen hat sie deutlich gesprochen.
+              - Beim Plakat hat sie sich umgedreht und davon abgelesen.
+              - Sie wirkte nervös.
         points:
-          - text: Ich habe zuerst etwas Gelungenes mit einer Stelle genannt.
+          - text: "Ich lobe zuerst eine Stelle: die Frage am Anfang oder die deutlich gesprochenen Zahlen."
             source: /rueckmeldung/rueckmeldung/#regel
-          - text: Ich habe einen Tipp gegeben, der eine Handlung nennt.
+          - text: "Mein Tipp betrifft das Plakat und nennt eine Handlung, etwa daneben stehen und zur Klasse sprechen."
             source: /rueckmeldung/rueckmeldung/#regel
-          - text: Ich habe in Ich-Sätzen gesprochen und niemanden angegriffen.
+          - text: "Ich schreibe in Ich-Sätzen, was ich gesehen und gehört habe."
             source: /rueckmeldung/rueckmeldung/#regel
-          - text: Ich habe zwei bis vier Sätze geschrieben.
-            kind: form
+          - text: "„Nervös“ schreibe ich Pia nicht als Urteil über sie: Damit kann sie nichts tun."
+            source: /rueckmeldung/rueckmeldung/#regel
         solution: |
-          „Mir hat gefallen, dass du beim Nest die Hände benutzt hast, um zu zeigen, wie groß es ist. Beim nächsten Mal
-          wünsche ich mir, dass du die Zahlen langsamer sagst, ich kam dort nicht mit.“
+          „Mir hat gefallen, dass du mit der Frage nach dem Nest angefangen hast, da habe ich sofort hingehört. Auch die
+          Zahlen habe ich gut verstanden. Beim Plakat habe ich gesehen, dass du dich umgedreht und abgelesen hast. Ich
+          wünsche mir, dass du daneben stehen bleibst und nur mit der Hand darauf zeigst.“
+      - type: text
+        text: Mit dem Bogen prüfst du auch andere. Darum steht hier „sie oder er“ statt „ich“.
       - type: vue-component
         id: rm-bogen
         component: ChecklisteAnzeige

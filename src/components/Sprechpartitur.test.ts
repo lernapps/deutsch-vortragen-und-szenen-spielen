@@ -43,7 +43,7 @@ test("viele Startwerte: Lösung richtig, falsch falsch, jede Stelle kommt vor", 
       expect(reason(task, wrong(task), props)).toContain("„");
       for (const i of task.begleiter) expect(reason(task, i, props)).toContain("Begleiter");
     }
-    expect(ziele.size).toBe(3);
+    expect(ziele.size).toBe(4);
   }
 });
 
@@ -87,5 +87,20 @@ test("Pausen und Stellen: viele Startwerte", () => {
     const s = generateStellen(seed, st);
     expect(checkStellen(s, solutionStellen(s))).toBe(true);
     expect(checkStellen(s, wrongStellen(s))).toBe(false);
+  }
+});
+
+test("Betonung: jede der vier Stellen, auch das letzte Wort, kommt etwa gleich oft vor", () => {
+  for (const stufe of ["frage", "widerspruch"] as const) {
+    const anzahl = new Map<number, number>();
+    for (let seed = 1; seed <= 4000; seed++) {
+      const task = generate(seed, { stufe, saetze, texte });
+      anzahl.set(task.ziel, (anzahl.get(task.ziel) ?? 0) + 1);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+    }
+    const versatz = stufe === "widerspruch" ? 1 : 0;
+    expect([...anzahl.keys()].sort((a, b) => a - b)).toEqual([1, 3, 5, 6].map((i) => i + versatz));
+    for (const n of anzahl.values()) expect(Math.abs(n - 1000)).toBeLessThan(120);
   }
 });

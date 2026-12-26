@@ -13,7 +13,7 @@
           "Berta will der Gans zeigen, was sie schon kann.",
           "Berta verlangt, dass die Gans ihr gehorcht.",
         ]
-      grund: "Sie fragt, ob die Gans ihr etwas zeigt, und spricht leise."
+      grund: "Lies, was Berta fragt und wie Berta dabei spricht."
     - id: be-trotz
       text: "BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!"
       passend: ["Berta lässt sich von niemandem vom Fest abhalten."]
@@ -23,7 +23,7 @@
           "Berta will die Gans doch noch um Hilfe bitten.",
           "Berta macht sich über sich selbst lustig.",
         ]
-      grund: "„Trotzdem“ und das Stampfen zeigen: Sie macht weiter."
+      grund: "Achte auf „trotzdem“ und auf die Klammer."
     - id: be-mut
       text: "BERTA: (schaut nach unten, zittert) So hoch war ich noch nie."
       passend: ["Berta bekommt so hoch oben auf einmal Angst."]
@@ -33,7 +33,7 @@
           "Berta sucht unten die Gans, um zu winken.",
           "Berta freut sich über die Aussicht von oben.",
         ]
-      grund: "Zittern und der Blick nach unten verraten Angst."
+      grund: "Was tut Berta, und wohin schaut Berta?"
 - id: gans
   name: die Gans
   rolle: neben
@@ -47,7 +47,7 @@
           "Die Gans macht sich Sorgen um Berta.",
           "Die Gans will wissen, wie Berta das macht.",
         ]
-      grund: "Das Lachen und die Frage zeigen Spott."
+      grund: "Achte auf die Klammer und auf das, was die Gans fragt."
     - id: ga-stolz
       text: "GANS: (breitet die Flügel aus) Schau her, so macht das eine Meisterin."
       passend: ["Die Gans will, dass Berta sie dafür bewundert."]
@@ -57,4 +57,4 @@
           "Die Gans will Berta vor der Höhe warnen.",
           "Die Gans will sich bei Berta entschuldigen.",
         ]
-      grund: "Sie nennt sich Meisterin und zeigt ihre Flügel."
+      grund: "Wie nennt sich die Gans, und was zeigt sie vor?"

@@ -2,11 +2,11 @@
 # nicht nötig ist. Pflichtpausen kommen aus den Satzzeichen. Für diese App geschrieben (CC BY 4.0).
 - {
     id: hut,
-    text: "Am Morgen / lag Schnee / auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das wirklich Schnee?",
+    text: "Am Morgen / lag Schnee / auf dem Dach. Mika rieb sich die Augen, denn er traute ihnen nicht. War das / wirklich / Schnee?",
   }
 - {
     id: keks,
-    text: "Im Schrank / raschelte etwas. Lina hielt den Atem an, öffnete die Tür / und sah eine Maus. Die Maus / hielt einen Keks fest.",
+    text: "Im Schrank / raschelte etwas. Lina hielt den Atem an, öffnete die Tür / und sah / eine Maus. Die Maus / hielt einen Keks fest.",
   }
 - {
     id: see,
@@ -14,9 +14,9 @@
   }
 - {
     id: brief,
-    text: "Liebe Klasse, morgen gibt es einen Ausflug. Bringt Trinken mit, Regenjacken / und gute Laune. Wer zu spät kommt, muss rennen.",
+    text: "Liebe Klasse, morgen gibt es einen Ausflug. Bringt Trinken, Regenjacken / und gute Laune mit. Wer zu spät kommt, muss rennen.",
   }
 - {
     id: dachs,
-    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei Pantoffeln.",
+    text: "Unter der alten Eiche / wohnt ein Dachs. Er schläft am Tag. Sobald es dunkel ist, geht er spazieren. Manchmal trägt er dabei / Pantoffeln.",
   }

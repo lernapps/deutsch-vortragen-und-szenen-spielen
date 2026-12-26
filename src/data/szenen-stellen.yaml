@@ -5,41 +5,45 @@
     - {
         text: "BERTA: (leise) Gans, zeigst du mir, wie man vorwärts fliegt?",
         richtig: [leiser],
-        grund: "In der Klammer steht „leise“. Berta bittet vorsichtig.",
+        grund: "Lies die Klammer: Wie bittet Berta?",
       }
     - {
         text: "GANS: (lacht) Eine Kuh mit Flügeln? Dass ich nicht lache!",
-        richtig: [lauter],
-        grund: "Die Gans lacht und spottet. Spott kommt kräftig.",
+        richtig: [lauter, normal],
+        grund: "Was tut die Gans, bevor sie spricht, und wie klingt Spott?",
       }
     - {
         text: "BERTA: (stampft) Ich fliege trotzdem zum Fest, so wie ich eben bin!",
         richtig: [lauter],
-        grund: "Sie stampft und lässt sich nicht abhalten. Das klingt kräftig.",
+        grund: "Berta stampft. Was für eine Stimme passt zu jemandem, der das tut?",
       }
     - {
         text: "BERTA: (schaut nach unten, zittert) So hoch war ich noch nie.",
         richtig: [langsamer, leiser],
-        grund: "Sie zittert und schaut nach unten. Die Angst bremst die Stimme.",
+        grund: "Sie zittert und schaut nach unten. Was macht das mit einer Stimme?",
       }
 - id: hut
   titel: Der Hut
   abschnitte:
-    - { text: "BAUER: (ruft) Gib mir den Hut!", richtig: [lauter], grund: "In der Klammer steht „ruft“." }
+    - {
+        text: "BAUER: (ruft) Gib mir den Hut!",
+        richtig: [lauter],
+        grund: "Lies die Klammer: Was tut der Bauer mit seiner Stimme?",
+      }
     - {
         text: "GANS: (schaut sich um) Welchen Hut meinst du?",
         richtig: [normal],
-        grund: "Sie sieht sich nur um. Nichts verlangt eine besondere Stimme.",
+        grund: "Verlangt die Klammer hier eine besondere Stimme?",
       }
     - {
         text: "BAUER: (seufzt, sehr müde) Den auf deinem Kopf.",
         richtig: [langsamer, leiser],
-        grund: "Wer seufzt und müde ist, spricht gebremst.",
+        grund: "Wie spricht jemand, der seufzt und sehr müde ist?",
       }
     - {
         text: "GANS: (flüstert) Oh. Den habe ich ganz vergessen.",
         richtig: [leiser],
-        grund: "In der Klammer steht „flüstert“.",
+        grund: "Lies die Klammer noch einmal.",
       }
 - id: bus
   titel: An der Haltestelle
@@ -47,16 +51,20 @@
     - {
         text: "MIA: (liest den Fahrplan) Der Bus kommt um acht.",
         richtig: [normal],
-        grund: "Sie liest nur vor, was dort steht.",
+        grund: "Mia liest einen Fahrplan vor. Ist sie dabei aufgeregt?",
       }
     - {
         text: "TOM: (springt auf, erschrocken) Es ist schon acht!",
         richtig: [lauter, schneller],
-        grund: "Er springt erschrocken auf: Das treibt an.",
+        grund: "Tom springt erschrocken auf. Was passiert dann mit seiner Stimme?",
       }
     - {
         text: "MIA: (gähnt, streckt sich langsam) Dann kommt er ja gleich.",
         richtig: [langsamer, leiser],
-        grund: "Gähnen und langsames Strecken bremsen das Tempo.",
+        grund: "Wie klingt jemand, der gähnt und sich streckt?",
       }
-    - { text: "TOM: (ruft, rennt los) Da hinten fährt er!", richtig: [lauter, schneller], grund: "Er ruft und rennt." }
+    - {
+        text: "TOM: (ruft, rennt los) Da hinten fährt er!",
+        richtig: [lauter, schneller],
+        grund: "Tom ruft und rennt los. Wie passt die Stimme dazu?",
+      }

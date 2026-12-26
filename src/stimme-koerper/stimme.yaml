@@ -1,84 +1,56 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Deine Stimme
-description: Lautstärke, Tempo und Betonung so wählen, dass die Zuhörer dich verstehen.
+description: Mit Betonung, Lautstärke und Tempo dafür sorgen, dass das Wichtige bei den Zuhörern ankommt.
 competencies: [koerpersprache-und-stimme]
 scope: |
   Lautstärke nach Raum und Zuhörern wählen, Tempo nach dem Inhalt (wichtig oder spannend: langsamer), deutlich
   sprechen, ein Wort betonen. Die Betonung hängt davon ab, welche Frage der Satz beantwortet oder welchen Irrtum er
   richtigstellt. Typische Fehler: immer möglichst laut oder schnell sprechen, aus Gewohnheit das letzte Wort betonen.
 blocks:
+  - type: text
+    text: |
+      Der Treffpunkt für den Ausflug hat sich geändert, und du sollst es der Klasse sagen. Du rufst es schnell in den
+      Lärm, und hinten fragt jemand: „Wo?“ Die Wörter waren richtig, angekommen sind sie nicht. Deine **Stimme**
+      entscheidet, ob bei den anderen das Wichtige ankommt.
   - type: section
     id: einstieg
-    title: Ein Satz, drei Bedeutungen
+    title: Ein Satz, dreimal anders
     blocks:
       - type: text
-        text: |
-          Nach dieser Seite kannst du beim Sprechen **Lautstärke**, **Tempo** und **Betonung** bewusst wählen.
-
-          Sprich diesen Satz dreimal halblaut vor dich hin und betone jedes Mal das fett gedruckte Wort:
-      - type: table
-        caption: Derselbe Satz, drei Betonungen
-        header: [So sprichst du, Das hört man]
-        rows:
-          - ["**Jonas** hat heute gekocht.", "Nicht jemand anderes, sondern Jonas."]
-          - ["Jonas hat **heute** gekocht.", "Heute, nicht gestern."]
-          - ["Jonas hat heute **gekocht**.", "Er hat gekocht, nicht den Tisch gedeckt."]
-      - type: text
-        text: Die Wörter bleiben gleich. Deine Betonung sagt, worauf es ankommt.
+        text: Sprich jeden der drei Sätze halblaut. Das Wort in GROSSBUCHSTABEN sprichst du kräftiger als die anderen.
+      - type: matching
+        id: st-fragen
+        text: Welche Frage beantwortet jeder Satz?
+        pairs:
+          - { left: "JONAS hat heute gekocht.", right: "Wer hat heute gekocht?" }
+          - { left: "Jonas hat HEUTE gekocht.", right: "Wann hat Jonas gekocht?" }
+          - { left: "Jonas hat heute GEKOCHT.", right: "Was hat Jonas heute gemacht?" }
+        explanation: Die Wörter bleiben gleich. Allein die Betonung sagt, auf welche Frage der Satz antwortet.
   - type: section
     id: regel
-    title: So setzt du deine Stimme ein
+    title: Warum die Stimme den Sinn ändert
     blocks:
       - type: definition
         term: Betonung
         explanation: Ein Wort im Satz etwas lauter und deutlicher sprechen als die anderen, damit die Zuhörer merken, dass es darauf ankommt.
-      - type: table
-        caption: Welche Stimme passt?
-        header: [Frag dich, Dann sprichst du so]
-        rows:
-          - [
-              "Wie weit weg sitzt die letzte Zuhörerin?",
-              "Großer Raum: lauter, damit sie dich hört. Zwei Kinder am Tisch: leiser.",
-            ]
-          - ["Müssen die Zuhörer etwas mitschreiben oder sich merken?", "Langsamer, mit einer kleinen Pause danach."]
-          - ["Ist die Stelle unheimlich oder geheim?", "Langsamer und leiser, aber jedes Wort deutlich."]
-          - ["Geht es wild zu, rennt oder streitet jemand?", "Schneller und lauter, aber trotzdem deutlich."]
-          - ["Welche Frage beantwortet dein Satz?", "Betone das Wort, das die Antwort gibt."]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Mira sagt vor der Klasse, wann der Ausflug ist. **So klappt es:** Sie spricht laut bis zur letzten Reihe,
-              sagt „Am **Donnerstag**!“ langsam und macht danach eine Pause.
+      - type: text
+        text: |
+          Dreimal stand da derselbe Satz, und trotzdem hat er dreimal etwas anderes geantwortet. Deine Zuhörer nehmen
+          das betonte Wort als die neue Auskunft. Darum betonst du nicht aus Gewohnheit das letzte Wort, sondern das,
+          wonach jemand fragt oder was jemand falsch verstanden hat.
 
-              **So nicht:** Sie ruft alles in einem Rutsch, so schnell sie kann. Laut ist es schon, aber den Tag hat
-              sich niemand gemerkt.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Lauter und schneller ist besser“ stimmt nicht. Wer schreit, klingt leicht wütend. Wer rast, wird
-              undeutlich. Deutlich heißt: Du sprichst auch die Endungen aus.
+          Auch Lautstärke und Tempo richten sich nach den Menschen, die zuhören. Sitzt jemand weit weg, sprichst du
+          lauter, an einem Tisch zu zweit leiser. Sollen sie sich etwas merken, etwa eine Uhrzeit, sprichst du langsamer
+          und wartest danach kurz. In einem großen
+          Raum hilft außerdem, langsamer und mit deutlichen Endungen zu sprechen. Liest du eine unheimliche Stelle, passt langsam und leise, bei einer wilden Jagd
+          schneller und lauter. Lauter und schneller ist also nicht einfach besser: Wer schreit, klingt leicht wütend,
+          und wer rast, verschluckt die Endungen.
+
+          **Merke: Frag zuerst, wer zuhört und was ankommen soll. Danach wählst du Lautstärke, Tempo und Betonung.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Wähle und begründe
     blocks:
-      - type: single-choice
-        id: st-raum
-        text: "Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?"
-        options:
-          - text: "Noch lauter lesen, aber im selben Tempo wie vorher"
-            correct: false
-            info: Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
-          - text: "Langsamer lesen, mit Pausen und deutlichen Endungen"
-            correct: true
-            info: In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
-          - text: "Langsamer, aber leiser lesen, damit es ruhig wirkt"
-            correct: false
-            info: Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
-        explanation: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
       - type: single-choice
         id: st-grusel
         text: "Du liest drei Freunden im Zelt zwei spannende Stellen vor: „Die Tür ging ganz langsam auf.“ Und: „Alle rannten schreiend die Treppe hinunter!“ Wie liest du sie?"
@@ -93,6 +65,20 @@ blocks:
             correct: true
             info: Die Tür ist unheimlich, deshalb leise und langsam. Die Flucht ist wild, deshalb lauter und schneller.
         explanation: Frag bei jeder Stelle, was gerade passiert. Spannend kann leise oder wild sein.
+      - type: single-choice
+        id: st-raum
+        text: "Du liest in der Aula laut vor. Trotzdem ruft jemand von hinten: „Ich habe nur die Hälfte verstanden!“ Was änderst du?"
+        options:
+          - text: "Noch lauter lesen, aber im selben Tempo wie vorher"
+            correct: false
+            info: Laut warst du schon. Im großen Raum verschwimmen die Wörter, wenn das Tempo gleich bleibt.
+          - text: "Langsamer lesen, mit Pausen und deutlichen Endungen"
+            correct: true
+            info: In einem großen Raum brauchen Wörter mehr Zeit, und die Endungen gehen sonst verloren.
+          - text: "Langsamer, aber leiser lesen, damit es ruhig wirkt"
+            correct: false
+            info: Langsamer hilft. Leiser kommt aber hinten noch schlechter an.
+        explanation: Laut allein genügt nicht. Deutlichkeit und Tempo entscheiden, ob man dich versteht.
       - type: vue-component
         id: st-betonen
         component: Sprechpartitur
@@ -146,28 +132,32 @@ blocks:
         explanation: Du kannst auch rückwärts schließen. Aus der Betonung erkennst du, was richtiggestellt wird.
   - type: section
     id: jetzt-du
-    title: Jetzt du mit deiner Stimme
+    title: Deine Durchsage
     blocks:
       - type: open-task
         id: st-sprechen
         task: |
-          Such dir jemanden, der zuhört, und stellt euch drei Meter auseinander. Kein Partner da? Dann stell dich vor
-          einen Spiegel und tu so, als stünde dein Zuhörer in der anderen Zimmerecke. Sag den Satz „Morgen fällt der
-          Sportunterricht aus“ zuerst als wichtige Durchsage, dann als Geheimnis. Beim dritten Mal behauptet jemand:
-          „Morgen fällt Mathe aus!“ Antworte: „Nein, morgen fällt der Sportunterricht aus.“ Schreib danach auf, was du
-          jedes Mal anders gemacht hast.
+          Du machst für deine Klasse die Durchsage zum Ausflug. Ein paar reden noch, und Timo sitzt ganz hinten.
+          Schreib deine Durchsage in drei bis vier Sätzen auf. Schreib die Wörter, die du betonst, in GROSSBUCHSTABEN
+          und dazu, wo du langsamer sprichst und warum. Sprich sie dann laut.
+        material:
+          - type: quote
+            text: "Ausflug morgen. Gestern hieß es: Treffpunkt am Haupttor. Jetzt gilt: Treffpunkt am Seiteneingang. Abfahrt 8.15 Uhr. Regenjacke mitbringen."
+            origin: { author: Zettel für diese App }
+            source: eigener Text
+            licence: CC-BY-4.0
         points:
-          - text: Als Durchsage war ich lauter und langsamer als beim normalen Reden.
+          - text: "Ich betone „Seiteneingang“, weil viele noch das Haupttor im Kopf haben."
             source: /stimme-koerper/stimme/#regel
-          - text: Als Geheimnis war ich leiser, aber jedes Wort war noch zu verstehen.
+          - text: "Bei „8.15 Uhr“ spreche ich langsamer und warte danach kurz, weil sich alle die Zeit merken müssen."
             source: /stimme-koerper/stimme/#regel
-          - text: Beim dritten Mal habe ich das Wort betont, das den Irrtum richtigstellt.
+          - text: "Ich habe mir vorgenommen oder dazugeschrieben: so laut, dass Timo ganz hinten mich versteht, ohne zu schreien."
             source: /stimme-koerper/stimme/#regel
-          - text: Ich habe zu jeder Fassung aufgeschrieben, was ich an Lautstärke, Tempo oder Betonung geändert habe.
+          - text: "Treffpunkt, Uhrzeit und Regenjacke stehen alle in meiner Durchsage."
             kind: form
         solution: |
-          So kann es aussehen: **Durchsage:** laut, langsam, „**Morgen** fällt der **Sportunterricht** aus“, danach
-          eine Pause. **Geheimnis:** leise und langsam, jedes Wort deutlich. **Antwort wegen Mathe:** normal laut,
-          „**Sport**unterricht“ deutlich kräftiger als der Rest.
-      - type: text
-        text: Als Nächstes geht es darum, was dein Körper beim Sprechen erzählt.
+          „Hört bitte kurz zu! Morgen treffen wir uns NICHT am Haupttor, sondern am SEITENEINGANG. Abfahrt ist um
+          (langsam) ACHT UHR FÜNFZEHN. (kurze Pause) Und bringt eine REGENJACKE mit.“
+
+          „Seiteneingang“ betone ich, weil viele noch ans Haupttor denken. Bei der Uhrzeit spreche ich langsam und warte,
+          damit man sie sich merkt. Ich spreche laut genug für Timo, aber ich schreie nicht.

@@ -76,4 +76,8 @@
     gut: false,
     text: "Auf dem Plakat stand so viel Text, dass alle gelesen haben, statt mir zuzuhören.",
   }
-- { frage: zettel, gut: false, text: "Ich habe mich zum Plakat gedreht und davon abgelesen." }
+- {
+    frage: zettel,
+    gut: false,
+    text: "Ich habe den Text auf dem Plakat Wort für Wort vorgelesen, statt frei zu erzählen.",
+  }
