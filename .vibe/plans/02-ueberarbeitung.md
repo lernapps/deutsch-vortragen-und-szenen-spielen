@@ -138,7 +138,7 @@ Jede Seite: erster Absatz (Anschluss und Wozu) → Einstieg mit Fund als Übung 
 - [x] Kapitel 3 und 4: planen, zettel-und-plakat, vortrag-pruefen, rueckmeldung (ohne Sub-Agent)
 - [x] Kapitel 5 und 6: aufbau-und-leseprobe, empfehlung, wiederholung, szene-untersuchen, szene-spielen, szene-schreiben (ohne Sub-Agent)
 <!-- tasks: slices (3 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: keine neue Art von Aufgabe; der Seitenaufbau wird im Check der ganzen App geprüft) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.

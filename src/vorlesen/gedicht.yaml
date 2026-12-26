@@ -18,6 +18,7 @@ blocks:
       - type: text
         text: |
           Lies das Gedicht einmal laut. Siehst du die drei Spatzen vor dir?
+      # reading-text
       - type: quote
         text: |
           In einem leeren Haselstrauch\
